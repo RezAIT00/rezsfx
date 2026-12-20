@@ -2,7 +2,7 @@
 
 **15,378 sounds for games, apps and film.** Give a coding agent a library it can search, hear and export through MCP. Pick a kit and trigger events like `step`, `shieldHit` or `reload`. Each export includes the audio, a machine-readable manifest and credits.
 
-[Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Hear footsteps change surfaces](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) · [Download the sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
+**[Open the live sound browser](https://rezait00.github.io/rezsfx/)** · [Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Hear footsteps change surfaces](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
 
 ## Try it in a project
 
@@ -29,13 +29,13 @@ rezsfx browse
 
 Open the HTML path printed by `browse`. Play a clip, inspect its waveform, find similar takes, save favorites and copy an export command. No API key or AI subscription is needed. On Windows, `npm.cmd`, `npx.cmd` and `rezsfx.cmd` work if PowerShell blocks script shims.
 
-![Rez SFX library showing the waveform player, search, filters and source licenses](docs/browser.png)
+[![Rez SFX library showing the waveform player, search, filters and source licenses](docs/browser.png)](https://rezait00.github.io/rezsfx/)
 
-## Choose a download
+## Choose how to use Rez SFX
 
 | What you want | How to start |
 | --- | --- |
-| Audition clips without installing anything | Download [rezsfx.html](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) and open it in a modern browser. Playback uses the network. |
+| Audition clips without installing anything | [Open the live catalog](https://rezait00.github.io/rezsfx/) or save [rezsfx.html](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) for later. Both load audio on demand. |
 | A reusable agent skill | Extract [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-skill.zip) into a compatible skills directory. The [skill](skills/rezsfx/SKILL.md) supports both MCP and the CLI. |
 | An MCP extension | Open [rezsfx.mcpb](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.mcpb) in a compatible desktop host and choose a project folder. [Manual setup](docs/MCP.md) works with stdio clients. |
 | Every audio file and a browser, offline | Extract [rezsfx-library.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip) and open `index.html`. Keep `packs/` and `kits/` beside the page. All WAV kits are included. |

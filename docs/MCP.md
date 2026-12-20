@@ -1,6 +1,6 @@
 # Use Rez SFX as an MCP server
 
-Rez SFX uses the Model Context Protocol over stdio. Any client that can start a local stdio server can use it. An audio-capable client can play previews. Text-only clients can export files for review in the [sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html).
+Rez SFX uses the Model Context Protocol over stdio. Any client that can start a local stdio server can use it. An audio-capable client can play previews. If your client only displays text, paste a sound ID into the [live sound browser](https://rezait00.github.io/rezsfx/) to hear the clip.
 
 ## Optional agent instructions
 

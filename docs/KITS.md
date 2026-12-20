@@ -2,7 +2,7 @@
 
 Pick a kit and extract its ZIP into your project. Each folder contains CC0 WAVs, an event map, source records and credits. No account or installer is required.
 
-The [interactive browser](https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.html) can audition the kit. The [offline library](https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx-library.zip) includes all folders in `kits/`. Use [the playback guide](USAGE.md) to integrate a kit or [connect an agent](MCP.md).
+Open the [live sound browser](https://rezait00.github.io/rezsfx/) and choose **Kits** to audition individual sounds. The [offline library](https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx-library.zip) includes all folders in `kits/`. Use [the playback guide](USAGE.md) to integrate a kit or [connect an agent](MCP.md).
 
 | Download | WAVs | Event names |
 | --- | ---: | --- |

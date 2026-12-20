@@ -33,6 +33,14 @@ Update the pinned asset URLs in the skill and user guides when changing versions
 
 Install both tarballs in fresh temporary projects. Pass the installed absolute entry point to `node tools/smoke.mjs /path/to/node_modules/rezsfx/bin/rezsfx.mjs`. Run the same check against an unpacked desktop bundle. Add `--live` to exercise the cockpit preview, a spaceship kit export and an attributed mix once the tag is public. Verify the public asset hashes. Check the ZIP offline with a fresh extraction.
 
+## Update the live sound browser
+
+[GitHub Pages](https://rezait00.github.io/rezsfx/) serves the root of the `gh-pages` branch. The page is a copy of a release, so publishing a new tag alone leaves the live catalog unchanged.
+
+After verifying the public tag and kit downloads, run `node tools/pages.mjs` in the release checkout with `dist/rezsfx.html` and `dist/SHA256SUMS.txt` in place. It checks the browser checksum and versioned URLs, then adds the tab icon and link preview metadata. Copy `index.html`, `browser.png`, `.nojekyll` and `LICENSE` from `build/pages/` to the root of `gh-pages`. Commit and push that branch. Keep the offline ZIP's page local because its audio paths point to an extracted folder.
+
+After the Pages deployment succeeds, run `node tools/pages.mjs --verify` to compare the public page, preview image and license against the expected files. Play a sound, search for a sound ID, save a credit and download a kit in a fresh browser session.
+
 ## Rebuild source banks only when needed
 
 See the [source register](../SOURCES.md) and each collection's notice. Rebuilding source audio requires extra tools, storage and possibly upstream access. Keep source caches outside the repository. Rebuild the game, field and sports collections before Orbit. Build Close cuts from the installed field collection. After changing assets, run `python tools/analyze.py --refresh` with NumPy and SoundFile, then repeat the verification steps above. Audio encoder and numeric library versions can affect output bytes.
