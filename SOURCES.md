@@ -25,6 +25,8 @@ CLI and MCP exports include a credits file. The browser can save credits for a s
 
 ## Track a sound
 
+The [Crossing demonstration](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) uses only CC0 inputs. Its mix is also dedicated under CC0 1.0. The [render record](https://github.com/RezAIT00/rezsfx/blob/main/showcase/rezsfx-crossing.json) and [credits](https://github.com/RezAIT00/rezsfx/blob/main/showcase/rezsfx-crossing-credits.txt) identify each input and edit. Demonstration renders are excluded from the catalog count.
+
 Run `rezsfx info orbit-airlock-open --json` or use `sound_info`. The catalog stores a creator, source link, original name, pack, license and SHA-256 for each file. Each collection has an `index.json`. The manifest for an export identifies the output file digest separately from the catalog digest. Keep both when converting formats.
 
 The project excludes candidate sounds with unclear redistribution rights or conflicting notices at review time. A license tag and a hash are evidence to review. If you notice incorrect attribution, an upstream license conflict or private content, [open an issue](https://github.com/RezAIT00/rezsfx/issues) with the ID and a source link. Avoid reposting the disputed audio.

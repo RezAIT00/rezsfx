@@ -1,0 +1,102 @@
+{
+  "name": "crossing",
+  "layers": [
+    {
+      "id": "orbit-woodland",
+      "gainDb": -13,
+      "lengthMs": 9330,
+      "fadeInMs": 180,
+      "fadeOutMs": 1170
+    },
+    {
+      "id": "cut-leaves-1",
+      "atMs": 320,
+      "pan": -0.3,
+      "gainDb": -5
+    },
+    {
+      "id": "cut-leaves-3",
+      "atMs": 918,
+      "pan": -0.09,
+      "gainDb": -5
+    },
+    {
+      "id": "cut-leaves-6",
+      "atMs": 1443,
+      "pan": -0.25,
+      "gainDb": -6
+    },
+    {
+      "id": "cut-mud-1",
+      "atMs": 1964,
+      "pan": -0.06,
+      "gainDb": -5
+    },
+    {
+      "id": "cut-mud-3",
+      "atMs": 2423,
+      "pan": -0.2,
+      "gainDb": -6
+    },
+    {
+      "id": "cut-mud-2",
+      "atMs": 2894,
+      "pan": 0.02,
+      "gainDb": -4
+    },
+    {
+      "id": "cut-puddle-1",
+      "atMs": 3314,
+      "pan": -0.08,
+      "gainDb": -3
+    },
+    {
+      "id": "cut-puddle-2",
+      "atMs": 3743,
+      "pan": 0.16,
+      "gainDb": -4
+    },
+    {
+      "id": "cut-splash-run-3",
+      "atMs": 4115,
+      "pan": -0.02,
+      "gainDb": -4
+    },
+    {
+      "id": "cut-splash-run-4",
+      "atMs": 4430,
+      "pan": 0.2,
+      "gainDb": -3
+    },
+    {
+      "id": "cut-splash-run-5",
+      "atMs": 4753,
+      "pan": 0,
+      "gainDb": -3
+    },
+    {
+      "id": "orbit-leap",
+      "atMs": 4932,
+      "pan": 0.21,
+      "gainDb": -7
+    },
+    {
+      "id": "orbit-landing",
+      "atMs": 5613,
+      "pan": 0.3,
+      "gainDb": -4
+    },
+    {
+      "id": "cut-nail-4",
+      "atMs": 5698,
+      "pan": 0.42,
+      "gainDb": -7
+    },
+    {
+      "id": "cut-chain-3",
+      "atMs": 5836,
+      "pan": 0.55,
+      "gainDb": -8
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **15,378 sounds for games, apps and film.** Give a coding agent a library it can search, hear and export through MCP. Pick a kit and trigger events like `step`, `shieldHit` or `reload`. Each export includes the audio, a machine-readable manifest and credits.
 
-[Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Download the sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
+[Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Hear footsteps change surfaces](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) · [Download the sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
 
 ## Try it in a project
 
@@ -69,10 +69,16 @@ There are 90 source packs and 22 categories. They include 3,091 footstep clips, 
 
 A convincing footstep can still sound mechanical when the same file plays on every frame. The [Web Audio player](docs/USAGE.md) preloads a kit, shuffles its takes, avoids immediate repeats where alternatives exist, limits simultaneous voices and manages loop stops. Other engines can use the WAVs and event maps directly.
 
-A ship departure needs several actions in sequence. The [17-second example](examples/departure.json) combines 16 layers with position, gain and fades. From a checkout, run the following.
+Two editable examples show how to build a scene.
+
+- [Crossing](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) moves from leaves to mud to a sprint through water. The [score](examples/crossing.json) shortens the gap between contacts as the pace picks up. Listen for the jump, landing and chain rattle. [Render manifest](showcase/rezsfx-crossing.json) · [Credits](showcase/rezsfx-crossing-credits.txt).
+- [Departure](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) takes you from a reactor room through an airlock and into orbit. The [17-second score](examples/departure.json) places 16 layers with position, gain and fades.
+
+Run either score from the repository root, or pass its JSON directly to the MCP tool `export_mix`.
 
 ```sh
 node bin/rezsfx.mjs mix examples/departure.json
+node bin/rezsfx.mjs mix examples/crossing.json
 node bin/rezsfx.mjs export orbit-airlock-open cut-puddle-1 --format wav --folder assets/sfx
 ```
 

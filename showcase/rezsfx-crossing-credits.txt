@@ -1,0 +1,126 @@
+rezsfx-crossing.wav
+Edited and mixed from the sources below. Changes are recorded in rezsfx-crossing.json.
+
+Sound credits
+
+orbit-woodland.wav — Forest at night · crickets and wind
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.
+
+cut-leaves-1.wav — Boots on crunchy leaves · 1
+lolamadeus
+https://freesound.org/s/179339/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-leaves-3.wav — Boots on crunchy leaves · 3
+lolamadeus
+https://freesound.org/s/179339/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-leaves-6.wav — Boots on crunchy leaves · 6
+lolamadeus
+https://freesound.org/s/179339/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-mud-1.wav — Footstep in sticky mud · 1
+aust_paul
+https://freesound.org/s/30934/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-mud-3.wav — Footstep in sticky mud · 3
+aust_paul
+https://freesound.org/s/30934/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-mud-2.wav — Footstep in sticky mud · 2
+aust_paul
+https://freesound.org/s/30934/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-puddle-1.wav — Step in a puddle · 1
+hintringer
+https://freesound.org/s/249911/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-puddle-2.wav — Step in a puddle · 2
+hintringer
+https://freesound.org/s/249911/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-splash-run-3.wav — Running through a puddle · 3
+hintringer
+https://freesound.org/s/249930/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-splash-run-4.wav — Running through a puddle · 4
+hintringer
+https://freesound.org/s/249930/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-splash-run-5.wav — Running through a puddle · 5
+hintringer
+https://freesound.org/s/249930/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+orbit-leap.wav — Boot push-off and jump
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.
+
+orbit-landing.wav — Heavy landing on concrete
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.
+
+cut-nail-4.wav — Hammer driving a nail · 4
+14FPanskaSilovsky_Petr
+https://freesound.org/s/419927/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-chain-3.wav — Chain dropping · 3
+satanicupsman
+https://freesound.org/s/147589/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
