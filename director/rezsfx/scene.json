@@ -1,0 +1,3001 @@
+{
+  "schema": 1,
+  "kit": "director",
+  "events": {
+    "door:knock": {
+      "minGapMs": 75,
+      "voices": 3,
+      "gainDb": -2,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-1-1",
+          "file": "cue-1-1.wav",
+          "durationMs": 311,
+          "loop": false,
+          "sha256": "7d10d18c85292cb6006b44b54008fa7ebcb7133e010a6c34f0568e1b887c522a",
+          "layers": [
+            {
+              "id": "cut-knock-1",
+              "atMs": 0,
+              "startMs": 10,
+              "lengthMs": 6000,
+              "gainDb": 2.9,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-1-2",
+          "file": "cue-1-2.wav",
+          "durationMs": 357.0208333333333,
+          "loop": false,
+          "sha256": "1b4426a7c9a1bfa4fa32f2166c18b21b161a5eca9fa4635e9e0b1d28abfa2649",
+          "layers": [
+            {
+              "id": "cut-knock-2",
+              "atMs": 0,
+              "startMs": 9,
+              "lengthMs": 6000,
+              "gainDb": 2.6,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-1-3",
+          "file": "cue-1-3.wav",
+          "durationMs": 338.0208333333333,
+          "loop": false,
+          "sha256": "84121c7700c7158e61409ece5ad6266d2d539d741365b205a81eae5d6ef6dc19",
+          "layers": [
+            {
+              "id": "cut-knock-3",
+              "atMs": 0,
+              "startMs": 7,
+              "lengthMs": 6000,
+              "gainDb": 3.7,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-1-4",
+          "file": "cue-1-4.wav",
+          "durationMs": 316,
+          "loop": false,
+          "sha256": "a43c4c5e34838aac801d0ca9edc147d0fbb0f53ae70ac6bc1b11bf5aa2b7ac29",
+          "layers": [
+            {
+              "id": "cut-knock-4",
+              "atMs": 0,
+              "startMs": 15,
+              "lengthMs": 6000,
+              "gainDb": 3.4,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "openDoor": {
+      "minGapMs": 265,
+      "voices": 3,
+      "gainDb": -2,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-2-1",
+          "file": "cue-2-1.wav",
+          "durationMs": 1300,
+          "loop": false,
+          "sha256": "06bb0732bd108662f7d382da036cddbd15340e326d17bf684af023ced3d2598c",
+          "layers": [
+            {
+              "id": "cut-hinge-1",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -2.5,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "rez-lock-release-1",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 1.13,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-2-2",
+          "file": "cue-2-2.wav",
+          "durationMs": 2048.0208333333335,
+          "loop": false,
+          "sha256": "9a1f0273ae17f518ae2814aa7f9cf1d107354ca45625696fd019b7dbb72ca959",
+          "layers": [
+            {
+              "id": "cut-hinge-2",
+              "atMs": 0,
+              "startMs": 4,
+              "lengthMs": 6000,
+              "gainDb": -2.2,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "rez-lock-release-2",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 1.13,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-2-3",
+          "file": "cue-2-3.wav",
+          "durationMs": 2250,
+          "loop": false,
+          "sha256": "3d46593e3e91013266839b40329c426991e83885cc3aa9f2b54ad77f67f11d34",
+          "layers": [
+            {
+              "id": "cut-hinge-3",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": 0.3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "rez-lock-release-3",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 1.13,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-2-4",
+          "file": "cue-2-4.wav",
+          "durationMs": 1644,
+          "loop": false,
+          "sha256": "3f163c68108d58d39c6818c5af4b3fa49ade51e769c4741c49662a05114fb1de",
+          "layers": [
+            {
+              "id": "cut-hinge-4",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "rez-lock-release-1",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 1.13,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "step": {
+      "minGapMs": 95,
+      "voices": 4,
+      "gainDb": -4,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-3-1",
+          "file": "cue-3-1.wav",
+          "durationMs": 273,
+          "loop": false,
+          "sha256": "304f0ec36184ec495ccb13bbb90d5bb9a3793b722216eb96226a9b82285b148a",
+          "layers": [
+            {
+              "id": "rez-boot-wood-1",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": 3.3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-3-2",
+          "file": "cue-3-2.wav",
+          "durationMs": 283,
+          "loop": false,
+          "sha256": "1876a609cade313e5e41a729034ea4179257074ba447935d582904beba886855",
+          "layers": [
+            {
+              "id": "rez-boot-wood-2",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": 3.4,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-3-3",
+          "file": "cue-3-3.wav",
+          "durationMs": 275,
+          "loop": false,
+          "sha256": "3a3717d7586a6a424b69b9dfa6fe81e353ea5b5fef58e62abb6b808218729b2c",
+          "layers": [
+            {
+              "id": "rez-boot-wood-3",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": 3.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-3-4",
+          "file": "cue-3-4.wav",
+          "durationMs": 287.7083333333333,
+          "loop": false,
+          "sha256": "51222b5d6816f13a85d88e5cc300e7e74cc15d1b0bfe0237a78f3be4079acaba",
+          "layers": [
+            {
+              "id": "rez-boot-wood-4",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": 3.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "pullChair": {
+      "minGapMs": 80,
+      "voices": 3,
+      "gainDb": -3,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-4-1",
+          "file": "cue-4-1.wav",
+          "durationMs": 1250,
+          "loop": false,
+          "sha256": "ef3e1c7db19445e155c475d73aa7bb28745a7dd2c659331c69c6fa25b472a7bb",
+          "layers": [
+            {
+              "id": "game-arsenal-sword-table-leg-scrape-01",
+              "atMs": 0,
+              "startMs": 89,
+              "lengthMs": 1250,
+              "gainDb": 0,
+              "pan": 0,
+              "speed": 1.12,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-000",
+              "atMs": 812,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -10,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": -0.728,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-4-2",
+          "file": "cue-4-2.wav",
+          "durationMs": 1250,
+          "loop": false,
+          "sha256": "3243e7bf94fd0b2dec1cc4f3c2e73139522b8feb2e2241af3d1106add9fc1dec",
+          "layers": [
+            {
+              "id": "game-arsenal-sword-table-leg-scrape-01",
+              "atMs": 0,
+              "startMs": 89,
+              "lengthMs": 1250,
+              "gainDb": 0,
+              "pan": 0,
+              "speed": 1.12,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-001",
+              "atMs": 812,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -10,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": -0.728,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-4-3",
+          "file": "cue-4-3.wav",
+          "durationMs": 1250,
+          "loop": false,
+          "sha256": "5393619b5ba6ce0d6f5ec0f1a1583c25b0524005b1540b84bcdfb0a27cf648f7",
+          "layers": [
+            {
+              "id": "game-arsenal-sword-table-leg-scrape-01",
+              "atMs": 0,
+              "startMs": 89,
+              "lengthMs": 1250,
+              "gainDb": 0,
+              "pan": 0,
+              "speed": 1.12,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-002",
+              "atMs": 812,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -10,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": -0.728,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-4-4",
+          "file": "cue-4-4.wav",
+          "durationMs": 1250,
+          "loop": false,
+          "sha256": "343896cbd7bc9b2c5752fd499bdab672e7da40f4b723f9227e806d40ff757e77",
+          "layers": [
+            {
+              "id": "game-arsenal-sword-table-leg-scrape-01",
+              "atMs": 0,
+              "startMs": 89,
+              "lengthMs": 1250,
+              "gainDb": 0,
+              "pan": 0,
+              "speed": 1.12,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-003",
+              "atMs": 812,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -10,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": -0.728,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "payCoin": {
+      "minGapMs": 80,
+      "voices": 2,
+      "gainDb": -4,
+      "loop": false,
+      "auto": false,
+      "vary": false,
+      "takes": [
+        {
+          "id": "cue-5-1",
+          "file": "cue-5-1.wav",
+          "durationMs": 630.4791666666666,
+          "loop": false,
+          "sha256": "5af2a30bed781ffacf8f6e58274979d3a56c52004df6248e8062844d38a2cc74",
+          "layers": [
+            {
+              "id": "orbit-loot",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -1,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "laugh": {
+      "minGapMs": 300,
+      "voices": 1,
+      "gainDb": -2,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-6-1",
+          "file": "cue-6-1.wav",
+          "durationMs": 1698.0208333333333,
+          "loop": false,
+          "sha256": "1bd08f43d41f3a1f358cdfad395819b89e2ed4dd07ea84d312179dc2ab3f659f",
+          "layers": [
+            {
+              "id": "cut-laugh-1",
+              "atMs": 0,
+              "startMs": 22,
+              "lengthMs": 6000,
+              "gainDb": 2.5,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-6-2",
+          "file": "cue-6-2.wav",
+          "durationMs": 1170,
+          "loop": false,
+          "sha256": "7ba84aa70e3aad31a723bd5dffcd21078c716f1bcdaeabb9582d4bd06003aec6",
+          "layers": [
+            {
+              "id": "cut-laugh-2",
+              "atMs": 0,
+              "startMs": 14,
+              "lengthMs": 6000,
+              "gainDb": -2.3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "pourAle": {
+      "minGapMs": 80,
+      "voices": 3,
+      "gainDb": -3,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-7-1",
+          "file": "cue-7-1.wav",
+          "durationMs": 1463.2083333333333,
+          "loop": false,
+          "sha256": "63f6f08a585e52420031a2458cc265ea8924e98a2ac420b7b0806f87108cc9d2",
+          "layers": [
+            {
+              "id": "game-equipment-water-pour-01",
+              "atMs": 0,
+              "startMs": 147,
+              "lengthMs": 6000,
+              "gainDb": 2.2,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": -3.853,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "setTankard": {
+      "minGapMs": 70,
+      "voices": 3,
+      "gainDb": -2,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-8-1",
+          "file": "cue-8-1.wav",
+          "durationMs": 724.625,
+          "loop": false,
+          "sha256": "339cc1d8f2005c3bb36df3fa5c67440942a120d140f2e28e9e362283aebbdb87",
+          "layers": [
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-000",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-glass-medium-000",
+              "atMs": 28,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 0.78,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-8-2",
+          "file": "cue-8-2.wav",
+          "durationMs": 724.625,
+          "loop": false,
+          "sha256": "c7aa411e0bb0f704ebbbda7628504980479640ebd751b2986a40109d7d86bf69",
+          "layers": [
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-001",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-glass-medium-001",
+              "atMs": 28,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 0.78,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-8-3",
+          "file": "cue-8-3.wav",
+          "durationMs": 724.625,
+          "loop": false,
+          "sha256": "d970af5ddde265642183599b211f8e7a503dc0fdf49204dd616f2c2f4b4fc89a",
+          "layers": [
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-002",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-glass-medium-002",
+              "atMs": 28,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 0.78,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-8-4",
+          "file": "cue-8-4.wav",
+          "durationMs": 724.625,
+          "loop": false,
+          "sha256": "5e16b96783a422f8aa30867f67221fd32882d590f133f809e43dd085475555d7",
+          "layers": [
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-003",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -3,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-glass-medium-003",
+              "atMs": 28,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -6,
+              "pan": 0,
+              "speed": 0.78,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "closeDoor": {
+      "minGapMs": 170,
+      "voices": 3,
+      "gainDb": -2,
+      "loop": false,
+      "auto": false,
+      "vary": true,
+      "takes": [
+        {
+          "id": "cue-9-1",
+          "file": "cue-9-1.wav",
+          "durationMs": 1053.7916666666667,
+          "loop": false,
+          "sha256": "c8b7de2c8b51ca40cbfe0b23bd701e2136f05f20f5018de6f00bbc301a880b7b",
+          "layers": [
+            {
+              "id": "field-door-close-harsh-near-406595",
+              "atMs": 0,
+              "startMs": 25,
+              "lengthMs": 6000,
+              "gainDb": -1.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-000",
+              "atMs": 80,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -9,
+              "pan": 0,
+              "speed": 0.85,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-9-2",
+          "file": "cue-9-2.wav",
+          "durationMs": 1053.7916666666667,
+          "loop": false,
+          "sha256": "4e3d1bbfd1dc9c5ac2b664a79f84beb84043c391b7147e1443e707e122d380b1",
+          "layers": [
+            {
+              "id": "field-door-close-harsh-near-406595",
+              "atMs": 0,
+              "startMs": 25,
+              "lengthMs": 6000,
+              "gainDb": -1.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-001",
+              "atMs": 80,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -9,
+              "pan": 0,
+              "speed": 0.85,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-9-3",
+          "file": "cue-9-3.wav",
+          "durationMs": 1053.7916666666667,
+          "loop": false,
+          "sha256": "97e4ea65fc1982d90a179c15bbe2c5221193ddba1dccd6546ca7035757e1ef3b",
+          "layers": [
+            {
+              "id": "field-door-close-harsh-near-406595",
+              "atMs": 0,
+              "startMs": 25,
+              "lengthMs": 6000,
+              "gainDb": -1.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-002",
+              "atMs": 80,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -9,
+              "pan": 0,
+              "speed": 0.85,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        },
+        {
+          "id": "cue-9-4",
+          "file": "cue-9-4.wav",
+          "durationMs": 1053.7916666666667,
+          "loop": false,
+          "sha256": "0ea080b4e59133802a10c951f16dd517e7d74abbdcebd7c535af4cb9fe730510",
+          "layers": [
+            {
+              "id": "field-door-close-harsh-near-406595",
+              "atMs": 0,
+              "startMs": 25,
+              "lengthMs": 6000,
+              "gainDb": -1.8,
+              "pan": 0,
+              "speed": 1,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            },
+            {
+              "id": "game-kenney-impact-impact-wood-heavy-003",
+              "atMs": 80,
+              "startMs": 0,
+              "lengthMs": 6000,
+              "gainDb": -9,
+              "pan": 0,
+              "speed": 0.85,
+              "fadeInMs": 1,
+              "fadeOutMs": 35
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "roomTone": {
+      "minGapMs": 700,
+      "voices": 1,
+      "gainDb": -15,
+      "loop": true,
+      "auto": true,
+      "vary": false,
+      "takes": [
+        {
+          "id": "cue-10-1",
+          "file": "cue-10-1.wav",
+          "durationMs": 18483.375,
+          "loop": true,
+          "sha256": "c369a0f0b955b8bae27552ccf486a8e0390ec4eccf6beea89c6cd0415d888c30",
+          "layers": [
+            {
+              "id": "field-restaurant-crowd-at-lunch-174229",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 20000,
+              "gainDb": 0,
+              "pan": 0.12,
+              "speed": 1,
+              "fadeInMs": 0,
+              "fadeOutMs": 0
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 16800
+        }
+      ]
+    },
+    "hearth": {
+      "minGapMs": 0,
+      "voices": 1,
+      "gainDb": -8,
+      "loop": true,
+      "auto": true,
+      "vary": false,
+      "takes": [
+        {
+          "id": "cue-11-1",
+          "file": "cue-11-1.wav",
+          "durationMs": 12000,
+          "loop": true,
+          "sha256": "e4ed26b86180d870e3106fe9d773878677602573f4bb0f56fccc34530f03c7a5",
+          "layers": [
+            {
+              "id": "orbit-camp",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 20000,
+              "gainDb": 0,
+              "pan": -0.46,
+              "speed": 1,
+              "fadeInMs": 0,
+              "fadeOutMs": 0
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    },
+    "rain": {
+      "minGapMs": 0,
+      "voices": 1,
+      "gainDb": -12,
+      "loop": true,
+      "auto": true,
+      "vary": false,
+      "takes": [
+        {
+          "id": "cue-12-1",
+          "file": "cue-12-1.wav",
+          "durationMs": 12000,
+          "loop": true,
+          "sha256": "9c2619a164e339d71f9d9bcf80a5124f4774fff3a4a8588608e75f24757da7ae",
+          "layers": [
+            {
+              "id": "orbit-rain",
+              "atMs": 0,
+              "startMs": 0,
+              "lengthMs": 20000,
+              "gainDb": 0,
+              "pan": 0.35,
+              "speed": 1,
+              "fadeInMs": 0,
+              "fadeOutMs": 0
+            }
+          ],
+          "trimDb": 0,
+          "crossfadeFrames": 0
+        }
+      ]
+    }
+  },
+  "plan": {
+    "entry": "index.html",
+    "folder": "rezsfx",
+    "style": "tavern",
+    "inspected": 3,
+    "cues": [
+      {
+        "name": "door:knock",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -2,
+        "voices": 3,
+        "minGapMs": 75,
+        "count": 4,
+        "layers": [
+          {
+            "source": "doors.knock",
+            "variants": [
+              {
+                "id": "cut-knock-1",
+                "startMs": 10,
+                "lengthMs": 6000,
+                "gainDb": 2.9,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-knock-2",
+                "startMs": 9,
+                "lengthMs": 6000,
+                "gainDb": 2.6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-knock-3",
+                "startMs": 7,
+                "lengthMs": 6000,
+                "gainDb": 3.7,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-knock-4",
+                "startMs": 15,
+                "lengthMs": 6000,
+                "gainDb": 3.4,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "openDoor",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -2,
+        "voices": 3,
+        "minGapMs": 265,
+        "count": 4,
+        "layers": [
+          {
+            "source": "doors.creak",
+            "variants": [
+              {
+                "id": "cut-hinge-1",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -2.5,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-hinge-2",
+                "startMs": 4,
+                "lengthMs": 6000,
+                "gainDb": -2.2,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-hinge-3",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": 0.3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-hinge-4",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          },
+          {
+            "source": "doors.unlock",
+            "variants": [
+              {
+                "id": "rez-lock-release-1",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0,
+                "speed": 1.13
+              },
+              {
+                "id": "rez-lock-release-2",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0,
+                "speed": 1.13
+              },
+              {
+                "id": "rez-lock-release-3",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0,
+                "speed": 1.13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "step",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -4,
+        "voices": 4,
+        "minGapMs": 95,
+        "count": 4,
+        "layers": [
+          {
+            "source": "footsteps.wood",
+            "variants": [
+              {
+                "id": "rez-boot-wood-1",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": 3.3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "rez-boot-wood-2",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": 3.4,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "rez-boot-wood-3",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": 3.8,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "rez-boot-wood-4",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": 3.8,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "pullChair",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -3,
+        "voices": 3,
+        "minGapMs": 80,
+        "count": 4,
+        "layers": [
+          {
+            "source": "game-arsenal-sword-table-leg-scrape-01",
+            "variants": [
+              {
+                "id": "game-arsenal-sword-table-leg-scrape-01",
+                "startMs": 89,
+                "lengthMs": 1250,
+                "gainDb": 0,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0,
+                "speed": 1.12
+              }
+            ]
+          },
+          {
+            "source": "impacts.wood",
+            "variants": [
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-000",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -10,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 812
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-001",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -10,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 812
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-002",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -10,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 812
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-003",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -10,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 812
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "payCoin",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -4,
+        "voices": 2,
+        "minGapMs": 80,
+        "count": 1,
+        "layers": [
+          {
+            "source": "ui.coin",
+            "variants": [
+              {
+                "id": "orbit-loot",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -1,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "laugh",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -2,
+        "voices": 1,
+        "minGapMs": 300,
+        "count": 2,
+        "layers": [
+          {
+            "source": "reactions.laugh",
+            "variants": [
+              {
+                "id": "cut-laugh-1",
+                "startMs": 22,
+                "lengthMs": 6000,
+                "gainDb": 2.5,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "cut-laugh-2",
+                "startMs": 14,
+                "lengthMs": 6000,
+                "gainDb": -2.3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "pourAle",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -3,
+        "voices": 3,
+        "minGapMs": 80,
+        "count": 1,
+        "layers": [
+          {
+            "source": "game-equipment-water-pour-01",
+            "variants": [
+              {
+                "id": "game-equipment-water-pour-01",
+                "startMs": 147,
+                "lengthMs": 6000,
+                "gainDb": 2.2,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "setTankard",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -2,
+        "voices": 3,
+        "minGapMs": 70,
+        "count": 4,
+        "layers": [
+          {
+            "source": "impacts.wood",
+            "variants": [
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-000",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-001",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-002",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-003",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -3,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          },
+          {
+            "source": "impacts.glass",
+            "variants": [
+              {
+                "id": "game-kenney-impact-impact-glass-medium-000",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 28,
+                "speed": 0.78
+              },
+              {
+                "id": "game-kenney-impact-impact-glass-medium-001",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 28,
+                "speed": 0.78
+              },
+              {
+                "id": "game-kenney-impact-impact-glass-medium-002",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 28,
+                "speed": 0.78
+              },
+              {
+                "id": "game-kenney-impact-impact-glass-medium-003",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -6,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 28,
+                "speed": 0.78
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "closeDoor",
+        "origin": "action",
+        "loop": false,
+        "gainDb": -2,
+        "voices": 3,
+        "minGapMs": 170,
+        "count": 4,
+        "layers": [
+          {
+            "source": "doors.slam",
+            "variants": [
+              {
+                "id": "field-door-close-harsh-near-406595",
+                "startMs": 25,
+                "lengthMs": 6000,
+                "gainDb": -1.8,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 0
+              }
+            ]
+          },
+          {
+            "source": "impacts.wood",
+            "variants": [
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-000",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -9,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 80,
+                "speed": 0.85
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-001",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -9,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 80,
+                "speed": 0.85
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-002",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -9,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 80,
+                "speed": 0.85
+              },
+              {
+                "id": "game-kenney-impact-impact-wood-heavy-003",
+                "startMs": 0,
+                "lengthMs": 6000,
+                "gainDb": -9,
+                "fadeOutMs": 35,
+                "fadeInMs": 1,
+                "atMs": 80,
+                "speed": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "roomTone",
+        "origin": "ambience",
+        "loop": true,
+        "gainDb": -15,
+        "voices": 1,
+        "minGapMs": 700,
+        "count": 1,
+        "layers": [
+          {
+            "source": "reactions.crowd",
+            "variants": [
+              {
+                "id": "field-restaurant-crowd-at-lunch-174229",
+                "startMs": 0,
+                "lengthMs": 20000,
+                "gainDb": 0,
+                "fadeOutMs": 0,
+                "fadeInMs": 0,
+                "atMs": 0,
+                "pan": 0.12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hearth",
+        "origin": "ambience",
+        "loop": true,
+        "gainDb": -8,
+        "voices": 1,
+        "minGapMs": 0,
+        "count": 1,
+        "layers": [
+          {
+            "source": "ambience.fire",
+            "variants": [
+              {
+                "id": "orbit-camp",
+                "startMs": 0,
+                "lengthMs": 20000,
+                "gainDb": 0,
+                "fadeOutMs": 0,
+                "fadeInMs": 0,
+                "atMs": 0,
+                "pan": -0.46
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "rain",
+        "origin": "ambience",
+        "loop": true,
+        "gainDb": -12,
+        "voices": 1,
+        "minGapMs": 0,
+        "count": 1,
+        "layers": [
+          {
+            "source": "ambience.rain",
+            "variants": [
+              {
+                "id": "orbit-rain",
+                "startMs": 0,
+                "lengthMs": 20000,
+                "gainDb": 0,
+                "fadeOutMs": 0,
+                "fadeInMs": 0,
+                "atMs": 0,
+                "pan": 0.35
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "hooks": [
+      {
+        "name": "door:knock",
+        "file": "game.js",
+        "line": 21,
+        "kind": "emit"
+      },
+      {
+        "name": "door:knock",
+        "file": "game.js",
+        "line": 22,
+        "kind": "emit"
+      },
+      {
+        "name": "openDoor",
+        "file": "game.js",
+        "line": 25,
+        "kind": "function"
+      },
+      {
+        "name": "step",
+        "file": "game.js",
+        "line": 30,
+        "kind": "function"
+      },
+      {
+        "name": "pullChair",
+        "file": "game.js",
+        "line": 38,
+        "kind": "function"
+      },
+      {
+        "name": "payCoin",
+        "file": "game.js",
+        "line": 42,
+        "kind": "function"
+      },
+      {
+        "name": "laugh",
+        "file": "game.js",
+        "line": 47,
+        "kind": "function"
+      },
+      {
+        "name": "pourAle",
+        "file": "game.js",
+        "line": 50,
+        "kind": "function"
+      },
+      {
+        "name": "setTankard",
+        "file": "game.js",
+        "line": 53,
+        "kind": "function"
+      },
+      {
+        "name": "closeDoor",
+        "file": "game.js",
+        "line": 56,
+        "kind": "function"
+      }
+    ],
+    "covered": [],
+    "unresolved": [
+      {
+        "name": "rnd",
+        "file": "landscape.js",
+        "line": 5,
+        "kind": "function"
+      },
+      {
+        "name": "rect",
+        "file": "landscape.js",
+        "line": 6,
+        "kind": "function"
+      },
+      {
+        "name": "polygon",
+        "file": "landscape.js",
+        "line": 7,
+        "kind": "function"
+      },
+      {
+        "name": "glow",
+        "file": "landscape.js",
+        "line": 14,
+        "kind": "function"
+      },
+      {
+        "name": "pine",
+        "file": "landscape.js",
+        "line": 22,
+        "kind": "function"
+      },
+      {
+        "name": "show",
+        "file": "game.js",
+        "line": 3,
+        "kind": "function"
+      },
+      {
+        "name": "start",
+        "file": "game.js",
+        "line": 15,
+        "kind": "function"
+      }
+    ],
+    "copies": [
+      {
+        "file": "index.rezsfx.html",
+        "original": "index.html"
+      },
+      {
+        "file": "game.rezsfx.js",
+        "original": "game.js"
+      }
+    ],
+    "warnings": []
+  },
+  "sources": [
+    {
+      "id": "cut-knock-1",
+      "title": "Knock on wood · 1",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "wood",
+        "door",
+        "knock",
+        "tap",
+        "hit",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 321,
+      "format": "wav",
+      "bytes": 28356,
+      "sha256": "7cf79b894b0da0a3a9d550726f8b49e2be6a853b5e6573407aeaa6245ee4c1c3",
+      "original": "wood knocking",
+      "license": "CC0-1.0",
+      "creator": "Sejebel",
+      "url": "https://freesound.org/s/395282/",
+      "loop": false,
+      "family": "knock",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 22,
+        "endMs": 161,
+        "peakMs": 29,
+        "peakDbfs": -3.5,
+        "rmsDbfs": -26.9
+      }
+    },
+    {
+      "id": "cut-knock-2",
+      "title": "Knock on wood · 2",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "wood",
+        "door",
+        "knock",
+        "tap",
+        "hit",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 366,
+      "format": "wav",
+      "bytes": 32326,
+      "sha256": "eb85b1a1624e8a70144364001877760eee51a284741016cb63a4007585a61aea",
+      "original": "wood knocking",
+      "license": "CC0-1.0",
+      "creator": "Sejebel",
+      "url": "https://freesound.org/s/395282/",
+      "loop": false,
+      "family": "knock",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 21,
+        "endMs": 162,
+        "peakMs": 30,
+        "peakDbfs": -3.5,
+        "rmsDbfs": -26.6
+      }
+    },
+    {
+      "id": "cut-knock-3",
+      "title": "Knock on wood · 3",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "wood",
+        "door",
+        "knock",
+        "tap",
+        "hit",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 345,
+      "format": "wav",
+      "bytes": 30474,
+      "sha256": "e5f2c4b7dfa023ac4a32631343a1cb08fce769cc91beabe7051b6522ef261351",
+      "original": "wood knocking",
+      "license": "CC0-1.0",
+      "creator": "Sejebel",
+      "url": "https://freesound.org/s/395282/",
+      "loop": false,
+      "family": "knock",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 19,
+        "endMs": 161,
+        "peakMs": 26,
+        "peakDbfs": -3.5,
+        "rmsDbfs": -27.7
+      }
+    },
+    {
+      "id": "cut-knock-4",
+      "title": "Knock on wood · 4",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "wood",
+        "door",
+        "knock",
+        "tap",
+        "hit",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 331,
+      "format": "wav",
+      "bytes": 29238,
+      "sha256": "a9aca1d7512756c8a499b4b40ac40a3e2567aba31f0e60f177add512cbdb3843",
+      "original": "wood knocking",
+      "license": "CC0-1.0",
+      "creator": "Sejebel",
+      "url": "https://freesound.org/s/395282/",
+      "loop": false,
+      "family": "knock",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 27,
+        "endMs": 166,
+        "peakMs": 33,
+        "peakDbfs": -3.5,
+        "rmsDbfs": -27.4
+      }
+    },
+    {
+      "id": "cut-hinge-1",
+      "title": "Door hinge squeak · 1",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "door",
+        "creak",
+        "hinge",
+        "squeak",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 1300,
+      "format": "wav",
+      "bytes": 114704,
+      "sha256": "b07335965442678e5c04cb80ad39ccc72f0e2c4e147d4cb440a1edae4bb2b56f",
+      "original": "Door squeak",
+      "license": "CC0-1.0",
+      "creator": "idabrandao",
+      "url": "https://freesound.org/s/382980/",
+      "loop": false,
+      "family": "hinge",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 6,
+        "endMs": 1199,
+        "peakMs": 339,
+        "peakDbfs": -4.5,
+        "rmsDbfs": -21.5
+      }
+    },
+    {
+      "id": "rez-lock-release-1",
+      "title": "A heavy lock turns and the metal bolt snaps back · 1",
+      "category": "doors",
+      "pack": "rez-lockbox",
+      "tags": [
+        "unlock",
+        "lock",
+        "key",
+        "click",
+        "latch",
+        "bolt",
+        "release",
+        "chest",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 556,
+      "format": "wav",
+      "bytes": 53432,
+      "sha256": "4002a75d35bd311f8881e0dd0306e707a7ab58243148d35d33785c9acebcfb0e",
+      "original": "recipes.json#lock.release",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "lock.release",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 396,
+        "peakMs": 259,
+        "peakDbfs": -7,
+        "rmsDbfs": -29.7
+      }
+    },
+    {
+      "id": "cut-hinge-2",
+      "title": "Door hinge squeak · 2",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "door",
+        "creak",
+        "hinge",
+        "squeak",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 2052,
+      "format": "wav",
+      "bytes": 181030,
+      "sha256": "de52585247d33cffe3ae3b1ce159f3464f8892d16e74a85044e837a97dccd0a6",
+      "original": "Door squeak",
+      "license": "CC0-1.0",
+      "creator": "idabrandao",
+      "url": "https://freesound.org/s/382980/",
+      "loop": false,
+      "family": "hinge",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 16,
+        "endMs": 1967,
+        "peakMs": 1040,
+        "peakDbfs": -4.7,
+        "rmsDbfs": -21.8
+      }
+    },
+    {
+      "id": "rez-lock-release-2",
+      "title": "A heavy lock turns and the metal bolt snaps back · 2",
+      "category": "doors",
+      "pack": "rez-lockbox",
+      "tags": [
+        "unlock",
+        "lock",
+        "key",
+        "click",
+        "latch",
+        "bolt",
+        "release",
+        "chest",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 518,
+      "format": "wav",
+      "bytes": 49806,
+      "sha256": "4eed4c6bbfb291005fbff11988767f8331e7351556fc644bdc7237a02baf5fd3",
+      "original": "recipes.json#lock.release",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "lock.release",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 11,
+        "endMs": 358,
+        "peakMs": 248,
+        "peakDbfs": -7,
+        "rmsDbfs": -30.3
+      }
+    },
+    {
+      "id": "cut-hinge-3",
+      "title": "Door hinge squeak · 3",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "door",
+        "creak",
+        "hinge",
+        "squeak",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 2250,
+      "format": "wav",
+      "bytes": 198494,
+      "sha256": "c06c37ad2e0caf0c01de7d5251464d734b94e07b45a331b8265b8eb325189550",
+      "original": "Door squeak",
+      "license": "CC0-1.0",
+      "creator": "idabrandao",
+      "url": "https://freesound.org/s/382980/",
+      "loop": false,
+      "family": "hinge",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 9,
+        "endMs": 2130,
+        "peakMs": 377,
+        "peakDbfs": -5.3,
+        "rmsDbfs": -24.3
+      }
+    },
+    {
+      "id": "rez-lock-release-3",
+      "title": "A heavy lock turns and the metal bolt snaps back · 3",
+      "category": "doors",
+      "pack": "rez-lockbox",
+      "tags": [
+        "unlock",
+        "lock",
+        "key",
+        "click",
+        "latch",
+        "bolt",
+        "release",
+        "chest",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 557,
+      "format": "wav",
+      "bytes": 53484,
+      "sha256": "0bdbb1dd9a411babde89b1148f7a2b417f3c2c362952f21d5e96bcba202b99c3",
+      "original": "recipes.json#lock.release",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "lock.release",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 12,
+        "endMs": 387,
+        "peakMs": 266,
+        "peakDbfs": -7,
+        "rmsDbfs": -30.7
+      }
+    },
+    {
+      "id": "cut-hinge-4",
+      "title": "Door hinge squeak · 4",
+      "category": "doors",
+      "pack": "rez-cuts",
+      "tags": [
+        "door",
+        "creak",
+        "hinge",
+        "squeak",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 1644,
+      "format": "wav",
+      "bytes": 145044,
+      "sha256": "a09e0747d0cfbe0495caa1ea61617568847d016001223731be52d55759dc10e8",
+      "original": "Door squeak",
+      "license": "CC0-1.0",
+      "creator": "idabrandao",
+      "url": "https://freesound.org/s/382980/",
+      "loop": false,
+      "family": "hinge",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 1624,
+        "peakMs": 1404,
+        "peakDbfs": -5.3,
+        "rmsDbfs": -21
+      }
+    },
+    {
+      "id": "rez-boot-wood-1",
+      "title": "Boots on floorboards with a soft brush of clothing · 1",
+      "category": "footsteps",
+      "pack": "rez-lockbox",
+      "tags": [
+        "footsteps",
+        "walk",
+        "run",
+        "wood",
+        "leather",
+        "boot",
+        "step",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 273,
+      "format": "wav",
+      "bytes": 26252,
+      "sha256": "89488302f36abad6aa1901f04a5b5cd5658051db59ee577a21e5fca31a261bb4",
+      "original": "recipes.json#boot.wood",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "boot.wood",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 248,
+        "peakMs": 8,
+        "peakDbfs": -9,
+        "rmsDbfs": -27.3
+      }
+    },
+    {
+      "id": "rez-boot-wood-2",
+      "title": "Boots on floorboards with a soft brush of clothing · 2",
+      "category": "footsteps",
+      "pack": "rez-lockbox",
+      "tags": [
+        "footsteps",
+        "walk",
+        "run",
+        "wood",
+        "leather",
+        "boot",
+        "step",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 283,
+      "format": "wav",
+      "bytes": 27212,
+      "sha256": "cb8afae3958d156f17209440c787aafd6a001c8895232b94fcc7f9d3079acefd",
+      "original": "recipes.json#boot.wood",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "boot.wood",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 262,
+        "peakMs": 8,
+        "peakDbfs": -9,
+        "rmsDbfs": -27.4
+      }
+    },
+    {
+      "id": "rez-boot-wood-3",
+      "title": "Boots on floorboards with a soft brush of clothing · 3",
+      "category": "footsteps",
+      "pack": "rez-lockbox",
+      "tags": [
+        "footsteps",
+        "walk",
+        "run",
+        "wood",
+        "leather",
+        "boot",
+        "step",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 275,
+      "format": "wav",
+      "bytes": 26444,
+      "sha256": "c2e9139365d4636e06454e121b22d965e2c4e39b90ad11eefd29c8a61e3aed01",
+      "original": "recipes.json#boot.wood",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "boot.wood",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 248,
+        "peakMs": 9,
+        "peakDbfs": -9,
+        "rmsDbfs": -27.8
+      }
+    },
+    {
+      "id": "rez-boot-wood-4",
+      "title": "Boots on floorboards with a soft brush of clothing · 4",
+      "category": "footsteps",
+      "pack": "rez-lockbox",
+      "tags": [
+        "footsteps",
+        "walk",
+        "run",
+        "wood",
+        "leather",
+        "boot",
+        "step",
+        "fantasy",
+        "rpg",
+        "layered"
+      ],
+      "durationMs": 288,
+      "format": "wav",
+      "bytes": 27664,
+      "sha256": "0d8f0b96d21d9195d7906cdf2b1893c5ad04e85c328d80f0a10265f9d7aec697",
+      "original": "recipes.json#boot.wood",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX / Kenney",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/studio",
+      "loop": false,
+      "family": "boot.wood",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 248,
+        "peakMs": 98,
+        "peakDbfs": -9,
+        "rmsDbfs": -27.8
+      }
+    },
+    {
+      "id": "game-arsenal-sword-table-leg-scrape-01",
+      "title": "Sword Table Leg Scrape 01",
+      "category": "weapons",
+      "pack": "game-arsenal",
+      "tags": [
+        "weapons",
+        "rpg",
+        "fantasy",
+        "inventory",
+        "combat",
+        "sword",
+        "blade",
+        "table",
+        "leg",
+        "scrape",
+        "medium-length",
+        "bright"
+      ],
+      "durationMs": 3698,
+      "format": "ogg",
+      "bytes": 46488,
+      "sha256": "34dfe578ef8b1d41d370e4fc03427f76e4ea415f8f8e103232a7bdd39dc031fd",
+      "original": "sfx/sword-table-leg-scrape-01.wav",
+      "license": "CC0-1.0",
+      "creator": "Vehicle",
+      "url": "https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 101,
+        "endMs": 1352,
+        "peakMs": 368,
+        "peakDbfs": -0.9,
+        "rmsDbfs": -28.7
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-wood-heavy-000",
+      "title": "Impact Wood Heavy 000",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "wood",
+        "wooden",
+        "heavy",
+        "short",
+        "bassy"
+      ],
+      "durationMs": 313,
+      "format": "ogg",
+      "bytes": 6233,
+      "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d",
+      "original": "Audio/impactWood_heavy_000.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 157,
+        "peakMs": 4,
+        "peakDbfs": -0.9,
+        "rmsDbfs": -19.6
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-wood-heavy-001",
+      "title": "Impact Wood Heavy 001",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "wood",
+        "wooden",
+        "heavy",
+        "short",
+        "bassy"
+      ],
+      "durationMs": 313,
+      "format": "ogg",
+      "bytes": 6239,
+      "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015",
+      "original": "Audio/impactWood_heavy_001.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 153,
+        "peakMs": 4,
+        "peakDbfs": -0.9,
+        "rmsDbfs": -19.8
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-wood-heavy-002",
+      "title": "Impact Wood Heavy 002",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "wood",
+        "wooden",
+        "heavy",
+        "short",
+        "bassy"
+      ],
+      "durationMs": 313,
+      "format": "ogg",
+      "bytes": 6146,
+      "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4",
+      "original": "Audio/impactWood_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 139,
+        "peakMs": 5,
+        "peakDbfs": -1,
+        "rmsDbfs": -18.9
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-wood-heavy-003",
+      "title": "Impact Wood Heavy 003",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "wood",
+        "wooden",
+        "heavy",
+        "short",
+        "bassy"
+      ],
+      "durationMs": 313,
+      "format": "ogg",
+      "bytes": 6181,
+      "sha256": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0",
+      "original": "Audio/impactWood_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 144,
+        "peakMs": 3,
+        "peakDbfs": -0.9,
+        "rmsDbfs": -20.4
+      }
+    },
+    {
+      "id": "orbit-loot",
+      "title": "Coin pickup · small change",
+      "category": "ui",
+      "pack": "rez-orbit",
+      "tags": [
+        "designed",
+        "one-shot",
+        "pickup",
+        "loot",
+        "pick-up",
+        "gold",
+        "coin",
+        "collect",
+        "reward",
+        "money",
+        "rpg",
+        "item",
+        "coins"
+      ],
+      "durationMs": 630,
+      "format": "wav",
+      "bytes": 121096,
+      "sha256": "ad46c9587fdaa694e66434985e44209f1680d3993fd6ea8b988a74224484b691",
+      "original": "loot.wav",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit",
+      "loop": false,
+      "family": "loot",
+      "syncMs": 6,
+      "changes": "Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "startMs": 8,
+        "endMs": 452,
+        "peakMs": 22,
+        "peakDbfs": -4.3,
+        "rmsDbfs": -23
+      }
+    },
+    {
+      "id": "cut-laugh-1",
+      "title": "Short laugh · 1",
+      "category": "voices",
+      "pack": "rez-cuts",
+      "tags": [
+        "human",
+        "laugh",
+        "laughing",
+        "male",
+        "chuckle",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 1720,
+      "format": "wav",
+      "bytes": 151748,
+      "sha256": "137c6408eae9f170edf6624b052ae27ff84c0c569bdaa2bdc14f008122cfed43",
+      "original": "Human_Male_Laughing_1.wav",
+      "license": "CC0-1.0",
+      "creator": "SilentStrikeZ",
+      "url": "https://freesound.org/s/389640/",
+      "loop": false,
+      "family": "laugh",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 34,
+        "endMs": 1714,
+        "peakMs": 562,
+        "peakDbfs": -4.9,
+        "rmsDbfs": -26.5
+      }
+    },
+    {
+      "id": "cut-laugh-2",
+      "title": "Short laugh · 2",
+      "category": "voices",
+      "pack": "rez-cuts",
+      "tags": [
+        "human",
+        "laugh",
+        "laughing",
+        "male",
+        "chuckle",
+        "edited",
+        "one-shot"
+      ],
+      "durationMs": 1184,
+      "format": "wav",
+      "bytes": 104472,
+      "sha256": "e5f5d6c1bd75635be1e500ff1de1163abdbc80bfbcaa9ac1000e13bc26d2720d",
+      "original": "Human_Male_Laughing_1.wav",
+      "license": "CC0-1.0",
+      "creator": "SilentStrikeZ",
+      "url": "https://freesound.org/s/389640/",
+      "loop": false,
+      "family": "laugh",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 26,
+        "endMs": 1144,
+        "peakMs": 262,
+        "peakDbfs": -6.3,
+        "rmsDbfs": -21.7
+      }
+    },
+    {
+      "id": "game-equipment-water-pour-01",
+      "title": "Water Pour 01",
+      "category": "water",
+      "pack": "game-equipment",
+      "tags": [
+        "water",
+        "fantasy",
+        "rpg",
+        "inventory",
+        "pour",
+        "medium-length",
+        "midrange"
+      ],
+      "durationMs": 1610,
+      "format": "ogg",
+      "bytes": 35931,
+      "sha256": "6bd7eab1660a5e97b944f46b79876820d0a5b7f970a1d9c7d05a89f1fee2fcfb",
+      "original": "sfx-cc0/water-pour-01.wav",
+      "license": "CC0-1.0",
+      "creator": "Vehicle",
+      "url": "https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 159,
+        "endMs": 1418,
+        "peakMs": 169,
+        "peakDbfs": 0.2,
+        "rmsDbfs": -26.2
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-glass-medium-000",
+      "title": "Impact Glass Medium 000",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "glass",
+        "medium",
+        "medium-length",
+        "midrange"
+      ],
+      "durationMs": 543,
+      "format": "ogg",
+      "bytes": 8400,
+      "sha256": "9252d50bfb85edb17d6073c4a7806e10cdb9de56d3dbfc93a4b9727146d2df6d",
+      "original": "Audio/impactGlass_medium_000.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 196,
+        "peakMs": 2,
+        "peakDbfs": -1.2,
+        "rmsDbfs": -25.5
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-glass-medium-001",
+      "title": "Impact Glass Medium 001",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "glass",
+        "medium",
+        "medium-length",
+        "midrange"
+      ],
+      "durationMs": 543,
+      "format": "ogg",
+      "bytes": 8605,
+      "sha256": "d3d806cb3012c9ddd87010b30295ccb74d6d8b690077d19e67afd09a9d8feb03",
+      "original": "Audio/impactGlass_medium_001.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 205,
+        "peakMs": 2,
+        "peakDbfs": -0.9,
+        "rmsDbfs": -25.3
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-glass-medium-002",
+      "title": "Impact Glass Medium 002",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "glass",
+        "medium",
+        "medium-length",
+        "midrange"
+      ],
+      "durationMs": 543,
+      "format": "ogg",
+      "bytes": 8341,
+      "sha256": "48616f22c95589ed9fe55babf0fd012721d7b2ef1b9e85c2ad6408a2cd7c164f",
+      "original": "Audio/impactGlass_medium_002.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 205,
+        "peakMs": 2,
+        "peakDbfs": -1,
+        "rmsDbfs": -25.7
+      }
+    },
+    {
+      "id": "game-kenney-impact-impact-glass-medium-003",
+      "title": "Impact Glass Medium 003",
+      "category": "impacts",
+      "pack": "game-kenney-impact",
+      "tags": [
+        "impacts",
+        "foley",
+        "hit",
+        "collision",
+        "impact",
+        "glass",
+        "medium",
+        "medium-length",
+        "midrange"
+      ],
+      "durationMs": 543,
+      "format": "ogg",
+      "bytes": 8596,
+      "sha256": "dccea1ecc3d942ee5fd217c684632638f6c039c97cd3ae59c75ab15d0c3f0b59",
+      "original": "Audio/impactGlass_medium_003.ogg",
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 223,
+        "peakMs": 2,
+        "peakDbfs": -1.3,
+        "rmsDbfs": -25.6
+      }
+    },
+    {
+      "id": "field-door-close-harsh-near-406595",
+      "title": "Door Close Harsh Near",
+      "category": "doors",
+      "pack": "field-freesound",
+      "tags": [
+        "door",
+        "close",
+        "harsh",
+        "near",
+        "doors",
+        "foley",
+        "closing",
+        "shut",
+        "shutting"
+      ],
+      "durationMs": 1079,
+      "format": "ogg",
+      "bytes": 15503,
+      "sha256": "96e4302b3b474f0da110ca5357a3e2a6c8eb967fd3ceed4a1d830a877eb59a7d",
+      "original": "Door Close 1_Harsh_Near_Mono",
+      "license": "CC0-1.0",
+      "creator": "_stubb",
+      "url": "https://freesound.org/s/406595/",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Selected individual CC0 clips, adjusted levels and edges, encoded mono Ogg Vorbis, and added search labels.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 37,
+        "endMs": 849,
+        "peakMs": 229,
+        "peakDbfs": -3,
+        "rmsDbfs": -22.2
+      }
+    },
+    {
+      "id": "field-restaurant-crowd-at-lunch-174229",
+      "title": "Restaurant crowd at lunch",
+      "category": "ambience",
+      "pack": "field-freesound",
+      "tags": [
+        "ambience",
+        "chatter",
+        "crowd",
+        "ambient",
+        "environment",
+        "cafe",
+        "restaurant",
+        "coffee-shop"
+      ],
+      "durationMs": 18833,
+      "format": "ogg",
+      "bytes": 164520,
+      "sha256": "4611aea30f4aa14731796b6da5d2d6901acd4a9c8f25dcd9c0379545b3b51900",
+      "original": "restaurant.wav",
+      "license": "CC0-1.0",
+      "creator": "cognito perceptu",
+      "url": "https://freesound.org/s/174229/",
+      "dataset": "FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.",
+      "changes": "Selected individual CC0 clips, adjusted levels and edges, encoded mono Ogg Vorbis, and added search labels.",
+      "signal": {
+        "sampleRate": 44100,
+        "channels": 1,
+        "startMs": 0,
+        "endMs": 18833,
+        "peakMs": 17868,
+        "peakDbfs": -3.8,
+        "rmsDbfs": -18.9
+      }
+    },
+    {
+      "id": "orbit-camp",
+      "title": "Campfire and embers",
+      "category": "fire",
+      "pack": "rez-orbit",
+      "tags": [
+        "designed",
+        "loop",
+        "campfire",
+        "fire",
+        "fireplace",
+        "crackling",
+        "sparks",
+        "flames",
+        "embers",
+        "hearth",
+        "bonfire",
+        "log",
+        "burning",
+        "ambient"
+      ],
+      "durationMs": 12000,
+      "format": "wav",
+      "bytes": 2304044,
+      "sha256": "23819bf0a0f764d9750d08be3568da27ff70fee37811515e91e12e298f2b5e03",
+      "original": "camp.wav",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit",
+      "loop": true,
+      "family": "camp",
+      "changes": "Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 12000,
+        "peakMs": 4564,
+        "peakDbfs": -2.6,
+        "rmsDbfs": -23
+      }
+    },
+    {
+      "id": "orbit-rain",
+      "title": "Rain on a window · interior",
+      "category": "weather",
+      "pack": "rez-orbit",
+      "tags": [
+        "designed",
+        "loop",
+        "rain",
+        "glass",
+        "window",
+        "soft",
+        "steady",
+        "indoor",
+        "droplets",
+        "raindrops",
+        "storm",
+        "ambient",
+        "room",
+        "cabin"
+      ],
+      "durationMs": 12000,
+      "format": "wav",
+      "bytes": 2304044,
+      "sha256": "dec2df7ff76f92632fc11aa044b663eb21041262627ab99a0a2e49d8a43a46d8",
+      "original": "rain.wav",
+      "license": "CC0-1.0",
+      "creator": "Rez SFX",
+      "url": "https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit",
+      "loop": true,
+      "family": "rain",
+      "changes": "Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.",
+      "signal": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "startMs": 0,
+        "endMs": 12000,
+        "peakMs": 4968,
+        "peakDbfs": -6.7,
+        "rmsDbfs": -24
+      }
+    }
+  ],
+  "preview": {
+    "layers": [
+      {
+        "id": "cue-12-1.wav",
+        "atMs": 0,
+        "startMs": 0,
+        "lengthMs": 13279,
+        "gainDb": -12,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 320,
+        "fadeOutMs": 700
+      },
+      {
+        "id": "cue-11-1.wav",
+        "atMs": 0,
+        "startMs": 0,
+        "lengthMs": 13279,
+        "gainDb": -8,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 320,
+        "fadeOutMs": 700
+      },
+      {
+        "id": "cue-10-1.wav",
+        "atMs": 0,
+        "startMs": 0,
+        "lengthMs": 13279,
+        "gainDb": -15,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 320,
+        "fadeOutMs": 700
+      },
+      {
+        "id": "cue-1-1.wav",
+        "atMs": 550,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -2,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-2-1.wav",
+        "atMs": 1400,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -2,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-3-1.wav",
+        "atMs": 2940,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -4,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-4-1.wav",
+        "atMs": 3790,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -3,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-5-1.wav",
+        "atMs": 5330,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -4,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-6-1.wav",
+        "atMs": 6280,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -2,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-7-1.wav",
+        "atMs": 7820,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -3,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-8-1.wav",
+        "atMs": 9360,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -2,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      },
+      {
+        "id": "cue-9-1.wav",
+        "atMs": 10405,
+        "startMs": 0,
+        "lengthMs": 4000,
+        "gainDb": -2,
+        "pan": 0,
+        "speed": 1,
+        "fadeInMs": 1,
+        "fadeOutMs": 90
+      }
+    ],
+    "durationMs": 13279,
+    "sampleRate": 48000,
+    "channels": 2,
+    "trimDb": 0,
+    "file": "preview.wav",
+    "sha256": "0aba0684cc76b32879e927dcf71ef63d54fd6d5e4c3c15f6b80f9beda79b4958"
+  }
+}

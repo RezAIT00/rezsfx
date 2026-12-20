@@ -1,0 +1,202 @@
+Rez SFX / edited, layered and resampled to stereo PCM. See scene.json for edits and sources.
+
+Sound credits
+
+cut-knock-1.wav — Knock on wood · 1
+Sejebel
+https://freesound.org/s/395282/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-knock-2.wav — Knock on wood · 2
+Sejebel
+https://freesound.org/s/395282/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-knock-3.wav — Knock on wood · 3
+Sejebel
+https://freesound.org/s/395282/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-knock-4.wav — Knock on wood · 4
+Sejebel
+https://freesound.org/s/395282/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-hinge-1.wav — Door hinge squeak · 1
+idabrandao
+https://freesound.org/s/382980/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+rez-lock-release-1.wav — A heavy lock turns and the metal bolt snaps back · 1
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+cut-hinge-2.wav — Door hinge squeak · 2
+idabrandao
+https://freesound.org/s/382980/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+rez-lock-release-2.wav — A heavy lock turns and the metal bolt snaps back · 2
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+cut-hinge-3.wav — Door hinge squeak · 3
+idabrandao
+https://freesound.org/s/382980/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+rez-lock-release-3.wav — A heavy lock turns and the metal bolt snaps back · 3
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+cut-hinge-4.wav — Door hinge squeak · 4
+idabrandao
+https://freesound.org/s/382980/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+rez-boot-wood-1.wav — Boots on floorboards with a soft brush of clothing · 1
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+rez-boot-wood-2.wav — Boots on floorboards with a soft brush of clothing · 2
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+rez-boot-wood-3.wav — Boots on floorboards with a soft brush of clothing · 3
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+rez-boot-wood-4.wav — Boots on floorboards with a soft brush of clothing · 4
+Rez SFX / Kenney
+https://github.com/RezAIT00/rezsfx/tree/main/packs/studio
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-arsenal-sword-table-leg-scrape-01.ogg — Sword Table Leg Scrape 01
+Vehicle
+https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-wood-heavy-000.ogg — Impact Wood Heavy 000
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-wood-heavy-001.ogg — Impact Wood Heavy 001
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-wood-heavy-002.ogg — Impact Wood Heavy 002
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-wood-heavy-003.ogg — Impact Wood Heavy 003
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+orbit-loot.wav — Coin pickup · small change
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.
+
+cut-laugh-1.wav — Short laugh · 1
+SilentStrikeZ
+https://freesound.org/s/389640/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+cut-laugh-2.wav — Short laugh · 2
+SilentStrikeZ
+https://freesound.org/s/389640/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Edited from Rez SFX field recordings. Selected individual actions, filtered low rumble, set gain, faded edges and rendered mono PCM.
+
+game-equipment-water-pour-01.ogg — Water Pour 01
+Vehicle
+https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-glass-medium-000.ogg — Impact Glass Medium 000
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-glass-medium-001.ogg — Impact Glass Medium 001
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-glass-medium-002.ogg — Impact Glass Medium 002
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+game-kenney-impact-impact-glass-medium-003.ogg — Impact Glass Medium 003
+Kenney
+https://kenney.nl/assets/impact-sounds
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+field-door-close-harsh-near-406595.ogg — Door Close Harsh Near
+_stubb
+https://freesound.org/s/406595/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Selected individual CC0 clips, adjusted levels and edges, encoded mono Ogg Vorbis, and added search labels.
+
+field-restaurant-crowd-at-lunch-174229.ogg — Restaurant crowd at lunch
+cognito perceptu
+https://freesound.org/s/174229/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+FSD50K, Fonseca et al. (2022), doi:10.5281/zenodo.4060432. CC BY 4.0 for the collection. Individual recordings selected here are CC0.
+Collection license  https://creativecommons.org/licenses/by/4.0/
+Selected individual CC0 clips, adjusted levels and edges, encoded mono Ogg Vorbis, and added search labels.
+
+orbit-camp.wav — Campfire and embers
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.
+
+orbit-rain.wav — Rain on a window · interior
+Rez SFX
+https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+Cut, layered, filtered, panned and mixed from individual CC0 sources. See packs/orbit/layers.json.

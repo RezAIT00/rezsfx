@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Orders · Rez SFX Audio Director</title><meta name="description" content="Play a tavern game with and without automatic sound direction. Hear each action and explore the recordings."><meta property="og:image" content="https://rezait00.github.io/rezsfx/director/inn.webp"><link rel="icon" href="data:image/svg+xml,%3Csvg%20class%3D%22lucide%20lucide-audio-lines%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23ff764b%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%3E%20%3Cpath%20d%3D%22M2%2010v3%22%20%2F%3E%20%3Cpath%20d%3D%22M6%206v11%22%20%2F%3E%20%3Cpath%20d%3D%22M10%203v18%22%20%2F%3E%20%3Cpath%20d%3D%22M14%208v7%22%20%2F%3E%20%3Cpath%20d%3D%22M18%205v13%22%20%2F%3E%20%3Cpath%20d%3D%22M22%2010v3%22%20%2F%3E%20%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#161d20;color:#f9eacd;display:grid;place-items:center;font-family:Georgia,serif}
+main{width:min(800px,100%);padding:28px;text-align:center}
+small,footer{font:11px/1.5 monospace;text-transform:uppercase;letter-spacing:.19em;color:#ddb579}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header:after,header:before{content:"";flex:1;height:1px;background:#735f44}
+h1{font-weight:400;font-size:clamp(48px,9vw,86px);letter-spacing:-.05em;margin:14px 0 20px;line-height:1}
+canvas{display:block;width:100%;height:auto;border-radius:45% 45% 3px 3px / 19% 19% 3px 3px;border:1px solid #80775f}
+p{font-size:clamp(18px,3vw,23px);line-height:1.4;min-height:2.85em;max-width:550px;margin:25px auto 14px;text-wrap:balance}
+nav{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+button{font:18px Georgia,serif;border:1px solid #94764e;background:#f2d295;color:#1e2222;padding:12px 22px;cursor:pointer;border-radius:4px}
+button+button{background:transparent;color:#efdaa9}button:hover{background:#ffeabe;color:#1e2222}
+footer{border-top:1px solid #424845;padding-top:16px;margin-top:30px;letter-spacing:.1em;color:#b6bcae}
+@media(max-width:520px){main{padding:18px}button{font-size:16px;padding:11px 15px}footer{font-size:9px}}
+</style><link rel="stylesheet" href="./page.css"></head>
+<body><div class="bar">
+ <a class="brand" href="../" aria-label="Rez SFX sound library"><svg class="lucide lucide-audio-lines" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2 10v3" /> <path d="M6 6v11" /> <path d="M10 3v18" /> <path d="M14 8v7" /> <path d="M18 5v13" /> <path d="M22 10v3" /> </svg><b>Rez <span>SFX</span></b></a>
+ <span class="section">Audio Director</span>
+ <a href="../" class="library">Sound library</a>
+ <a href="https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-last-orders.zip" class="get"><svg class="lucide lucide-download" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> </svg> Download game</a>
+</div>
+<div class="stage">
+<main>
+<header><small>The Crooked Lantern</small></header>
+<h1>Last Orders</h1>
+<canvas width="1200" height="460" aria-label="A lantern-lit inn in a forest on a rainy night"></canvas>
+<p aria-live="polite"></p><nav></nav>
+<footer><span>North road &nbsp; / &nbsp; Midnight</span><span id="coins">Three coins</span></footer>
+</main><aside aria-label="Audio Director controls">
+ <div class="control">
+  <div class="switch" role="group" aria-label="Compare soundtracks">
+   <button id="silent" aria-pressed="false">Original</button>
+   <button id="scored" aria-pressed="true"><svg class="lucide lucide-audio-waveform" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2" /> </svg> Scored</button>
+  </div>
+  <div id="hint">Play the game to hear the cues. Switch to Original to compare with the silent game.</div>
+ </div>
+ <div class="console">
+  <div class="caption"><strong>Live cues</strong><span class="state" id="state">Waiting</span></div>
+  <div id="events" aria-live="polite" aria-atomic="true">
+    <div class="empty">Your next action will appear here.</div>
+  </div>
+  <div id="beds"><span>Room tone</span><span>Hearth</span><span>Rain</span></div>
+  <a href="rezsfx/audition.html" class="audition"><span>Audition all 12 cues</span><svg class="lucide lucide-move-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 8L22 12L18 16" /> <path d="M2 12H22" /> </svg></a>
+ </div>
+ <div class="install">
+  <h2>Score your own game</h2>
+  <div>Run in a browser game folder with Node.js 20+. Audio Director creates a playable copy.</div>
+  <button id="copy" title="Copy the npx command"><code>npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz auto</code><svg class="lucide lucide-copy" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /> </svg></button>
+  <div class="links"><a href="https://github.com/RezAIT00/rezsfx/blob/main/docs/DIRECTOR.md">CLI guide ↗</a><a href="https://github.com/RezAIT00/rezsfx/blob/main/docs/MCP.md">Connect MCP ↗</a><a href="rezsfx/credits.txt">Credits</a></div>
+ </div>
+</aside>
+</div>
+
+<script src="./rezsfx/rezsfx.js"></script>
+<script src="./landscape.js"></script><script src="./game.rezsfx.js"></script>
+<script src="./page.js"></script></body></html>

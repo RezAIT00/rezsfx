@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rez SFX · Audition</title>
+<style>
+*{box-sizing:border-box}body{background:#141615;color:#f3f3e9;font:16px system-ui,sans-serif;margin:0;--accent:#dafa84;--quiet:#b1b8af}
+main{max-width:1080px;padding:0 34px 48px;margin:auto}
+header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:24px 0;border-bottom:1px solid #3a3e39}strong{font-size:20px;letter-spacing:-1px}
+strong span{color:var(--accent)}a,small,label,output,time,em{font:12px ui-monospace,Consolas,monospace;color:var(--quiet);font-style:normal}
+a:hover{color:#fff}a{text-underline-offset:4px}h1{font-weight:500;font-size:clamp(35px,6vw,64px);letter-spacing:-.05em;margin:36px 0 4px}
+p{margin:0 0 26px;color:var(--quiet);font-size:15px}section{background:#242724;padding:20px 24px;border-radius:14px}
+button{cursor:pointer;background:none;color:inherit;font:inherit;border:none}button:hover{background:#343934}
+#play{height:48px;flex:0 0 48px;border-radius:50%;background:var(--accent);color:#141615;font-size:20px}
+.wave{flex:auto;position:relative}canvas{width:100%;height:68px;display:block}
+input{margin:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer;opacity:0}.wave:focus-within{outline:2px solid var(--accent)}
+h2{font-size:19px;font-weight:550;letter-spacing:-.025em;margin:30px 0 14px}#beds,#cues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pad{text-align:left;border:1px solid #3c423d;border-radius:10px;padding:15px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.pad>span,.pad small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pad em{color:var(--accent)}.pad[data-active=true]{border-color:var(--accent);background:#293320}
+.pad b{font-weight:500}.pad span{display:flex;align-items:center;gap:10px}.pad i{font:12px monospace;color:var(--accent)}
+footer{border-top:1px solid #3a3e39;margin-top:30px;padding-top:16px;flex-wrap:wrap}
+#mute{color:var(--accent);font-size:14px}#log{overflow-wrap:anywhere}
+@media(max-width:740px){#beds,#cues{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:0 18px 32px}section{padding:10px}time{font-size:11px}nav{gap:10px}.pad{padding:12px}#play{height:38px;flex-basis:38px}}
+@media(max-width:390px){#beds,#cues{grid-template-columns:1fr}}
+</style></head>
+<body><main><header><strong>REZ <span>SFX</span></strong><nav><a href="scene.json">Manifest</a><a href="credits.txt">Credits</a><button id="mute">Mute</button></nav></header>
+<h1 id="title"></h1><p id="summary"></p>
+<section class="row"><button id="play" aria-label="Play mix">▶</button>
+<div class="wave"><canvas width="1600" height="140"></canvas><input id="seek" aria-label="Seek in mix" type="range" min="0" max="1000" value="0"></div>
+<time></time><audio preload="metadata" src="preview.wav"></audio></section>
+<h2 id="bedTitle">Ambience</h2><div id="beds"></div><h2 id="cueTitle">Actions</h2><div id="cues"></div>
+<footer><output id="log">Select a sound to audition it.</output><a href="preview.wav" download>Download mix ↓</a></footer>
+</main>
+<script src="rezsfx.js"></script><script>
+const scene={"cues":[{"name":"door:knock","count":4,"loop":false,"layers":["doors.knock"],"where":"game.js:21"},{"name":"openDoor","count":4,"loop":false,"layers":["doors.creak","doors.unlock"],"where":"game.js:25"},{"name":"step","count":4,"loop":false,"layers":["footsteps.wood"],"where":"game.js:30"},{"name":"pullChair","count":4,"loop":false,"layers":["game-arsenal-sword-table-leg-scrape-01","impacts.wood"],"where":"game.js:38"},{"name":"payCoin","count":1,"loop":false,"layers":["ui.coin"],"where":"game.js:42"},{"name":"laugh","count":2,"loop":false,"layers":["reactions.laugh"],"where":"game.js:47"},{"name":"pourAle","count":1,"loop":false,"layers":["game-equipment-water-pour-01"],"where":"game.js:50"},{"name":"setTankard","count":4,"loop":false,"layers":["impacts.wood","impacts.glass"],"where":"game.js:53"},{"name":"closeDoor","count":4,"loop":false,"layers":["doors.slam","impacts.wood"],"where":"game.js:56"},{"name":"roomTone","count":1,"loop":true,"layers":["reactions.crowd"],"where":""},{"name":"hearth","count":1,"loop":true,"layers":["ambience.fire"],"where":""},{"name":"rain","count":1,"loop":true,"layers":["ambience.rain"],"where":""}],"style":"tavern","takes":31,"hooks":10,"peaks":[0.020721435546875,0.055389404296875,0.091583251953125,0.1173095703125,0.126708984375,0.15667724609375,0.152496337890625,0.114105224609375,0.527679443359375,0.134033203125,0.12384033203125,0.131500244140625,0.101959228515625,0.10009765625,0.125823974609375,0.1092529296875,0.1253662109375,0.1009521484375,0.122955322265625,0.10504150390625,0.1162109375,0.151947021484375,0.111907958984375,0.19732666015625,0.210968017578125,0.264678955078125,0.26873779296875,0.26556396484375,0.250030517578125,0.17730712890625,0.216339111328125,0.1712646484375,0.15631103515625,0.1689453125,0.168121337890625,0.142120361328125,0.165313720703125,0.13226318359375,0.171295166015625,0.139007568359375,0.13043212890625,0.156951904296875,0.0916748046875,0.130157470703125,0.291229248046875,0.18212890625,0.105712890625,0.174407958984375,0.118499755859375,0.114990234375,0.148956298828125,0.095672607421875,0.143798828125,0.10308837890625,0.093048095703125,0.07904052734375,0.120147705078125,0.1756591796875,0.0977783203125,0.14117431640625,0.594940185546875,0.514892578125,0.15692138671875,0.19696044921875,0.12646484375,0.095794677734375,0.112823486328125,0.176727294921875,0.233367919921875,0.208953857421875,0.10870361328125,0.124481201171875,0.102813720703125,0.13330078125,0.1087646484375,0.177337646484375,0.2496337890625,0.106231689453125,0.09942626953125,0.1312255859375,0.356536865234375,0.33563232421875,0.284759521484375,0.2301025390625,0.22796630859375,0.204132080078125,0.14373779296875,0.1099853515625,0.220001220703125,0.16168212890625,0.115325927734375,0.16632080078125,0.123046875,0.152252197265625,0.128692626953125,0.16876220703125,0.140350341796875,0.117340087890625,0.102294921875,0.151519775390625,0.1141357421875,0.11248779296875,0.40283203125,0.36224365234375,0.3277587890625,0.27581787109375,0.117431640625,0.122772216796875,0.1090087890625,0.1182861328125,0.105316162109375,0.0985107421875,0.121551513671875,0.158721923828125,0.09625244140625,0.1021728515625,0.1053466796875,0.11199951171875,0.608123779296875,0.5325927734375,0.2965087890625,0.284393310546875,0.2821044921875,0.23687744140625,0.19610595703125,0.21307373046875,0.460662841796875,0.12957763671875,0.175750732421875,0.1234130859375,0.26776123046875,0.288543701171875,0.37841796875,0.28741455078125,0.208984375,0.348114013671875,0.117034912109375,0.149658203125,0.150726318359375,0.1883544921875,0.3934326171875,0.49493408203125,0.133392333984375,0.148712158203125,0.19366455078125,0.13592529296875,0.128631591796875,0.160369873046875,0.261505126953125,0.095001220703125,0.1295166015625,0.11346435546875,0.09954833984375,0.100555419921875,0.0892333984375,0.0902099609375,0.1065673828125,0.268463134765625,0.21514892578125,0.388641357421875,0.186798095703125,0.13671875,0.1424560546875,0.131500244140625,0.103118896484375,0.085540771484375,0.11822509765625,0.084564208984375,0.12066650390625,0.1634521484375,0.16876220703125,0.138427734375,0.13909912109375,0.182281494140625,0.12823486328125,0.13031005859375,0.1488037109375,0.15850830078125,0.177032470703125,0.11407470703125,0.1309814453125,0.135345458984375,0.1588134765625,0.13470458984375,0.164764404296875,0.120880126953125,0.120849609375,0.11175537109375,0.153289794921875,0.10479736328125,0.1171875,0.11639404296875,0.070159912109375,0.07110595703125,0.057464599609375,0.071441650390625,0.039581298828125,0.031646728515625,0.016357421875,0.0106201171875],"duration":13.279};
+const $=q=>document.querySelector(q),audio=$('audio'),engine=window.RezSFX;
+const title=name=>name.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_.:-]/g,' ').replace(/^./,c=>c.toUpperCase());
+$('#title').textContent=scene.style==='neutral'?'Sound check':title(scene.style)+' sound check';
+$('#summary').textContent=scene.cues.length+' cues  ·  '+scene.takes+' takes  ·  '+scene.hooks+' game hooks  ·  Stereo 48 kHz';
+let muted=false;
+$('#mute').onclick=()=>{muted=!muted;audio.muted=muted;engine.mute(muted);$('#mute').textContent=muted?'Unmute':'Mute'};
+function draw(){
+ const canvas=$('canvas'),g=canvas.getContext('2d'),pos=audio.currentTime/scene.duration;
+ g.clearRect(0,0,1600,140);
+ scene.peaks.forEach((peak,i)=>{
+   const height=Math.max(5,Math.pow(peak,.6)*134);g.fillStyle=i/scene.peaks.length<=pos?'#dafa84':'#a6ada2';
+   g.fillRect(i*8,70-height/2,4,height);
+ });
+ $('#seek').value=Math.round(1000*pos);
+ $('time').textContent=audio.currentTime.toFixed(1)+' / '+scene.duration.toFixed(1)+'s';
+}
+draw();
+$('#seek').oninput=e=>{audio.currentTime=scene.duration*e.target.value/1000;draw()};
+audio.ontimeupdate=draw;
+$('#play').onclick=()=>{if(audio.paused){engine.pause();audio.play().catch(()=>engine.resume())}else audio.pause()};
+audio.onplay=()=>{$('#play').textContent='Ⅱ';$('#play').setAttribute('aria-label','Pause mix');$('#log').textContent='Playing the rendered mix'};
+audio.onpause=()=>{$('#play').textContent='▶';$('#play').setAttribute('aria-label','Play mix');engine.resume()};
+const pads=new Map();
+for(const {name,layers,count,loop,where} of scene.cues){
+ const pad=document.createElement('button');pad.className='pad';
+ const line=document.createElement('span'),icon=document.createElement('i'),label=document.createElement('b');
+ icon.textContent=loop?'↻':'▶';label.textContent=title(name);line.append(icon,label);
+ const detail=document.createElement('small'),meta=document.createElement('em');
+ detail.textContent=layers.join(' + ');detail.title=detail.textContent;
+ meta.textContent=(loop?'Loop':count+' take'+(count===1?'':'s'))+(where?' · '+where:'');
+ pad.append(line,detail,meta);pads.set(name,pad);
+ pad.onclick=()=>{
+   if(!audio.paused)audio.pause();
+   engine.resume();
+   if(loop&&pad.dataset.active==='true'){engine.stop(name);pad.dataset.active='false';pad.setAttribute('aria-pressed','false')}
+   else engine.play(name);
+ };
+ if(loop)pad.setAttribute('aria-pressed','false');
+ $(loop?'#beds':'#cues').appendChild(pad);
+}
+$('#bedTitle').hidden=!$('#beds').children.length;$('#cueTitle').hidden=!$('#cues').children.length;
+window.addEventListener('rezsfx:play',e=>{
+ const {id,loop,file}=e.detail,pad=pads.get(id);
+ if(!pad)return;
+ pad.dataset.active='true';
+ if(loop)pad.setAttribute('aria-pressed','true');
+ else{clearTimeout(pad.timer);pad.timer=setTimeout(()=>pad.dataset.active='false',330)}
+ $('#log').textContent=title(id)+' · '+file;
+});
+</script></body></html>
