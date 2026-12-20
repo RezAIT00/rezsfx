@@ -2,7 +2,7 @@
 
 ## Select and export files
 
-Install with `npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz` in a Node.js 20+ project. Use `npx rezsfx` **after this local install**. The examples below use the global CLI from the [quick start](../README.md).
+Install with `npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz` in a Node.js 20+ project. Use `npx rezsfx` **after this local install**. The examples below use the global CLI from the [quick start](../README.md).
 
 ```sh
 rezsfx stats

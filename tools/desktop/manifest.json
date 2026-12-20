@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "rezsfx",
   "display_name": "Rez SFX",
-  "version": "1.1.0",
-  "description": "Search and audition real sound effects. Export game audio kits or mix up to 16 layers with credits.",
-  "long_description": "Search the local index by action, material, duration, license or sonic similarity. The server downloads selected sounds from the versioned Rez SFX repository and checks their digests. Choose a project folder for new exports. It does not upload local files or replace existing sounds.",
+  "version": "1.2.0",
+  "description": "Score browser games automatically, audition real recordings and export layered cues with credits.",
+  "long_description": "Audio Director inspects local game scripts and creates a playable copy with Web Audio, a mix and an audition page. Optional host sampling can classify unfamiliar action names. The server downloads selected sounds from the versioned Rez SFX repository and verifies each file. Existing project files are preserved.",
   "author": {
     "name": "RezAIT00",
     "url": "https://github.com/RezAIT00"
@@ -32,7 +32,7 @@
     "project": {
       "type": "directory",
       "title": "Project folder",
-      "description": "Export audio, event maps and credits only inside this directory.",
+      "description": "Read supported game scripts and write instrumented copies, audio and credits inside this folder.",
       "required": true
     }
   },

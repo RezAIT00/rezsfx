@@ -10,6 +10,23 @@ page, out = map(Path,sys.argv[1:])
 audio = {}
 files = {'index.html':page}
 skill = root / 'skills' / 'rezsfx'
+game = page.parent / 'last-orders'
+demo = out.parent / 'rezsfx-last-orders.zip'
+with zipfile.ZipFile(demo,'w',compression=zipfile.ZIP_DEFLATED) as z:
+    z.writestr('last-orders/README.txt',
+        'Extract the entire folder. Open index.rezsfx.html to play with audio, or index.html for the silent game.\n'
+        'Open rezsfx/audition.html for individual cues. The mix, scene.json and credits.txt are in rezsfx/.\n')
+    for item in sorted(game.rglob('*')):
+        if item.is_file():
+            z.write(item,'last-orders/'+item.relative_to(game).as_posix())
+with zipfile.ZipFile(demo) as z:
+    if z.testzip() or 'last-orders/index.rezsfx.html' not in z.namelist():
+        raise ValueError('Invalid game archive')
+    bank = json.loads(z.read('last-orders/rezsfx/scene.json'))
+    for event in bank['events'].values():
+        for take in event['takes']:
+            if hashlib.sha256(z.read('last-orders/rezsfx/'+take['file'])).hexdigest()!=take['sha256']:
+                raise ValueError('Invalid Last Orders take')
 with zipfile.ZipFile(out.parent/'rezsfx-skill.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
     for name in ('SKILL.md','agents/openai.yaml'):
         z.write(skill/name, 'rezsfx/'+name)

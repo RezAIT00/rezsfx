@@ -1,0 +1,19 @@
+#feature{display:flex;gap:20px;justify-content:start;color:#fff;background:#1c1d1c;padding:0 0 0 26px;overflow:hidden;border-radius:8px;margin-top:24px;height:134px;isolation:isolate}
+#feature[hidden]{display:none}
+.feature-play{width:50px;height:50px;display:grid;place-items:center;flex:none;border-radius:50%;color:#191a19;background:var(--accent);transition:background .18s}
+.feature-play svg{width:20px;height:20px;margin-left:3px}
+#feature:hover .feature-play{background:white}
+.feature-label{flex:none;display:grid;gap:4px}
+.feature-label strong{font-size:clamp(24px,2.2vw,34px);font-weight:640;line-height:1.2;letter-spacing:-1.05px}
+.feature-label strong span{font-weight:360;color:#e4e4df}
+.feature-eyebrow{font:600 11px/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:1px;color:#ff936f}
+.feature-copy{color:#dadad6;font-size:14px}
+.feature-stills{display:flex;align-self:stretch;flex:1;gap:2px;min-width:0;margin-left:clamp(2px,2.3vw,46px)}
+.feature-stills img{flex:1;width:0;height:100%;object-fit:cover}
+.feature-stills img:nth-child(1){object-position:50% 73%}
+.feature-stills img:nth-child(2){object-position:50% 41%}
+.feature-stills img:nth-child(4){object-position:50% 57%}
+@media(max-width:1100px){#feature{gap:16px;padding-left:18px;height:120px}.feature-stills{margin-left:0}.feature-play{width:40px;height:40px}.feature-stills img:first-child{display:none}}
+@media(max-width:720px){#feature{gap:12px;margin-top:14px;height:97px;padding-left:14px}.feature-label strong{font-size:21px}.feature-copy{font-size:12px}.feature-eyebrow{font-size:10px;letter-spacing:.5px}.feature-play{width:34px;height:34px}.feature-play svg{width:15px;height:15px}.feature-stills img:nth-child(2){display:none}}
+@media(max-width:500px){.feature-stills img:nth-child(3){display:none}.feature-stills{margin-left:auto}.feature-copy{display:none}.feature-label strong span{display:block;color:#ccc}.feature-label strong{font-size:20px;line-height:1.1}}
+@media(max-width:350px){#feature{gap:8px;padding-left:10px}.feature-eyebrow{font-size:9px}}

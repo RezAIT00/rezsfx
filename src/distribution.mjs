@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 
 const config = JSON.parse(readFileSync(new URL('./distribution.json', import.meta.url)));
-const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url)));
+const version = config.bankVersion ?? JSON.parse(readFileSync(new URL('../package.json', import.meta.url))).version;
 if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error('Invalid release version');
 export const remote = config.kind === 'on-demand';
 export const publicBase = 'https://raw.githubusercontent.com/RezAIT00/rezsfx/v' + version + '/packs/';

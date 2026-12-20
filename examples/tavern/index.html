@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Orders | A tavern in the rain</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#161d20;color:#f9eacd;display:grid;place-items:center;font-family:Georgia,serif}
+main{width:min(800px,100%);padding:28px;text-align:center}
+small,footer{font:11px/1.5 monospace;text-transform:uppercase;letter-spacing:.19em;color:#ddb579}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header:after,header:before{content:"";flex:1;height:1px;background:#735f44}
+h1{font-weight:400;font-size:clamp(48px,9vw,86px);letter-spacing:-.05em;margin:14px 0 20px;line-height:1}
+canvas{display:block;width:100%;height:auto;border-radius:45% 45% 3px 3px / 19% 19% 3px 3px;border:1px solid #80775f}
+p{font-size:clamp(18px,3vw,23px);line-height:1.4;min-height:2.85em;max-width:550px;margin:25px auto 14px;text-wrap:balance}
+nav{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+button{font:18px Georgia,serif;border:1px solid #94764e;background:#f2d295;color:#1e2222;padding:12px 22px;cursor:pointer;border-radius:4px}
+button+button{background:transparent;color:#efdaa9}button:hover{background:#ffeabe;color:#1e2222}
+footer{border-top:1px solid #424845;padding-top:16px;margin-top:30px;letter-spacing:.1em;color:#b6bcae}
+@media(max-width:520px){main{padding:18px}button{font-size:16px;padding:11px 15px}footer{font-size:9px}}
+</style></head>
+<body><main>
+<header><small>The Crooked Lantern</small></header>
+<h1>Last Orders</h1>
+<canvas width="1200" height="460" aria-label="A lantern-lit inn in a forest on a rainy night"></canvas>
+<p aria-live="polite"></p><nav></nav>
+<footer><span>North road &nbsp; / &nbsp; Midnight</span><span id="coins">Three coins</span></footer>
+</main>
+<script src="./landscape.js"></script><script src="./game.js"></script>
+</body></html>

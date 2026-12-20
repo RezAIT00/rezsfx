@@ -303,9 +303,10 @@ async function download(s) {
 $('setup').onclick=()=>{
  showDialog('Use Rez SFX with AI');
  const url=releaseBase+'rezsfx.tgz';
- const command='npx --yes '+url+' search "spaceship thruster"';
+ const command='npx --yes '+url+' auto';
  const mcp=JSON.stringify({mcpServers:{rezsfx:{command:'npx',args:['--yes',url,'mcp','--output-root','/absolute/path/to/project']}}},null,2);
- $('detail').append(textNode('p','Search from a terminal with Node.js 20 or newer.'),textNode('pre',command),copyButton(command),textNode('p','For an MCP client, set your project directory and add the server below.'),textNode('pre',mcp),copyButton(mcp));
+ const demo=textNode('a','Play the Audio Director demo');demo.href='https://rezait00.github.io/rezsfx/director/';demo.target='_blank';demo.rel='noopener';
+ $('detail').append(textNode('p','Run Audio Director in a browser game folder with Node.js 20+. It finds actions and creates a scored copy. Add --dry-run to review the plan first.'),textNode('pre',command),copyButton(command),demo,textNode('p','For MCP, set your game directory below and ask your agent to use plan_audio and export_audio_scene.'),textNode('pre',mcp),copyButton(mcp));
  const docs=textNode('a','Setup guide');docs.href='https://github.com/RezAIT00/rezsfx/blob/main/docs/MCP.md';docs.target='_blank';docs.rel='noopener';$('detail').append(' ',docs);
 };
 $('close').onclick=()=>$('dialog').close();

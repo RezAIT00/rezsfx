@@ -9,6 +9,12 @@ const help = `Rez SFX ${version} | ${remote ? 'Local search, on-demand audio' : 
 
 Usage: rezsfx <command> [options]
 
+  auto [scene...]       Detect game actions, score them and wire a playable copy
+    --entry PATH        HTML or JS/TS entry relative to --output-root
+    --scene-only        Build a standalone soundboard without reading project files
+    --spec FILE         JSON with optional scene, custom cues and ignore list
+    --folder PATH       Relative output directory (default rezsfx)
+    --dry-run           Show the plan without rendering or writing anything
   search [words...]     Find effects or browse a page of sounds
     --category NAME     Filter by category from stats
     --pack ID           Filter by pack from stats
@@ -41,10 +47,11 @@ Usage: rezsfx <command> [options]
   -v, --version         Print the version
 
 Use --json for machine-readable output (except mcp).
-Use --output-root PATH with export, kit, mix, browse or mcp (default current directory).
+Use --output-root PATH with auto, export, kit, mix, browse or mcp (default current directory).
 CC-BY-4.0 sounds require attribution. Include the credits in your published project.
 
 Examples:
+  rezsfx auto "medieval tavern with rain outside"
   rezsfx kit spaceship --folder assets/sfx
   rezsfx search wooden footsteps --max-ms 450 --limit 5
   rezsfx search --pack rez-lockbox --json
@@ -55,6 +62,7 @@ const string = { type: 'string' };
 const boolean = { type: 'boolean' };
 const rootOption = { 'output-root': string };
 const options = {
+  auto: {...rootOption, entry:string, folder:string, spec:string, 'scene-only':boolean, 'dry-run':boolean},
   search: { category: string, pack: string, license: string, limit: string, offset: string,
     'min-ms': string, 'max-ms': string, loop: boolean, 'no-loop': boolean },
   info: {}, stats: {}, list: {}, verify: {},
@@ -90,6 +98,16 @@ function searchArgs(words, flags) {
 
 function formatResult(command, data) {
   switch (command) {
+    case 'auto':
+      return [
+        (data.manifest?'Rendered ':'Planned ')+data.cues.length+' cues for '+data.style+
+          ' / '+data.hooks.length+' hooks in '+data.inspected+' inspected files',
+        ...data.cues.map(c=>'  '+c.name+'  '+c.layers.map(l=>l.source).join(' + ')+(c.loop?' (loop)':' ('+c.count+' takes)')),
+        ...data.warnings.map(w=>'  '+w),
+        ...(data.unresolved.length?['Unresolved candidates: '+data.unresolved.map(s=>s.name).join(', ')]:[]),
+        ...(data.game?['Game: '+data.game]:[]),
+        ...(data.manifest?['Audition: '+data.audition,'Mix: '+data.preview,'Manifest: '+data.manifest,'Credits: '+data.credits]:[])
+      ].join('\n');
     case 'list':
     case 'stats':
       return [
@@ -145,6 +163,12 @@ async function run(command, args, flags, outputRoot) {
   const { openLibrary } = await import('./library.mjs');
   const library = await openLibrary({ outputRoot });
   switch (command) {
+    case 'auto': {
+      const spec=flags.spec?JSON.parse(readFileSync(flags.spec,'utf8').replace(/^\uFEFF/,'')):{};
+      const options={...spec,scene:args.length?args.join(' '):spec.scene,entry:flags.entry??spec.entry,
+        folder:flags.folder??spec.folder,sceneOnly:flags['scene-only']??spec.sceneOnly};
+      return flags['dry-run']?library.planAudio(options):library.exportAudioScene(options);
+    }
     case 'mcp': return serve(library, version, {remote});
     case 'stats':
     case 'list': return library.stats();
@@ -194,7 +218,7 @@ export async function main(argv) {
     if (command === 'mcp' && json) throw new Error('mcp uses stdio. Omit --json.');
     const { values, positionals } = parseArgs({
       args, options: { ...options[command], json: boolean },
-      allowPositionals: ['search', 'similar', 'export', 'info', 'verify', 'kit', 'kits', 'mix'].includes(command)
+      allowPositionals: ['auto', 'search', 'similar', 'export', 'info', 'verify', 'kit', 'kits', 'mix'].includes(command)
     });
     if (values['output-root']?.trim() === '') throw new Error('--output-root requires a directory');
     const outputRoot = resolve(values['output-root'] ?? process.cwd());

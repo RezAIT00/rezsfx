@@ -4,6 +4,18 @@
 
 **[Open the live sound browser](https://rezait00.github.io/rezsfx/)** · [Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Hear footsteps change surfaces](https://raw.githubusercontent.com/RezAIT00/rezsfx/main/showcase/rezsfx-crossing.wav) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
 
+## Add sound automatically
+
+**[Play Last Orders](https://rezait00.github.io/rezsfx/director/)** · [Audition the 12 cues](https://rezait00.github.io/rezsfx/director/rezsfx/audition.html) · [Download the playable demo](https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-last-orders.zip)
+
+[Audio Director](docs/DIRECTOR.md) finds actions in a browser game, picks recordings and creates a playable copy with variations, stereo positioning and ambience. Run this in the game directory with Node.js 20+.
+
+```sh
+npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz auto
+```
+
+Open the generated entry through your usual game workflow. Original files are preserved. Try `--dry-run` to inspect the plan or add `"rainy medieval tavern" --scene-only` for a standalone soundboard. An [MCP agent](docs/MCP.md) can direct the scene with `plan_audio` and `export_audio_scene`. The CLI works without a model.
+
 ## Try it in a project
 
 Drag a [spaceship](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-spaceship.zip), [footsteps](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-footsteps.zip) or [impacts](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-impacts.zip) kit into your project after extracting the ZIP. [All 36 WAV kits](docs/KITS.md) are available individually.
@@ -48,7 +60,7 @@ The standard npm download and desktop extension include the full search index an
 
 > Use Rez SFX to add footsteps that follow the character's surface and pace. Start with the footsteps, trail and indoors kits. Trigger one contact per animation marker, rotate recordings, and keep jumps separate from landings. Test walking, running and a sudden stop. Return a short audition, the files you changed and the credits.
 
-Start with [MCP setup](docs/MCP.md) and the [agent guide](AGENT_GUIDE.md). The nine tools support discovery, text and acoustic search, inspection, audio previews, batch export, kit installation and layered mixing.
+Start with [MCP setup](docs/MCP.md) and the [agent guide](AGENT_GUIDE.md). The eleven tools support automatic sound direction, discovery, text and acoustic search, inspection, audio previews, batch export, kit installation and layered mixing.
 
 ## 36 kits and 406 events
 

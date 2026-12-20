@@ -2,6 +2,8 @@
 
 Use the project's existing palette first. For missing sounds, [connect the MCP server](docs/MCP.md) or run the CLI. The full source checkout uses `node bin/rezsfx.mjs` in place of `rezsfx`.
 
+For complete sound design, start with the [Audio Director](docs/DIRECTOR.md) when available. Call `plan_audio` on the project. Read the unresolved action definitions, choose suitable sounds, and use `export_audio_scene` with semantic overrides. Run the generated entry, check signal and timing, and handle missed events yourself. Keep the original game intact. Use the individual tools below for extra layers and non-browser engines.
+
 1. **Name the action.** Identify the material, weight, contact point, distance, trigger frequency and the other sounds that must stay audible. A step, a landing and an inventory notification have different timing.
 2. **Check kits.** Use `sound_kits` or `rezsfx kits`. If a kit fits the scene, inspect its events and export into the project's asset directory. `footsteps`, `trail` and `indoors` give different surfaces. `spaceship` and `station` cover flight and ship interiors.
 3. **Fill gaps.** Run `search_sounds` with a source and an action. Set exact license, loop and length filters where needed. Use `similar_sounds` to find alternatives. Inspect `sound_info` for start time, peak, provenance and any suggested `syncMs`. Empty results are useful. Report a missing sound instead of substituting an arbitrary beep.

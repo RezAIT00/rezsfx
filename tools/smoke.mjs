@@ -26,7 +26,13 @@ async function call(name,args={}) {
 try {
   await client.connect(transport);
   const {tools} = await client.listTools();
-  assert.equal(tools.length,9);
+  assert.equal(tools.length,11);
+  const score=(await call('plan_audio',{sceneOnly:true,scene:'rainy medieval tavern'})).structuredContent;
+  assert.equal(score.style,'tavern');
+  assert.ok(score.cues.some(c=>c.name==='step' && c.layers[0].source==='footsteps.wood'));
+  const demo=(await call('export_audio_scene',{sceneOnly:true,cues:[{name:'step',layers:[{source:'rez-boot-wood-1'}]}]})).structuredContent;
+  assert.equal((await readFile(demo.preview)).toString('ascii',0,4),'RIFF');
+  assert.match(await readFile(demo.audition,'utf8'),/rezsfx\.js/);
   const stats = (await call('library_stats')).structuredContent;
   assert.equal(client.getServerVersion().name,'rezsfx');
   const { results } = (await call('search_sounds',{query:'spaceship thruster loop',limit:1})).structuredContent;

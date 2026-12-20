@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createReadStream } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFile,writeFile,copyFile,mkdir,mkdtemp,rm,stat } from 'node:fs/promises';
+import { readFile,writeFile,copyFile,cp,mkdir,mkdtemp,rm,stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { openLibrary } from '../src/library.mjs';
 import { renderBrowser } from '../src/browse.mjs';
@@ -15,6 +15,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const dist=join(root,'dist');
 const dir=await mkdtemp(join(tmpdir(),'rezsfx-assets-'));
 const products=['rezsfx.tgz','rezsfx-offline.tgz','rezsfx.mcpb','rezsfx-skill.zip','rezsfx.html','rezsfx-library.zip',
+  'rezsfx-last-orders.zip','rezsfx-last-orders.wav',
   'rezsfx-departure.wav','rezsfx-departure.json','rezsfx-departure-credits.txt','rezsfx-listening-test.html'];
 function run(command,args) {
   const result = spawnSync(command,args,{cwd:root,stdio:'inherit'});
@@ -36,6 +37,12 @@ try {
     products.push('rezsfx-kit-'+kit.id+'.zip');
   }
   console.log('Exported',kits.length,'WAV kits.');
+  const game=join(dir,'last-orders');
+  await cp(join(root,'examples/tavern'),game,{recursive:true,filter:p=>['tavern','index.html','landscape.js','game.js'].includes(p.split(/[\\/]/).at(-1))});
+  const directed=await (await openLibrary({outputRoot:game})).exportAudioScene();
+  if(!directed.game||directed.hooks.length!==10||directed.takes!==31)throw Error('Unexpected Last Orders score');
+  await copyFile(directed.preview,join(dist,'rezsfx-last-orders.wav'));
+  await copyFile(join(root,'LICENSE'),join(game,'LICENSE'));
   const mix=await lib.exportMix(JSON.parse(await readFile(join(root,'examples/departure.json'))));
   await copyFile(mix.files[0].path,join(dist,'rezsfx-departure.wav'));
   await copyFile(mix.manifest,join(dist,'rezsfx-departure.json'));

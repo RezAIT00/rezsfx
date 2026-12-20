@@ -155,7 +155,16 @@ export async function openLibrary({outputRoot = process.cwd()} = {}) {
     });
   }
 
+  const director = {root,kits,search,info,audio:id=>load(lookup(id))};
   return {
+    planAudio: async (options,sample) => {
+      const {planAudio} = await import('./director/plan.mjs');
+      return (await planAudio(director,options,sample)).plan;
+    },
+    exportAudioScene: async (options,sample) => {
+      const {exportAudioScene} = await import('./director/export.mjs');
+      return exportAudioScene(director,options,sample);
+    },
     stats: async () => structuredClone(catalog.stats),
     info,
     search, similar, preview, verify, exportMix,

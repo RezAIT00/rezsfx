@@ -39,7 +39,7 @@ export async function directoryFor(outputRoot, folder) {
 export async function newFiles(dir, write) {
   const created = [];
   async function add(filename, bytes) {
-    if (!/^[a-z0-9][a-z0-9.-]+$/i.test(filename)) throw new Error('Invalid output file name');
+    if (!/^[a-z0-9_][a-z0-9_ .-]+$/i.test(filename)) throw new Error('Invalid output file name');
     const pathname = join(dir,filename);
     if (await realpath(dir) !== dir) throw new Error('Output directory changed');
     let handle;

@@ -1,7 +1,7 @@
 {
   "name": "rezsfx",
-  "version": "1.1.0",
-  "description": "Search, audition and export sound effects and game audio kits with a CLI, Node.js API and MCP server",
+  "version": "1.2.0",
+  "description": "Automatically score browser games and search, audition and export sound effects with the Rez SFX CLI, Node.js API and MCP server",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/RezAIT00/rezsfx.git"
@@ -54,6 +54,7 @@
     "check": "node foley.mjs check",
     "test": "node --test",
     "test:browser": "node tools/browser-smoke.mjs",
+    "test:director": "node tools/director-smoke.mjs",
     "verify": "node bin/rezsfx.mjs verify",
     "pack:light": "node tools/package.mjs --light",
     "pack:desktop": "node tools/package.mjs --desktop",
@@ -61,8 +62,10 @@
     "release:assets": "node tools/release.mjs"
   },
   "dependencies": {
+    "@babel/parser": "7.29.21",
     "@modelcontextprotocol/sdk": "^1.32.3",
     "@wasm-audio-decoders/ogg-vorbis": "^0.1.20",
+    "parse5": "7.3.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

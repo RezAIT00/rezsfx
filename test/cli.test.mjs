@@ -30,6 +30,17 @@ test('CLI exposes help, package version and structured errors', () => {
   }
 });
 
+test('auto plans and renders an independent scene from the CLI', t=>{
+  const root=mkdtempSync(join(tmpdir(),'rezsfx auto CLI '));
+  t.after(()=>rmSync(root,{recursive:true,force:true}));
+  const plan=JSON.parse(cli(root,['auto','spaceship','--dry-run','--json']).stdout);
+  assert.equal(plan.style,'spaceship');
+  const product=JSON.parse(cli(root,['auto','wolf','--scene-only','--folder','wolf','--json']).stdout);
+  assert.equal(product.cues[0].layers[0].source,'wildlife.howl');
+  assert.match(readFileSync(product.audition,'utf8'),/rezsfx\.js/);
+  assert.match(cli(root,['auto','--entry','../index.html'],1).stderr,/unsafe path/);
+});
+
 test('CLI finds, inspects, verifies and exports original sounds from another working directory', t => {
   const root = mkdtempSync(join(tmpdir(), 'rezsfx cli '));
   t.after(() => rmSync(root, { recursive: true, force: true }));

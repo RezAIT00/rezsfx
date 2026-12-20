@@ -2,9 +2,13 @@
 
 Rez SFX uses the Model Context Protocol over stdio. Any client that can start a local stdio server can use it. An audio-capable client can play previews. If your client only displays text, paste a sound ID into the [live sound browser](https://rezait00.github.io/rezsfx/) to hear the clip.
 
+## Automatic audio direction
+
+[Audio Director](DIRECTOR.md) adds `plan_audio` and `export_audio_scene`. Set the root to the game you want inspected. The director reads supported source files under that root and can create sibling copies alongside them.
+
 ## Optional agent instructions
 
-Download [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx-skill.zip) and extract its `rezsfx` folder into a skills directory supported by your agent. For example, a project using `.agents/skills/` should now contain `.agents/skills/rezsfx/SKILL.md`. The [instructions](../skills/rezsfx/SKILL.md) help the agent identify events, select takes, handle repetition and check its work. They can also use the CLI without MCP.
+Download [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-skill.zip) and extract its `rezsfx` folder into a skills directory supported by your agent. For example, a project using `.agents/skills/` should now contain `.agents/skills/rezsfx/SKILL.md`. The [instructions](../skills/rezsfx/SKILL.md) help the agent identify events, select takes, handle repetition and check its work. They can also use the CLI without MCP.
 
 ## Desktop extension
 
@@ -21,7 +25,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
       "command": "npx",
       "args": [
         "--yes",
-        "https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz",
+        "https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz",
         "mcp",
         "--output-root",
         "/absolute/path/to/game"
@@ -34,7 +38,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
 If the host has separate command and argument fields, copy them individually. Some Windows clients need a real executable in place of a command shim. Install in the project, then configure `node` as below. Use forward slashes or escaped backslashes in Windows JSON.
 
 ```sh
-npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz
+npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz
 ```
 
 ```json
@@ -62,6 +66,8 @@ Reload the MCP client. Ask it to list the kits, find a CC0 thruster loop and pre
 | Tool | Example arguments | Result |
 | --- | --- | --- |
 | `library_stats` | `{}` | Pack IDs, licenses, categories, counts and total indexed audio bytes |
+| `plan_audio` | `{"entry":"index.html","scene":"spaceship"}` | Proposed hooks, sources, edits, existing sound and unresolved actions. No writes. |
+| `export_audio_scene` | `{"scene":"rainy tavern","useModel":true}` | Automatic score, player, instrumented game copy, audition, WAVs and credits. Optional host sampling for unresolved names. |
 | `sound_kits` | `{"id":"spaceship"}` | Event names, take IDs and playback rules. Omit the ID to list kits. |
 | `search_sounds` | `{"query":"footsteps on gravel","license":"CC0-1.0","maxMs":650,"limit":4}` | Ranked results, matched terms and total |
 | `similar_sounds` | `{"id":"orbit-deck-1","limit":4}` | Other takes ranked by acoustics and labels |
@@ -77,7 +83,8 @@ Search accepts `category`, `pack`, `loop`, `license`, `minMs`, `maxMs`, `limit` 
 
 - A small preview normally returns its native Ogg Vorbis or WAV. Clips above 1,000,000 bytes, explicit WAV requests and timed excerpts return PCM WAV previews, up to six seconds by default. Set `lengthMs` for up to eight seconds. Export for the full-resolution file.
 - Export between 1 and 50 distinct IDs per batch. Original format is the default for `export_sounds`. Kits default to WAV. The [mix reference](USAGE.md) covers timing and the 30-second render limit.
-- Only the three export tools write to disk. Set one trusted output root at server launch. Tool calls supply a relative subfolder. Existing files, traversal and links in subdirectories are rejected. Use a new folder for another take. The output root is a guard against mistakes, not a sandbox against a local process racing file changes.
+- Only tools beginning with `export_` write to disk. Set one trusted root at server launch. Existing files, traversal and links in subdirectories are rejected. The director writes new script and entry siblings in addition to its relative asset folder. Use a new final folder name for another take. Local processes modifying files concurrently can race these checks.
+- When explicitly enabled with `useModel: true`, sampling asks the MCP host to classify unresolved action names using a style label and a list of kit events. No source text, filenames or raw scene description are included in that request.
 - The small distribution searches locally. Preview and export can request the chosen audio from `raw.githubusercontent.com` under the versioned repository path. The host can see the requested path. The server verifies each file and keeps up to 32 MiB of recent downloads in memory. It sends no project files, search text or audio to a model or third-party sound service.
 - The full installation reads the local bank. There is no API key, telemetry endpoint or HTTP listener. Your MCP host controls what it sends to its model.
 

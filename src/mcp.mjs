@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { scoreSpec } from './mix.mjs';
+import { directorSpec } from './director/score.mjs';
 
 const id = z.string().trim().min(1).max(256).describe('Exact sound ID returned by search_sounds');
 const ms = z.int().nonnegative();
@@ -9,6 +10,9 @@ const folder = z.string().trim().min(1).max(512).refine(
 );
 
 export const inputs = {
+  director: directorSpec.extend({
+    useModel:z.boolean().optional().describe('Ask the connected MCP host to match unresolved action names to kit events. Shares action names and style, never source text. Defaults off.')
+  }),
   stats: z.strictObject({}),
   kits: z.strictObject({ id: z.string().trim().min(1).max(80).optional() }),
   kit: z.strictObject({
@@ -77,6 +81,27 @@ export async function serve(library, version, { remote = false } = {}) {
     });
   }
 
+  function direct(method) {
+    return async ({useModel,...options})=>{
+      const supported=!!server.server.getClientCapabilities()?.sampling;
+      const sample=async text=>{
+        const result=await server.server.createMessage({
+          messages:[{role:'user',content:{type:'text',text}}],maxTokens:1400,temperature:0,includeContext:'none'
+        },{timeout:30000});
+        if(result.content.type!=='text')throw Error('Expected text');
+        return result.content.text;
+      };
+      const data=await library[method](options,useModel&&supported?sample:undefined);
+      if(useModel&&!supported)data.warnings.push('Host sampling unavailable. Used local direction. Supply cues for unresolved actions.');
+      return response(data);
+    };
+  }
+  register('plan_audio',
+    'Read local browser game scripts under the output root without executing them. Plan an automatic soundtrack, spatial effects, loops and action hooks. Review unresolved names and supply semantic cues by name to export_audio_scene. No writes or audio downloads.',
+    inputs.director,direct('planAudio'));
+  register('export_audio_scene',
+    'Automatically score a browser game or scene. Discover actions, layer and vary takes, export a Web Audio player, audition page, WAV mix, manifest, credits and instrumented sibling entry/scripts. Originals are preserved. Use sceneOnly for a standalone soundboard. ' + creditNote,
+    inputs.director,direct('exportAudioScene'));
   register('library_stats', 'List installed packs, licenses, category counts and total bytes.',
     inputs.stats, async () => response(await library.stats()));
   register('sound_kits',

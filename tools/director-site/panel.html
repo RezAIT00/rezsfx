@@ -1,0 +1,24 @@
+<aside aria-label="Audio Director controls">
+ <div class="control">
+  <div class="switch" role="group" aria-label="Compare soundtracks">
+   <button id="silent" aria-pressed="false">Original</button>
+   <button id="scored" aria-pressed="true">__WAVE__ Scored</button>
+  </div>
+  <div id="hint">Play the game to hear the cues. Switch to Original to compare with the silent game.</div>
+ </div>
+ <div class="console">
+  <div class="caption"><strong>Live cues</strong><span class="state" id="state">Waiting</span></div>
+  <div id="events" aria-live="polite" aria-atomic="true">
+    <div class="empty">Your next action will appear here.</div>
+  </div>
+  <div id="beds"><span>Room tone</span><span>Hearth</span><span>Rain</span></div>
+  <a href="rezsfx/audition.html" class="audition"><span>Audition all __COUNT__ cues</span>__ARROW__</a>
+ </div>
+ <div class="install">
+  <h2>Score your own game</h2>
+  <div>Run in a browser game folder with Node.js 20+. Audio Director creates a playable copy.</div>
+  <button id="copy" title="Copy the npx command"><code>__COMMAND__</code>__COPY__</button>
+  <div class="links"><a href="__DOCS__">CLI guide ↗</a><a href="__MCP__">Connect MCP ↗</a><a href="rezsfx/credits.txt">Credits</a></div>
+ </div>
+</aside>
+</div>

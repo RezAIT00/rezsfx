@@ -7,15 +7,23 @@ description: Find, audition, edit and integrate sample-based sound effects for g
 
 Check the project's sound palette and playback code first. Respect an existing direction, including intentional silence or synthesis. Identify what moves, the material it contacts, how often it happens and the moment the listener should hear.
 
+## Direct the whole project
+
+When the user wants automatic sound, take responsibility for discovery, choices, integration and verification. Use `plan_audio` or `rezsfx auto --dry-run --json` in the game root when available. Infer the scene from the project. Check unresolved actions in the code, including contact frames, success branches and surfaces. Keep silent helpers out of the score. The MCP option `useModel: true` requests host sampling for unresolved names if permitted. You can also resolve those actions directly with your own reasoning and the search tools.
+
+Call `export_audio_scene` with the same options and any needed `ignore` and `cues` overrides. For example, use `{"cues":[{"name":"serveGuest","layers":[{"source":"impacts.wood"},{"source":"impacts.glass","atMs":35,"gainDb":-6}]}]}`. The CLI accepts the same JSON via `rezsfx auto --spec score.json`. Use `sceneOnly: true` for a new soundscape. Skip project scanning if the requested task is just a sample lookup.
+
+Run the returned game entry through the existing project workflow. Check that actions fire exactly once, blocked actions stay silent, spatial movement and alternate takes work, and pause, mute and resume behave. Fix missing or ambiguous hooks and rerun checks. For native engines, use the WAVs and manifest with the project's own playback code. Return a playable result and label any gaps.
+
 ## Access the bank
 
 Use the Rez SFX MCP tools when available. Otherwise use an installed `rezsfx` CLI, a local `node node_modules/rezsfx/bin/rezsfx.mjs`, or this pinned npm command with Node.js 20+ when network use is appropriate.
 
 ```sh
-npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz kits
+npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz auto --dry-run --json
 ```
 
-Replace the trailing `kits` with a command below. The light package downloads selected sounds from GitHub. Use an installed full bank for offline work. Keep the project's dependencies and global configuration unchanged unless requested.
+Replace the trailing `auto --dry-run --json` with a command below. The light package downloads selected sounds from GitHub. Use an installed full bank for offline work. Keep the project's dependencies and global configuration unchanged unless requested.
 
 ## Select sounds
 
@@ -34,6 +42,6 @@ For a layered cue, use `export_mix` or `mix score.json`. Place the source's acti
 {"name":"gate","layers":[{"id":"orbit-airlock-open"},{"id":"orbit-ok","atMs":1290,"gainDb":-7}]}
 ```
 
-Wire events to actual actions and contact markers. Rotate different recordings without immediate repeats, enforce `minGapMs` and `voices` and apply `gainDb`. Start a loop once and fade or stop on exit. For browser projects with Rez SFX installed, see [Web Audio and picker usage](https://github.com/RezAIT00/rezsfx/blob/v1.1.0/docs/USAGE.md).
+Wire events to actual actions and contact markers. Rotate different recordings without immediate repeats, enforce `minGapMs` and `voices` and apply `gainDb`. Start a loop once and fade or stop on exit. For browser projects with Rez SFX installed, see [Web Audio and picker usage](https://github.com/RezAIT00/rezsfx/blob/v1.2.0/docs/USAGE.md).
 
 Exercise the result at normal and rapid trigger rates, through pauses, exits and overlapping events. Verify that the project resolves the exported files and that the most important cue remains audible. Return the integrated changes, a playable example when practical, the credits and any limitations.

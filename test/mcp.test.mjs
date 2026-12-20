@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, realpathSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+import { CreateMessageRequestSchema } from '@modelcontextprotocol/sdk/types.js';
 
 test('MCP marks only preview and export as external when using remote audio', async () => {
   const moduleUrl = new URL('../src/mcp.mjs', import.meta.url);
@@ -19,7 +20,7 @@ test('MCP marks only preview and export as external when using remote audio', as
     await client.connect(transport);
     const { tools } = await client.listTools();
     assert.deepEqual(tools.filter(t => t.annotations.openWorldHint).map(t => t.name).sort(),
-      ['export_kit', 'export_mix', 'export_sounds', 'preview_sound']);
+      ['export_audio_scene', 'export_kit', 'export_mix', 'export_sounds', 'preview_sound']);
   } finally {
     await client.close();
   }
@@ -44,7 +45,7 @@ test('MCP stdio supports discovery, paging, audio preview and confined batch exp
     assert.equal(client.getServerVersion().name, 'rezsfx');
     const { tools } = await client.listTools();
     assert.deepEqual(tools.map(tool => tool.name).sort(),
-      ['export_kit', 'export_mix', 'export_sounds', 'library_stats', 'preview_sound', 'search_sounds', 'similar_sounds', 'sound_info', 'sound_kits']);
+      ['export_audio_scene', 'export_kit', 'export_mix', 'export_sounds', 'library_stats', 'plan_audio', 'preview_sound', 'search_sounds', 'similar_sounds', 'sound_info', 'sound_kits']);
     for (const tool of tools) {
       assert.equal(tool.annotations.readOnlyHint, !tool.name.startsWith('export_'));
       assert.equal(tool.annotations.openWorldHint, false);
@@ -52,6 +53,10 @@ test('MCP stdio supports discovery, paging, audio preview and confined batch exp
     }
 
     const stats = await call('library_stats');
+    const plan=await call('plan_audio',{scene:'spaceship',useModel:true});
+    assert.ok(plan.structuredContent.cues.some(c=>c.name==='fireLaser'));
+    assert.ok(plan.structuredContent.warnings.some(w=>w.includes('sampling unavailable')));
+    assert.equal((await call('export_audio_scene',{entry:'../outside.js'})).isError,true);
     assert.ok(stats.structuredContent.total > 1);
     assert.deepEqual(JSON.parse(stats.content[0].text), stats.structuredContent);
     const page = await call('search_sounds', { limit: 2, maxMs: 2000, offset: 0 });
@@ -112,4 +117,31 @@ test('MCP stdio supports discovery, paging, audio preview and confined batch exp
   } finally {
     await client.close();
   }
+});
+
+test('MCP host can fill an unknown action without receiving source or selecting paths', async t=>{
+  const root=mkdtempSync(join(tmpdir(),'rezsfx-sampling-'));
+  t.after(()=>rmSync(root,{recursive:true,force:true}));
+  writeFileSync(join(root,'game.js'),'function greetQueen(){return "private-marker"}');
+  const client=new Client({name:'test-host',version:'1.0.0'},{capabilities:{sampling:{}}});
+  const prompts=[];
+  client.setRequestHandler(CreateMessageRequestSchema,async req=>{
+    prompts.push(req.params.messages[0].content.text);
+    return {role:'assistant',model:'test',content:{type:'text',
+      text:JSON.stringify({greetQueen:'reactions.applaud',unauthorized:'../unsafe'})}};
+  });
+  try{
+    await client.connect(new StdioClientTransport({command:process.execPath,
+      args:[fileURLToPath(new URL('../bin/rezsfx.mjs',import.meta.url)),'mcp','--output-root',root]}));
+    const local=await client.callTool({name:'plan_audio',arguments:{}});
+    assert.equal(local.structuredContent.unresolved[0].name,'greetQueen');
+    assert.equal(prompts.length,0);
+    const result=await client.callTool({name:'export_audio_scene',arguments:{useModel:true}});
+    assert.ok(!result.isError,result.content[0].text);
+    assert.equal(prompts.length,1);
+    assert.ok(prompts[0].includes('greetQueen'));
+    assert.doesNotMatch(prompts[0],/private-marker|game\.js/);
+    assert.deepEqual(result.structuredContent.cues.map(c=>[c.name,c.origin]),[['greetQueen','model']]);
+    assert.match(readFileSync(result.structuredContent.game,'utf8'),/\.play\("greetQueen"/);
+  }finally{await client.close()}
 });

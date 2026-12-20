@@ -14,6 +14,8 @@ const stage = await mkdtemp(join(tmpdir(),'rezsfx-pack-'));
 const catalog = await loadCatalog();
 const light = process.argv.includes('--light');
 const desktop = process.argv.includes('--desktop');
+const preview = process.argv.find(arg=>arg.startsWith('--preview='))?.slice(10);
+if(preview&&(!light||desktop||!/^\d+\.\d+\.\d+-[a-z0-9.-]+$/.test(preview)))throw Error('Use --preview=VERSION with pack:light and a prerelease version');
 const allowed = ['bin','src','packs','samples','scenes','docs','examples','skills/rezsfx',
   'package.json','recipes.json','foley.mjs','README.md','LICENSE','AGENT_GUIDE.md','SOURCES.md',
   'CONTRIBUTING.md','DESIGN.md','tools/field/sources.tsv','tools/game/sources.json','tools/sport-sources.json'];
@@ -30,6 +32,8 @@ async function pack(cwd,label,complete) {
   const paths = new Set(report.files.map(f=>pathKey(f.path)));
   for(const file of ['package.json','bin/rezsfx.mjs','src/distribution.json','src/measurements.json',
                      'src/player.mjs','src/picker.mjs','src/browser.html','src/kits.mjs','examples/departure.json',
+                     'src/director/audition.html','src/director/plan.mjs','src/director/runtime.mjs','src/director/export.mjs',
+                     'src/director/inspect.mjs','src/director/score.mjs','examples/tavern/index.html','docs/DIRECTOR.md',
                      'skills/rezsfx/SKILL.md','SOURCES.md','tools/game/sources.json','tools/field/sources.tsv','tools/sport-sources.json']) {
     if (!paths.has(file)) throw new Error('Package is missing ' + file);
   }
@@ -84,10 +88,19 @@ try {
       }});
     }
   }
-  await writeFile(join(stage,'src/distribution.json'),'{"kind":"on-demand"}\n');
+  const distribution={kind:'on-demand'};
+  if(preview){
+    // A prerelease of the CLI can use the unchanged, already released bank.
+    const manifest=join(stage,'package.json');
+    const pkg=JSON.parse(await readFile(manifest));
+    distribution.bankVersion=pkg.version;
+    pkg.version=preview;
+    await writeFile(manifest,JSON.stringify(pkg,null,2)+'\n');
+  }
+  await writeFile(join(stage,'src/distribution.json'),JSON.stringify(distribution)+'\n');
   if (desktop) await bundle();
   else {
-    await pack(stage,'rezsfx.tgz',false);
+    await pack(stage,preview?'rezsfx-'+preview+'-light.tgz':'rezsfx.tgz',false);
     if (!light) await pack(root,'rezsfx-offline.tgz',true);
   }
 } finally {
