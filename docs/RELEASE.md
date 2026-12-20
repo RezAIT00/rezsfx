@@ -52,6 +52,18 @@ node tools/long-play/verify.mjs
 
 Copy the generated `build/pages/long-play/` alongside the catalog when refreshing the film. Commit and push the site to `gh-pages`. After deployment, run `node tools/pages.mjs --long-play --verify` and `node tools/long-play/verify.mjs --live` to check the public files and exercise playback, layer controls, search and both listening modes. The browser check defaults to Edge. Set `REZSFX_BROWSER=chrome` to use Chrome.
 
+## Publish the lightweight CLI to npm
+
+Build the assets from a clean checkout. Publish the matching GitHub tag and verify that the tagged audio is available first. The lightweight CLI fetches audio from that tag. Use the exact tarball to keep the entire offline bank out of the registry package.
+
+```sh
+npm publish ./dist/rezsfx.tgz --dry-run --access public --ignore-scripts
+npm publish ./dist/rezsfx.tgz --access public --ignore-scripts
+npm view rezsfx version dist.integrity
+```
+
+From an empty project run `npx rezsfx auto spaceship --scene-only` and audition the output. In a game project test `npx rezsfx auto --dry-run` before exporting.
+
 ## Rebuild source banks only when needed
 
 See the [source register](../SOURCES.md) and each collection's notice. Rebuilding source audio requires extra tools, storage and possibly upstream access. Keep source caches outside the repository. Rebuild the game, field and sports collections before Orbit. Build Close cuts from the installed field collection. After changing assets, run `python tools/analyze.py --refresh` with NumPy and SoundFile, then repeat the verification steps above. Audio encoder and numeric library versions can affect output bytes.

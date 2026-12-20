@@ -1,12 +1,14 @@
+import {createPerformance} from './performance.mjs';
 import {createPicker} from '../picker.mjs';
 
 // Local exports embed PCM for offline use. The hosted demo can load its own
 // WAVs on demand so its first frame doesn't wait for a multi-megabyte script.
-function install(events,files,createPicker){
+function install(events,files,createPicker,createPerformance){
   const base=files?null:new URL('.',document.currentScript.src);
-  const pick=createPicker(events,Math.floor(Math.random()*4294967296));
+  const pick=createPerformance(events,createPicker,Math.floor(Math.random()*4294967296));
   const active=new Set(),buffers=new Map(),pending=new Map();
-  let ctx,master,limiter,listener,muted=false,paused=false,started=false;
+  const skipped=Object.create(null);
+  let ctx,master,bedBus,limiter,listener,muted=false,paused=false,started=false;
   let lastError=null,played=0,last=null;
   const clamp=(v,l,h)=>Math.min(h,Math.max(l,v));
   function issue(error){lastError=String(error?.message??error);console.warn('Rez SFX',lastError)}
@@ -24,6 +26,7 @@ function install(events,files,createPicker){
       if(!ctx){
         ctx=new AudioContext({latencyHint:'interactive'});
         master=ctx.createGain();
+        bedBus=ctx.createGain();bedBus.connect(master);
         master.gain.value=muted?0:.86;
         limiter=ctx.createDynamicsCompressor();
         limiter.threshold.value=-9;limiter.knee.value=7;limiter.ratio.value=8;
@@ -54,25 +57,6 @@ function install(events,files,createPicker){
     }
     return buffers.get(file);
   }
-  function position(data){
-    const p=data?.detail??data??{};
-    const {x,y,z}=p.position??p;
-    let pan=0,distance=0;
-    if(listener&&Number.isFinite(x)){
-      const dx=x-listener.x;
-      const dy=Number.isFinite(y)?y-listener.y:0;
-      const dz=Number.isFinite(z)?z-listener.z:0;
-      pan=dx/listener.range;
-      distance=Math.hypot(dx,dy,dz)/listener.range;
-    }else if(Number.isFinite(x)){
-      const width=document.querySelector('canvas')?.width||window.innerWidth;
-      pan=x*2/Math.max(width,1)-1;
-    }
-    if(Number.isFinite(p.pan))pan=p.pan;
-    if(Number.isFinite(p.distance))distance=p.distance;
-    const force=[p.intensity,p.volume,p.force].find(Number.isFinite)??1;
-    return {pan:clamp(pan,-1,1),gain:clamp(force,0,1.35)/(1+Math.max(0,distance)*.75)};
-  }
   function play(id,data){
     try{
       if(!Object.hasOwn(events,id)||paused||document.hidden)return;
@@ -80,15 +64,12 @@ function install(events,files,createPicker){
         if(!navigator.userActivation?.isActive)return;
         start();if(!started)return;
       }
-      const surface=(data?.detail??data)?.surface;
-      const routes=events[id].surfaces;
-      if(routes&&typeof surface==='string'&&Object.hasOwn(routes,surface.toLowerCase()))id=routes[surface.toLowerCase()];
-      const evt=events[id];
-      if(evt.loop&&(pending.has(id)||[...active].some(a=>a.id===id)))return;
-      const {pan,gain}=position(data);
-      if(gain===0)return;
-      const take=pick(id,ctx.currentTime*1000);
-      if(take.skip)return;
+      if(events[id].loop&&(pending.has(id)||[...active].some(a=>a.id===id)))return;
+      const now=ctx.currentTime;
+      const decision=pick(id,now*1000,data,listener,document.querySelector('canvas')?.width||window.innerWidth);
+      if(decision.skip){skipped[decision.skip]=(skipped[decision.skip]??0)+1;return}
+      id=decision.id;
+      const {pan,gain:volume,take,rate,cutoff,priority}=decision;
       const token={};
       if(!pending.has(id))pending.set(id,new Set());
       pending.get(id).add(token);
@@ -102,20 +83,30 @@ function install(events,files,createPicker){
         if(!remove())return;
         const src=ctx.createBufferSource(),level=ctx.createGain(),stereo=ctx.createStereoPanner();
         src.buffer=buffer;src.loop=take.loop;
-        const volume=gain*10**(evt.gainDb/20);
+
         if(take.loop){
           level.gain.value=0;
           level.gain.linearRampToValueAtTime(volume,ctx.currentTime+.35);
         }else{
           level.gain.value=volume;
-          if(evt.vary)src.playbackRate.value=.977+Math.random()*.046;
+          src.playbackRate.value=rate;
+          if(priority){
+            const t=ctx.currentTime;
+            bedBus.gain.cancelScheduledValues(t);
+            bedBus.gain.setTargetAtTime(.58,t,.012);
+            bedBus.gain.setTargetAtTime(1,t+.11,.18);
+          }
         }
         stereo.pan.value=pan;
-        src.connect(stereo).connect(level).connect(master);
+        if(cutoff<19900){
+          const eq=ctx.createBiquadFilter();eq.type='lowpass';eq.frequency.value=cutoff;eq.Q.value=-3;
+          src.connect(eq).connect(stereo);
+        }else src.connect(stereo);
+        stereo.connect(level).connect(take.loop?bedBus:master);
         const voice={id,src,level};
         src.onended=()=>{active.delete(voice);src.disconnect();level.disconnect();stereo.disconnect()};
         src.start();active.add(voice);
-        played++;last={id,file:take.file,pan,volume,loop:take.loop};
+        played++;last={id,file:take.file,pan,volume,rate,cutoff,loop:take.loop};
         window.dispatchEvent(new CustomEvent('rezsfx:play',{detail:{...last}}));
       }).catch(e=>{remove();issue(e)});
     }catch(e){issue(e)}
@@ -139,7 +130,7 @@ function install(events,files,createPicker){
     mute(value=true){muted=!!value;volume()},
     pause(){paused=true;visibility()},
     resume(){paused=false;start();visibility()},
-    stats:()=>({state:ctx?.state??'locked',played,last,lastError,muted,paused,
+    stats:()=>({state:ctx?.state??'locked',played,last,lastError,muted,paused,skipped:{...skipped},
       active:[...active].map(a=>a.id),pending:[...pending.keys()]})
   };
   window.RezSFX=controls;
@@ -149,5 +140,5 @@ function install(events,files,createPicker){
 
 export function player(events,audio){
   const files=audio===null?null:Object.fromEntries([...audio].map(([file,bytes])=>[file,bytes.toString('base64')]));
-  return ';('+install.toString()+')('+JSON.stringify(events)+','+JSON.stringify(files)+','+createPicker.toString()+');\n';
+  return ';('+install.toString()+')('+JSON.stringify(events)+','+JSON.stringify(files)+','+createPicker.toString()+','+createPerformance.toString()+');\n';
 }

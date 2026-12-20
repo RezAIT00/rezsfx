@@ -100,7 +100,7 @@ export async function serve(library, version, { remote = false } = {}) {
     'Read local browser game scripts under the output root without executing them. Plan an automatic soundtrack, spatial effects, loops and action hooks. Review unresolved names and supply semantic cues by name to export_audio_scene. No writes or audio downloads.',
     inputs.director,direct('planAudio'));
   register('export_audio_scene',
-    'Automatically score a browser game or scene. Discover actions, layer and vary takes, export a Web Audio player, audition page, WAV mix, manifest, credits and instrumented sibling entry/scripts. Originals are preserved. Use sceneOnly for a standalone soundboard. ' + creditNote,
+    'Score a browser game or scene. Export a Web Audio player, audition page, WAVs, manifest and credits. Pass timeline to rehearse logged events in seconds. The director wires sibling files for silent games. If bankOnly is true, integrate the returned takes with the existing mixer. Use sceneOnly for a standalone soundboard. ' + creditNote,
     inputs.director,direct('exportAudioScene'));
   register('library_stats', 'List installed packs, licenses, category counts and total bytes.',
     inputs.stats, async () => response(await library.stats()));

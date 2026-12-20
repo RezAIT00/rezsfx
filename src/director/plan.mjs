@@ -18,7 +18,8 @@ async function resolveCue(name,recipe,index,{info,search},origin){
     for(const id of ids.slice(0,recipe.loop?1:4)){
       const sound=await info(id);
       const onset=sound.signal?.startMs??0;
-      const startMs=options.startMs??(recipe.loop?0:Math.min(320,Math.max(0,Math.floor(onset)-12)));
+      const marker=origin!=='override'&&!recipe.loop&&sound.syncMs>120?Math.round(sound.syncMs)-48:0;
+      const startMs=options.startMs??(recipe.loop?0:Math.max(marker,Math.min(320,Math.max(0,Math.floor(onset)-12))));
       const lengthMs=options.lengthMs??(recipe.loop?20000:6000);
       if(startMs>=sound.durationMs||lengthMs+(options.atMs??0)>30000)throw Error('Invalid playback interval for '+id);
       const rms=sound.signal?.rmsDbfs;
@@ -31,7 +32,7 @@ async function resolveCue(name,recipe,index,{info,search},origin){
   }
   const primary=index.get(recipe.layers[0].source);
   const loop=!!recipe.loop;
-  return {name,origin,loop,gainDb:recipe.gainDb??(loop?-10:primary?.gainDb??-3),
+  return {name,origin,loop,role:recipe.role??(loop?'bed':'effect'),gainDb:recipe.gainDb??(loop?-10:primary?.gainDb??-3),
     voices:loop?1:recipe.voices??primary?.voices??3,
     minGapMs:recipe.minGapMs??primary?.minGapMs??80,
     count:Math.max(...layers.map(l=>l.variants.length)),layers};
@@ -62,7 +63,23 @@ export async function planAudio(api,input={},sample){
   if(opts.entry&&opts.sceneOnly)throw Error('Choose an entry or scene-only mode');
   const folder=segments(opts.folder??'rezsfx').join('/');
   const scan=await scanProject(root,opts);
-  const {match,index,beds,actions,style,floors}=direction(kits,(opts.scene??'')+' '+scan.title);
+  const all=[...scan.units.values()].flatMap(u=>u.sites);
+  const traced=new Set(opts.timeline?.events.map(e=>e.name));
+  for(const name of traced)if(!all.some(s=>s.name===name)){
+    all.push({name,kind:'emit',file:'[timeline]',line:0});
+  }
+  const emitted=new Set(all.filter(s=>s.kind==='emit').map(s=>s.name));
+  const flight=[...emitted].some(s=>/^warp[.:]/i.test(s))&&
+    [...emitted].some(s=>/^(?:landed|takeoff|weapon.fire|combat.explosion|system.entered)$/i.test(s));
+  const suggested=direction(kits,opts.scene||scan.title);
+  const {match,index,beds,actions,style,floors,recipes}=flight&&suggested.style==='neutral'
+    ?direction(kits,'spaceship '+(opts.scene||scan.title)):suggested;
+  const coveredEvents=[...emitted].filter(n=>scan.listeners.has(n));
+  const bankOnly=opts.bankOnly??(coveredEvents.length>=2);
+  const useBus=[...emitted].filter(s=>(s.includes(':')||s.includes('.'))&&(scan.listeners.has(s)||match(s))).length>=3;
+  if(useBus&&scan.entry)scan.warnings.push('Using the game event bus. Helper functions are excluded unless explicitly mapped.');
+  if(bankOnly&&coveredEvents.length>=2)scan.warnings.push('Existing mixer handles '+coveredEvents.length+' events. Building a replacement bank only to avoid double playback.');
+  const shortList=all.filter(s=>s.kind==='emit'||!useBus||opts.cues?.some(c=>c.name===s.name));
   const ignored=new Set(opts.ignore);
   const chosen=new Map();
   const add=(name,recipe,origin)=>{
@@ -78,7 +95,14 @@ export async function planAudio(api,input={},sample){
     if(chosen.has(recipe.name)||ignored.has(recipe.name))throw Error('Duplicate or ignored override: '+recipe.name);
     add(recipe.name,recipe,'override');
   }
-  const sites=[...scan.units.values()].flatMap(u=>u.sites).filter(s=>!ignored.has(s.name));
+  const sites=shortList.filter(s=>{
+    if(ignored.has(s.name))return false;
+    if(s.kind==='emit'&&scan.listeners.has(s.name)){
+      scan.covered.push({...location(s),kind:'audio listener'});
+      if(!bankOnly&&!chosen.has(s.name))return false;
+    }
+    return true;
+  }).sort((a,b)=>Number(traced.has(b.name))-Number(traced.has(a.name)));
   if(sites.length>3000)throw Error('Too many action candidates. Use a smaller entry.');
   const local=new Map(sites.map(s=>[s.name,match(s.name)]));
   // Look beyond the curated kits for descriptive action names. Only trust
@@ -87,7 +111,7 @@ export async function planAudio(api,input={},sample){
   const queries=new Set([...local.keys()].filter(n=>!local.get(n)&&!chosen.has(n)));
   for(const name of [...queries].slice(0,48)){
     const query=words(name).replace(/^(?:(?:on|play|handle|trigger|sfx|sound|emit|event) )+/,'');
-    if(!query.includes(' ')||/^(get|set|is|has|can|check|draw|render|update|load|stop|init|test|create|build|find) /.test(query))continue;
+    if(!query.includes(' ')||/^(get|set|is|has|can|check|draw|render|update|load|stop|init|test|create|build|find|input|settings|debug) /.test(query)||/\b(?:async|request|progress|timer|state|key|handler|buffer)\b/.test(query))continue;
     const results=await api.search({query,license:'CC0-1.0',minMs:50,maxMs:4000,limit:1});
     const hit=results.results[0];
     if(hit?.matched.length>=2&&hit.score>=330)catalog.set(name,{layers:[{source:hit.id}]});
@@ -105,10 +129,21 @@ export async function planAudio(api,input={},sample){
     if(catalog.has(s.name))add(s.name,catalog.get(s.name),'catalog');
     else if(model.has(s.name))add(s.name,model.get(s.name),'model');
     else add(s.name,local.get(s.name),'action');
-    if(chosen.has(s.name))selected.add(s);
+    if(chosen.has(s.name)&&s.edit)selected.add(s);
+  }
+  for(const [name,item] of [...chosen]){
+    if(item.origin==='action'&&style==='spaceship'&&words(name)==='weapon fire'){
+      const routes={};
+      for(const [group,recipe] of [['enemy',recipes.hostile],['secondary',recipes.missile],['plasma',recipes.cannon]]){
+        const key=name+'.'+group;
+        add(key,recipe,'payload');
+        if(chosen.has(key))routes[group]=key;
+      }
+      item.routes=routes;
+    }
   }
   for(const [name,recipe] of beds)add(name,recipe,'ambience');
-  if(!selected.size&&!opts.cues?.length&&(!scan.entry||opts.scene))for(const name of actions)add(name,match(name),'scene');
+  if(!selected.size&&!opts.timeline&&!opts.cues?.length&&(!scan.entry||opts.scene))for(const name of actions)add(name,match(name),'scene');
   if(!scan.entry&&!chosen.size&&opts.scene&&!opts.ignore?.length){
     const {results}=await api.search({query:opts.scene.slice(0,512),license:'CC0-1.0',minMs:50,maxMs:5000,limit:1});
     if(results[0]?.score>=180&&results[0].matched.length)add('effect',{layers:[{source:results[0].id}]},'catalog');
@@ -128,22 +163,28 @@ export async function planAudio(api,input={},sample){
     if(routes.length)item.surfaces=Object.fromEntries(routes);
   }
   const cues=[];
-  for(const [name,{recipe,origin,surfaces}] of chosen){
+  for(const [name,{recipe,origin,surfaces,routes}] of chosen){
     const cue=await resolveCue(name,recipe,index,api,origin);
     if(surfaces)cue.surfaces=surfaces;
+    if(routes)cue.routes=routes;
     cues.push(cue);
   }
   // Keep the bank compatible with loadKit. Give every event one take first.
   let budget=50-cues.length;
   for(let i=2;i<=4;i++)for(const c of cues)if(c.count>=i){if(budget>0)budget--;else c.count=i-1}
   for(const cue of cues)for(const layer of cue.layers)layer.variants.length=Math.min(layer.variants.length,cue.count);
-  const copies=selected.size||cues.some(c=>c.loop)?instrument(scan,selected,folder):[];
+  const copies=!bankOnly&&(selected.size||cues.some(c=>c.loop))?instrument(scan,selected,folder):[];
   if(!cues.length)scan.warnings.push('No clear audio cues. Supply a scene description, a game entry or explicit cues.');
   if(scan.entry&&!selected.size)scan.warnings.push('No action hooks selected in this entry.');
   if(unknown.length>100)scan.warnings.push('Showing the first 100 unresolved candidates.');
-  const plan={entry:scan.entry,folder,style,inspected:scan.units.size,cues,
-    hooks:[...selected].map(location),covered:scan.covered.slice(0,100),
+  const plan={entry:scan.entry,folder,style,inspected:scan.units.size,cues,bankOnly,
+    hooks:bankOnly?[]:[...selected].map(location),covered:scan.covered.slice(0,100),
     unresolved:unknown.filter(s=>!model.has(s.name)).slice(0,100).map(location),
     copies:copies.map(({file,original})=>({file,original})),warnings:scan.warnings};
-  return {plan,copies};
+  if(opts.timeline){
+    const matched=opts.timeline.events.filter(e=>chosen.has(e.name)).length;
+    plan.timeline={duration:opts.timeline.duration,events:opts.timeline.events.length,matched};
+    if(!matched)plan.warnings.push('No matched timeline events. Use --spec to map your event names.');
+  }
+  return {plan,copies,timeline:opts.timeline};
 }

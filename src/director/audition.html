@@ -36,7 +36,9 @@ const scene=__DATA__;
 const $=q=>document.querySelector(q),audio=$('audio'),engine=window.RezSFX;
 const title=name=>name.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_.:-]/g,' ').replace(/^./,c=>c.toUpperCase());
 $('#title').textContent=scene.style==='neutral'?'Sound check':title(scene.style)+' sound check';
-$('#summary').textContent=scene.cues.length+' cues  ·  '+scene.takes+' takes  ·  '+scene.hooks+' game hooks  ·  Stereo 48 kHz';
+const mode=scene.logged?scene.played+' of '+scene.logged+' logged events played':scene.bankOnly?'Bank only':scene.hooks+' game hooks';
+if(scene.logged)$('#title').textContent='Game rehearsal';
+$('#summary').textContent=scene.cues.length+' cues  ·  '+scene.takes+' takes  ·  '+mode+'  ·  Stereo 48 kHz';
 let muted=false;
 $('#mute').onclick=()=>{muted=!muted;audio.muted=muted;engine.mute(muted);$('#mute').textContent=muted?'Unmute':'Mute'};
 function draw(){

@@ -2,7 +2,7 @@
 
 Run `rezsfx auto` in a browser game. It reads the local script graph, detects actions, chooses recordings, renders variations and creates a playable sibling entry. Your original files stay intact. Open the printed game path through your usual development server or bundler. A plain browser game without modules can run directly from disk.
 
-Try the [live game](https://rezait00.github.io/rezsfx/director/) or [download the example](https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-last-orders.zip). For your own project, use Node.js 20+ and run `npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz`, then `npx rezsfx auto`. For a one-off run use `npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz auto`. From a full checkout use `node bin/rezsfx.mjs` in place of `rezsfx`.
+Try the [live game](https://rezait00.github.io/rezsfx/director/) or [download the example](https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx-last-orders.zip). For your own project, use Node.js 20+ and run `npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx.tgz`, then `npx rezsfx auto`. For a one-off run use `npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx.tgz auto`. From a full checkout use `node bin/rezsfx.mjs` in place of `rezsfx`.
 
 ## Try a silent game
 
@@ -24,6 +24,39 @@ rezsfx auto "medieval tavern with rain outside" --scene-only --folder tavern
 ```
 
 `--scene-only` skips project inspection and creates a standalone soundboard. Without a detected entry, a description or custom cues can also produce a standalone scene. A different final folder name such as `--folder audio/alt` creates a new sibling suffix, for example `index.alt.html`. Exports never replace files. Use a fresh suffix for subsequent runs.
+
+## Rehearse a gameplay recording
+
+A shot that sounds good in isolation can bury the music during sustained fire. Record the events the game actually emits, with `t` and `duration` in seconds. To try a short example, save this as `events.json`.
+
+```json
+{
+  "duration": 4,
+  "events": [
+    {"t": 0.25, "name": "weapon:fire"},
+    {"t": 0.35, "name": "weapon:fire"},
+    {"t": 0.45, "name": "weapon:fire", "weapon": "plasma"},
+    {"t": 0.55, "name": "weapon:fire", "enemy": true, "rel": [-350, 0, -200]},
+    {"t": 0.82, "name": "player:hit"},
+    {"t": 1.2, "name": "combat:explosion"}
+  ]
+}
+```
+
+```sh
+rezsfx auto spaceship --scene-only --timeline events.json --dry-run
+rezsfx auto spaceship --scene-only --timeline events.json --folder flight
+```
+
+Open `flight/audition.html`. The waveform plays `rehearsal.wav`, a stereo effects track at the logged times. `preview.wav` is still the short montage. Look under `rehearsal` in `scene.json` for take choices, gain, panning, playback rates, peak trim and skip counts. The dry run counts matching names before cooldowns and voice limits. Provide up to 5,000 events over 120 seconds. Events outside the track are invalid. The rehearsal uses a fixed seed and omits automatic background loops, the game's own music and its mixer processing. Compare it with your full game mix before shipping.
+
+Spaceship weapons use separate takes for `enemy: true`, `weapon: "plasma"` and `group: "secondary"`. Bursts ease back after the opening transient. Nearby hits briefly reduce incoming fire. `rel` is the camera-relative position in metres, with positive X to the right and positive Z behind the listener. Use `pan` from −1 to 1 or `distance` in listener ranges to override the spatial calculation. Use `gain`, `volume` or `intensity` to scale the event. Zero silences it.
+
+## Work with existing audio
+
+When two or more emitted events already have recognizable audio listeners, the director defaults to `bankOnly`. It writes the soundboard, WAVs, player and manifest, leaving the existing mixer and game entry untouched. You can also request `--bank-only`. Map `events[name].takes` in the manifest to your sample loader, respect the cue's `gainDb`, `minGapMs` and `voices`, then test the game with music enabled. Each take already includes its layer edits and `balanceDb` adjustment. Avoid applying those twice.
+
+For projects with three or more recognizable namespaced game events the director favors those events over inferred function hooks. This keeps a physics `step` from firing a footstep every frame. Inspect the dry run for missing actions. Use `cues` to opt a function back in or `ignore` to silence an unwanted event. Use a new `--folder` when comparing passes.
 
 ## How the AI participates
 
@@ -71,7 +104,7 @@ console.log(report.unresolved, result.game, result.audition);
 
 - `rezsfx/scene.json` records hook locations, rules, sample IDs, edits, digests and provenance. The `events` map also works with [loadKit](USAGE.md).
 - `rezsfx/rezsfx.js` is the self-contained Web Audio player. For a web build using this player, ship the generated game files, their unchanged dependencies, the player and credits. The individual WAVs are useful for a different playback engine.
-- `rezsfx/audition.html` plays each cue and the rendered `preview.wav`. The preview is a short montage of up to 16 layers. The soundboard has every cue.
+- `rezsfx/audition.html` plays each cue and the rendered rehearsal when available. Otherwise it plays `preview.wav`, a short montage of up to 16 layers. The soundboard has every cue.
 - `index.rezsfx.html` and changed script siblings refer to each other. JavaScript and TypeScript entry points without HTML import the player as a side effect and need an ES module build. Use your usual build and test commands with the new entry. Include generated files in the build when deploying.
 
 The player starts after browser audio unlock. It uses shuffled takes, cooldowns, voice limits, subtle rate variation, gain and a compressor. Function parameters and event payloads can provide `pan` from −1 to 1, normalized `intensity`, `distance` or screen-space `x`. A `surface` value can switch footsteps when the project contains known material strings such as `"gravel"` or `"wood"`. For world coordinates call `RezSFX.setListener(x,y,z,range)` and pass positions in the same units. This is stereo panning and distance attenuation. It does not model room geometry or occlusion.
@@ -83,5 +116,5 @@ Use `RezSFX.play(name, options)`, `stop(name)`, `pause()`, `resume()`, `mute(tru
 - Automatic wiring targets browser HTML, JS, MJS, JSX, TS and TSX. It follows local scripts, literal relative imports and re-exports. It can hook named functions, methods, arrows, literal `emit`, `trigger`, `publish`, `broadcast`, `dispatch` and DOM custom events. It skips common render loops, leading early-return guards and recognizable existing audio calls.
 - Names alone can be ambiguous. Check `covered`, `unresolved` and `warnings`. Dynamic actions, anonymous handlers, aliases, remote scripts, framework templates, custom loaders, CSP restrictions and code hidden in bundles may require your agent to add explicit hooks. Use source entries. Test generated code with your compiler. Native engines can consume the exported WAVs and manifest with their own playback APIs.
 - The scanner parses without running the game. It rejects traversal, links, unsafe filenames, changed scripts protected by integrity hashes and base URL overrides. Only open games you trust. The game itself runs when you launch it.
-- Limits are 100 source files, 1 MiB per file, 5 MiB total, 24 cues, three layers per cue, 50 rendered takes and 64 MiB of PCM. The embedded player adds another copy encoded as base64. Use separate scenes for larger games.
+- Limits are 256 source files, 1 MiB per file, 8 MiB total, 24 cues, three layers per cue, 50 rendered takes and 64 MiB of PCM. The embedded player adds another copy encoded as base64. Use separate scenes for larger games.
 - Run `npm test` for the CLI, library and MCP tests. Run `npm run test:director` for a real-browser signal and gameplay check. Set `REZSFX_BROWSER` to a Playwright Chromium channel if needed.

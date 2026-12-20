@@ -1,6 +1,6 @@
 {
   "name": "rezsfx",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Automatically score browser games and search, audition and export sound effects with the Rez SFX CLI, Node.js API and MCP server",
   "repository": {
     "type": "git",

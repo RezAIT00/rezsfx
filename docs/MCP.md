@@ -6,9 +6,11 @@ Rez SFX uses the Model Context Protocol over stdio. Any client that can start a 
 
 [Audio Director](DIRECTOR.md) adds `plan_audio` and `export_audio_scene`. Set the root to the game you want inspected. The director reads supported source files under that root and can create sibling copies alongside them.
 
+Pass `timeline` as an object with `duration` and `events` to either tool to [rehearse real gameplay](DIRECTOR.md#rehearse-a-gameplay-recording). Inspect `bankOnly` in the plan. If true, connect the generated takes to the existing mixer. A bank export leaves the game entry untouched.
+
 ## Optional agent instructions
 
-Download [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-skill.zip) and extract its `rezsfx` folder into a skills directory supported by your agent. For example, a project using `.agents/skills/` should now contain `.agents/skills/rezsfx/SKILL.md`. The [instructions](../skills/rezsfx/SKILL.md) help the agent identify events, select takes, handle repetition and check its work. They can also use the CLI without MCP.
+Download [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx-skill.zip) and extract its `rezsfx` folder into a skills directory supported by your agent. For example, a project using `.agents/skills/` should now contain `.agents/skills/rezsfx/SKILL.md`. The [instructions](../skills/rezsfx/SKILL.md) help the agent identify events, select takes, handle repetition and check its work. They can also use the CLI without MCP.
 
 ## Desktop extension
 
@@ -25,7 +27,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
       "command": "npx",
       "args": [
         "--yes",
-        "https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz",
+        "https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx.tgz",
         "mcp",
         "--output-root",
         "/absolute/path/to/game"
@@ -38,7 +40,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
 If the host has separate command and argument fields, copy them individually. Some Windows clients need a real executable in place of a command shim. Install in the project, then configure `node` as below. Use forward slashes or escaped backslashes in Windows JSON.
 
 ```sh
-npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz
+npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx.tgz
 ```
 
 ```json

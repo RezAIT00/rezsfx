@@ -12,7 +12,7 @@ const defaults = ['index.html','game.html','src/main.ts','src/main.js','game.js'
 const extensions = ['','.js','.mjs','.ts','.jsx','.tsx','/index.js','/index.ts','/index.tsx'];
 const functions = new Set(['FunctionDeclaration','FunctionExpression','ArrowFunctionExpression','ObjectMethod','ClassMethod']);
 const ignored = /^(?:render|draw|update|tick|paint|loop|init|setup|preload|destroy|animate|requestAnimationFrame|constructor)$/i;
-const parameters = new Set(['pan','intensity','distance','force','speed','velocity','x','y','z','position','surface','volume']);
+const parameters = new Set(['pan','intensity','distance','force','speed','velocity','x','y','z','position','surface','volume','enemy','group','weapon','rel','pos','size','on','amount','gain']);
 function label(key) {return key?.name ?? key?.value}
 function literal(node) {
   if(node?.type==='StringLiteral')return node.value;
@@ -63,6 +63,16 @@ function analyze(unit,body,base,offset,context){
     if(edit)unit.sites.push({...location,from:offset+node.start,to:offset+node.end,edit});else context.covered.push(location);
   };
   visit(syntax.program,(node,parent)=>{
+    if(node.type==='CallExpression'&&['on','once','addEventListener','subscribe'].includes(callName(node))){
+      const key=literal(node.arguments[0]),handler=node.arguments[1];
+      if(key&&eventName.test(key)&&handler){
+        const listener=body.slice(handler.start,handler.end);
+        if(/\b(?:play|playSound|playSfx|sfx|playAudio|playSample|setMusic)\s*\(/i.test(listener)||
+           /(?:^|\/)(?:audio|sound|sfx)(?:[./]|$)/i.test(unit.file)){
+          context.listeners?.add(key);
+        }
+      }
+    }
     if(node.type==='StringLiteral'&&/^[a-z]{3,16}$/i.test(node.value))context.literals?.add(node.value.toLowerCase());
     const dep=node.type==='CallExpression'&&node.callee.type==='Import'?node.arguments[0]:
       ['ImportDeclaration','ExportNamedDeclaration','ExportAllDeclaration'].includes(node.type)?node.source:null;
@@ -140,7 +150,7 @@ function analyzePage(unit,context){
 }
 
 export async function scanProject(root,{entry,sceneOnly}){
-  const context={entry:null,units:new Map(),title:'',covered:[],external:0,dynamic:0,warnings:[],literals:new Set()};
+  const context={entry:null,units:new Map(),title:'',covered:[],external:0,dynamic:0,warnings:[],literals:new Set(),listeners:new Set()};
   if(sceneOnly)return context;
   const actual=await realpath(root).catch(e=>{if(e.code!=='ENOENT')throw e;return null});
   if(!actual&&!entry)return context;
@@ -176,7 +186,7 @@ export async function scanProject(root,{entry,sceneOnly}){
   for(const file of queue){
     const text=await readFile(await resolveSource(file),'utf8');
     total+=Buffer.byteLength(text);
-    if(total>5*1024*1024||context.units.size>=100)throw Error('Limit inspection to a smaller game entry (100 files, 5 MiB)');
+    if(total>8*1024*1024||context.units.size>=256)throw Error('Use --entry with a smaller game module (256 files, 8 MiB) or --scene-only to skip scanning.');
     const unit={text,file,links:[],sites:[],html:markup.test(file)};
     context.units.set(file,unit);
     try{
@@ -185,6 +195,7 @@ export async function scanProject(root,{entry,sceneOnly}){
     }catch(e){throw Error('Cannot safely inspect '+file+(e.loc?' at line '+e.loc.line:'')+'. Check syntax, script types and base URLs.')}
     for(const link of unit.links){
       const spec=link.request.split(/[?#]/)[0];
+      if(/[?&](worker|sharedworker|raw|url)(?:[=&#]|$)/i.test(link.request)||/\.(?:shared)?worker\.[jt]s$/i.test(spec))continue;
       if(!link.html&&!/^\.{1,2}\/|^\/(?!\/)/.test(spec)){context.external++;continue}
       if(!spec||spec.includes('\\')||spec.includes('%')||spec.includes(':')){context.external++;continue}
       const name=path.normalize(path.join(spec.startsWith('/')?'':link.base,spec.replace(/^\/+/,'')));

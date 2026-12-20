@@ -6,15 +6,17 @@
 
 ## Add sound automatically
 
-**[Play Last Orders](https://rezait00.github.io/rezsfx/director/)** · [Audition the 12 cues](https://rezait00.github.io/rezsfx/director/rezsfx/audition.html) · [Download the playable demo](https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx-last-orders.zip)
+**[Play Last Orders](https://rezait00.github.io/rezsfx/director/)** · [Audition the 12 cues](https://rezait00.github.io/rezsfx/director/rezsfx/audition.html) · [Download the playable demo](https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx-last-orders.zip)
 
 [Audio Director](docs/DIRECTOR.md) finds actions in a browser game, picks recordings and creates a playable copy with variations, stereo positioning and ambience. Run this in the game directory with Node.js 20+.
 
 ```sh
-npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.2.0/rezsfx.tgz auto
+npx --yes https://github.com/RezAIT00/rezsfx/releases/download/v1.3.0/rezsfx.tgz auto
 ```
 
 Open the generated entry through your usual game workflow. Original files are preserved. Try `--dry-run` to inspect the plan or add `"rainy medieval tavern" --scene-only` for a standalone soundboard. An [MCP agent](docs/MCP.md) can direct the scene with `plan_audio` and `export_audio_scene`. The CLI works without a model.
+
+**Already have a mixer?** The director detects audio listeners and can export a replacement bank without doubling playback. Give it a [game event log](docs/DIRECTOR.md#rehearse-a-gameplay-recording) with `--timeline events.json` to hear the mix at gameplay speed. The audition page plays the rehearsal, and `scene.json` explains which takes played and which events were skipped.
 
 ## Try it in a project
 

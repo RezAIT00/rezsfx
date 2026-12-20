@@ -33,7 +33,7 @@ async function pack(cwd,label,complete) {
   for(const file of ['package.json','bin/rezsfx.mjs','src/distribution.json','src/measurements.json',
                      'src/player.mjs','src/picker.mjs','src/browser.html','src/kits.mjs','examples/departure.json',
                      'src/director/audition.html','src/director/plan.mjs','src/director/runtime.mjs','src/director/export.mjs',
-                     'src/director/inspect.mjs','src/director/score.mjs','examples/tavern/index.html','docs/DIRECTOR.md',
+                     'src/director/inspect.mjs','src/director/score.mjs','src/director/performance.mjs','examples/tavern/index.html','docs/DIRECTOR.md',
                      'skills/rezsfx/SKILL.md','SOURCES.md','tools/game/sources.json','tools/field/sources.tsv','tools/sport-sources.json']) {
     if (!paths.has(file)) throw new Error('Package is missing ' + file);
   }

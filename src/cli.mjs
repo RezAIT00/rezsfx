@@ -12,6 +12,8 @@ Usage: rezsfx <command> [options]
   auto [scene...]       Detect game actions, score them and wire a playable copy
     --entry PATH        HTML or JS/TS entry relative to --output-root
     --scene-only        Build a standalone soundboard without reading project files
+    --bank-only         Create replacement audio without changing game playback
+    --timeline FILE     Render a rehearsal WAV from a JSON event log (times in seconds)
     --spec FILE         JSON with optional scene, custom cues and ignore list
     --folder PATH       Relative output directory (default rezsfx)
     --dry-run           Show the plan without rendering or writing anything
@@ -62,7 +64,7 @@ const string = { type: 'string' };
 const boolean = { type: 'boolean' };
 const rootOption = { 'output-root': string };
 const options = {
-  auto: {...rootOption, entry:string, folder:string, spec:string, 'scene-only':boolean, 'dry-run':boolean},
+  auto: {...rootOption, entry:string, folder:string, spec:string, timeline:string, 'bank-only':boolean, 'scene-only':boolean, 'dry-run':boolean},
   search: { category: string, pack: string, license: string, limit: string, offset: string,
     'min-ms': string, 'max-ms': string, loop: boolean, 'no-loop': boolean },
   info: {}, stats: {}, list: {}, verify: {},
@@ -104,7 +106,11 @@ function formatResult(command, data) {
           ' / '+data.hooks.length+' hooks in '+data.inspected+' inspected files',
         ...data.cues.map(c=>'  '+c.name+'  '+c.layers.map(l=>l.source).join(' + ')+(c.loop?' (loop)':' ('+c.count+' takes)')),
         ...data.warnings.map(w=>'  '+w),
-        ...(data.unresolved.length?['Unresolved candidates: '+data.unresolved.map(s=>s.name).join(', ')]:[]),
+        ...(data.bankOnly?['Bank only. The current game mixer is unchanged. Map its events to the WAV takes in scene.json.']:[]),
+        ...(data.timeline?['Timeline: '+data.timeline.matched+' of '+data.timeline.events+' logged events matched']:[]),
+        ...(data.rehearsal?['Rehearsal: '+data.rehearsal.path+' ('+[data.rehearsal.played+' played',
+          ...Object.entries(data.rehearsal.skipped).map(([s,n])=>n+' '+s)].join(', ')+')']:[]),
+        ...(data.unresolved.length?['Unmapped: '+[...new Set(data.unresolved.map(s=>s.name))].slice(0,8).join(', ')+' (see --json for locations)']:[]),
         ...(data.game?['Game: '+data.game]:[]),
         ...(data.manifest?['Audition: '+data.audition,'Mix: '+data.preview,'Manifest: '+data.manifest,'Credits: '+data.credits]:[])
       ].join('\n');
@@ -166,7 +172,9 @@ async function run(command, args, flags, outputRoot) {
     case 'auto': {
       const spec=flags.spec?JSON.parse(readFileSync(flags.spec,'utf8').replace(/^\uFEFF/,'')):{};
       const options={...spec,scene:args.length?args.join(' '):spec.scene,entry:flags.entry??spec.entry,
-        folder:flags.folder??spec.folder,sceneOnly:flags['scene-only']??spec.sceneOnly};
+        folder:flags.folder??spec.folder,sceneOnly:flags['scene-only']??spec.sceneOnly,
+        bankOnly:flags['bank-only']??spec.bankOnly,
+        timeline:flags.timeline?JSON.parse(readFileSync(flags.timeline,'utf8').replace(/^\uFEFF/,'')):spec.timeline};
       return flags['dry-run']?library.planAudio(options):library.exportAudioScene(options);
     }
     case 'mcp': return serve(library, version, {remote});
@@ -227,7 +235,8 @@ export async function main(argv) {
     if (command === 'verify' && data.errors.length) process.exitCode = 1;
     console.log(json ? JSON.stringify(data) : formatResult(command, data));
   } catch (error) {
-    const message = error instanceof Error ? error.message : 'Command failed';
+    let message = error instanceof Error ? error.message : 'Command failed';
+    if(command==='auto'&&message.startsWith('File already exists:'))message+=' Try --folder rezsfx-next.';
     console.error(json ? JSON.stringify({ error: { message } }) : 'rezsfx: ' + message);
     process.exitCode = 1;
   }

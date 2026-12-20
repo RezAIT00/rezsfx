@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "rezsfx",
   "display_name": "Rez SFX",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Score browser games automatically, audition real recordings and export layered cues with credits.",
   "long_description": "Audio Director inspects local game scripts and creates a playable copy with Web Audio, a mix and an audition page. Optional host sampling can classify unfamiliar action names. The server downloads selected sounds from the versioned Rez SFX repository and verifies each file. Existing project files are preserved.",
   "author": {
