@@ -1,0 +1,25 @@
+{
+  "name": "footsteps",
+  "title": "Sixteen steps",
+  "brief": "Walk, break into a run, then slow down. Listen for repeated hits and changes in weight.",
+  "seed": 92,
+  "durationMs": 6000,
+  "events": [
+    {"ms": 150, "cue": "boot.wood"},
+    {"ms": 639, "cue": "boot.wood", "gainDb": -2},
+    {"ms": 1100, "cue": "boot.wood", "gainDb": -1},
+    {"ms": 1535, "cue": "boot.wood", "gainDb": -2.5},
+    {"ms": 1942, "cue": "boot.wood", "gainDb": -1.5},
+    {"ms": 2303, "cue": "boot.wood"},
+    {"ms": 2600, "cue": "boot.wood", "gainDb": -1.5},
+    {"ms": 2870, "cue": "boot.wood", "gainDb": -0.5},
+    {"ms": 3114, "cue": "boot.wood", "gainDb": -1},
+    {"ms": 3366, "cue": "boot.wood", "gainDb": -2.5},
+    {"ms": 3611, "cue": "boot.wood", "gainDb": -0.5},
+    {"ms": 3867, "cue": "boot.wood", "gainDb": -2},
+    {"ms": 4140, "cue": "boot.wood", "gainDb": -1},
+    {"ms": 4471, "cue": "boot.wood", "gainDb": -1.5},
+    {"ms": 4864, "cue": "boot.wood"},
+    {"ms": 5330, "cue": "boot.wood", "gainDb": -2}
+  ]
+}

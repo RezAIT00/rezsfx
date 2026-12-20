@@ -1,0 +1,221 @@
+{
+  "boot.wood": {
+    "description": "Boots on floorboards with a soft brush of clothing",
+    "tags": [
+      "footsteps",
+      "walk",
+      "run",
+      "wood",
+      "leather",
+      "boot",
+      "step"
+    ],
+    "minGapMs": 105,
+    "voices": 3,
+    "takes": 8,
+    "peakDb": -9,
+    "stock": "footstep00",
+    "layers": [
+      {"role": "sole", "sources": ["footstep00", "footstep01", "footstep02", "footstep03", "footstep04", "footstep05", "footstep06", "footstep07"], "rate": [0.87, 0.91, 0.84, 0.89, 0.86, 0.88, 0.94, 0.85]},
+      {"role": "floor", "sources": ["impactPlank_medium_000", "footstep_wood_001", "impactPlank_medium_004", "footstep_wood_003", "footstep_wood_000"], "levelDb": -6, "delayMs": [9, 17, 6, 11, 16]},
+      {"role": "fabric", "sources": ["cloth3", "cloth4", "cloth2"], "delayMs": [23, 33, 14], "rate": 0.89, "lowpassHz": 3300, "levelDb": -18, "limitMs": 250}
+    ]
+  },
+  "lock.release": {
+    "description": "A heavy lock turns and the metal bolt snaps back",
+    "tags": [
+      "unlock",
+      "lock",
+      "key",
+      "click",
+      "latch",
+      "bolt",
+      "release",
+      "chest"
+    ],
+    "minGapMs": 220,
+    "voices": 2,
+    "takes": 3,
+    "peakDb": -7,
+    "stock": "metalLatch",
+    "layers": [
+      {"role": "key", "sources": ["metalClick"], "rate": [0.79, 0.82, 0.76], "offsetMs": 74, "levelDb": -2, "lowpassHz": 8000},
+      {"role": "catch", "sources": ["metalLatch"], "delayMs": [244, 237, 254], "rate": [0.64, 0.71, 0.66], "lowpassHz": 7800, "levelDb": -3},
+      {"role": "bolt", "sources": ["impactMetal_heavy_000"], "delayMs": [254, 247, 264], "levelDb": -2},
+      {"role": "case", "sources": ["impactWood_medium_002", "impactWood_medium_000"], "delayMs": [259, 252, 269], "levelDb": -6}
+    ]
+  },
+  "chest.open": {
+    "description": "An oak lid lifts on a worn hinge and hits its stop",
+    "tags": [
+      "open",
+      "treasure",
+      "chest",
+      "wood",
+      "hinge",
+      "creak",
+      "lid",
+      "wooden",
+      "lockbox"
+    ],
+    "minGapMs": 570,
+    "voices": 2,
+    "takes": 2,
+    "peakDb": -6,
+    "stock": "doorOpen_1",
+    "layers": [
+      {"role": "wood", "sources": ["doorOpen_1", "doorOpen_2"], "rate": [0.68, 0.65], "limitMs": 407, "lowpassHz": 4600},
+      {"role": "hinge", "sources": ["doorOpen_2"], "offsetMs": 400, "delayMs": [249, 262], "rate": [0.65, 0.61], "levelDb": 3, "lowpassHz": 4600, "limitMs": 1050},
+      {"role": "bracket", "sources": ["doorOpen_1"], "offsetMs": 432, "delayMs": [377, 322], "rate": [0.73, 0.65], "levelDb": -7, "limitMs": 477, "lowpassHz": 3400},
+      {"role": "stop", "sources": ["bookPlace1", "bookPlace3"], "rate": 0.68, "delayMs": [1070, 1130], "levelDb": -6},
+      {"role": "weight", "sources": ["impactSoft_medium_000"], "delayMs": [1130, 1170], "levelDb": -7}
+    ]
+  },
+  "coins.take": {
+    "description": "A handful of loose coins drops into a leather pouch",
+    "tags": [
+      "coins",
+      "gold",
+      "pickup",
+      "collect",
+      "treasure",
+      "loot",
+      "money",
+      "reward",
+      "pouch"
+    ],
+    "minGapMs": 130,
+    "voices": 3,
+    "takes": 4,
+    "peakDb": -9,
+    "stock": "handleCoins2",
+    "layers": [
+      {"role": "pouch", "sources": ["handleSmallLeather", "handleSmallLeather2"], "rate": [0.9, 0.83, 0.88], "levelDb": -7},
+      {"role": "coins", "sources": ["handleCoins2", "handleCoins", "handleCoins", "handleCoins2"], "rate": [0.77, 0.86, 0.74, 0.88], "delayMs": [22, 43, 31, 34], "lowpassHz": 7100, "limitMs": 480},
+      {"role": "last coin", "sources": ["impactMetal_light_000"], "rate": [0.9, 0.84, 0.93, 0.87], "levelDb": -23, "delayMs": [175, 230, 176, 153]}
+    ]
+  },
+  "chest.shut": {
+    "description": "The lid lands hard and its clasp rattles shut",
+    "tags": [
+      "close",
+      "shut",
+      "chest",
+      "slam",
+      "wood",
+      "latch",
+      "lockbox",
+      "lid",
+      "impact"
+    ],
+    "minGapMs": 300,
+    "voices": 2,
+    "takes": 3,
+    "peakDb": -4,
+    "stock": "doorClose_4",
+    "layers": [
+      {"role": "lid", "sources": ["doorClose_4"], "rate": [0.78, 0.74, 0.81], "lowpassHz": 4600},
+      {"role": "weight", "sources": ["impactSoft_heavy_000"], "delayMs": [86, 91, 83], "levelDb": -1},
+      {"role": "crack", "sources": ["bookClose"], "delayMs": [87, 91, 84], "rate": 0.75, "levelDb": -2},
+      {"role": "clasp", "sources": ["metalLatch"], "delayMs": [194, 215, 207], "rate": 0.69, "levelDb": -8, "lowpassHz": 5900}
+    ]
+  },
+  "bag.open": {
+    "description": "A satchel unbuckles and unfolds",
+    "tags": [
+      "bag",
+      "inventory",
+      "open",
+      "leather",
+      "backpack",
+      "menu",
+      "ui",
+      "satchel"
+    ],
+    "minGapMs": 220,
+    "voices": 2,
+    "takes": 2,
+    "peakDb": -9,
+    "stock": "cloth1",
+    "layers": [
+      {"role": "buckle", "sources": ["beltHandle1", "beltHandle2"], "rate": 0.72, "levelDb": -8, "lowpassHz": 6500},
+      {"role": "flap", "sources": ["cloth1", "cloth2"], "delayMs": [137, 167], "rate": 0.86},
+      {"role": "fold", "sources": ["bookOpen"], "delayMs": [213, 225], "levelDb": -6}
+    ]
+  },
+  "item.focus": {
+    "description": "A quiet paper tick for moving through inventory slots",
+    "tags": [
+      "inventory",
+      "scroll",
+      "hover",
+      "select",
+      "menu",
+      "paper",
+      "ui",
+      "item",
+      "focus",
+      "navigation",
+      "click"
+    ],
+    "minGapMs": 85,
+    "voices": 2,
+    "takes": 5,
+    "peakDb": -19,
+    "stock": "card-slide-1",
+    "layers": [
+      {"role": "paper", "sources": ["card-slide-1", "card-slide-2", "card-slide-3", "card-slide-5", "card-slide-6"], "offsetMs": [0, 33, 55, 36, 28], "rate": [0.92, 0.87, 0.9, 0.93, 0.89], "limitMs": 111, "lowpassHz": 4000},
+      {"role": "edge", "sources": ["chips-stack-1", "chips-stack-2", "chips-stack-4", "chips-stack-5"], "levelDb": -13, "rate": 0.68, "lowpassHz": 4200, "limitMs": 83},
+      {"role": "desk", "sources": ["impactWood_light_000", "impactWood_light_003"], "levelDb": -10, "rate": 0.79, "limitMs": 95}
+    ]
+  },
+  "item.equip": {
+    "description": "Steel slides free of leather and seats with a click",
+    "tags": [
+      "weapon",
+      "knife",
+      "sword",
+      "equip",
+      "draw",
+      "inventory",
+      "steel",
+      "blade",
+      "select"
+    ],
+    "minGapMs": 230,
+    "voices": 2,
+    "takes": 3,
+    "peakDb": -8,
+    "stock": "drawKnife2",
+    "layers": [
+      {"role": "steel", "sources": ["drawKnife2", "drawKnife1", "drawKnife3"], "rate": [0.84, 0.79, 0.89], "lowpassHz": 7600},
+      {"role": "leather", "sources": ["handleSmallLeather2", "handleSmallLeather"], "rate": 0.83, "levelDb": -3},
+      {"role": "settle", "sources": ["metalLatch"], "delayMs": [301, 329, 294], "rate": 0.66, "lowpassHz": 6800, "levelDb": -5},
+      {"role": "guard", "sources": ["impactMetal_medium_000"], "delayMs": [305, 333, 298], "rate": 0.73, "levelDb": -16}
+    ]
+  },
+  "bag.shut": {
+    "description": "A leather pack folds shut and settles on a table",
+    "tags": [
+      "bag",
+      "inventory",
+      "close",
+      "backpack",
+      "leather",
+      "menu",
+      "ui",
+      "satchel",
+      "shut"
+    ],
+    "minGapMs": 300,
+    "voices": 2,
+    "takes": 2,
+    "peakDb": -8,
+    "stock": "dropLeather",
+    "layers": [
+      {"role": "bag", "sources": ["dropLeather"], "rate": [0.92, 0.87]},
+      {"role": "flap", "sources": ["bookPlace2", "bookPlace3"], "delayMs": [53, 76], "rate": 0.83, "levelDb": -4},
+      {"role": "strap", "sources": ["beltHandle1"], "delayMs": [114, 136], "rate": 0.81, "levelDb": -13, "lowpassHz": 6400}
+    ]
+  }
+}

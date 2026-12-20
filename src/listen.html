@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Rez SFX · Blind listening test</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f6f1;--ink:#222521;--line:#cccfc5;--muted:#61655d;--accent:#b23c1a}
+body{margin:0 auto;width:min(1080px,91%);background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding:0 0 48px}
+button,textarea,input{font:inherit;color:inherit;accent-color:var(--accent)}
+button{cursor:pointer;background:transparent;border:1px solid var(--line);border-radius:6px;padding:10px 16px;font-size:14px;font-weight:600;min-height:44px}
+button:hover:enabled{border-color:var(--ink);background:#2225210a}
+button:disabled{cursor:default;color:var(--muted);opacity:.65}
+button[aria-pressed=true],button[aria-pressed=true]:hover:enabled,#play,#play:hover:enabled{background:var(--ink);color:white;border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header,.row,.brand,.strip,.votes{display:flex;align-items:center}
+header,.row{justify-content:space-between;gap:12px}
+header{padding:25px 0;border-bottom:2px solid}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:750;gap:10px}
+.mark{display:flex;align-items:center;gap:3px;height:34px}
+.mark i{width:4px;height:16px;background:var(--accent)}
+.mark i:nth-child(2){height:31px}.mark i:nth-child(3){height:23px}.mark i:last-child{height:9px}
+main{display:grid;grid-template-columns:214px minmax(0,1fr);gap:clamp(36px,6vw,88px);margin-top:50px}
+.mono,time,small{font:13px/1.4 Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums;color:var(--muted)}
+.label{display:block;letter-spacing:1.4px;text-transform:uppercase;font-size:12px;font-weight:bold}
+nav{margin-top:18px;border-top:1px solid var(--line)}
+nav button{display:flex;align-items:center;text-align:left;gap:13px;width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:17px 0;font-size:15px}
+nav button[aria-current=true],nav button[aria-current=true] small{color:var(--accent)}
+nav button small:last-child{margin-left:auto}
+aside p{font-size:14px;color:var(--muted);margin-top:22px}
+h1{font:normal clamp(44px,5vw,70px)/1 Georgia,serif;letter-spacing:-.043em;margin:14px 0}
+p{margin:0 0 20px;color:var(--muted)}
+#brief{max-width:64ch;min-height:46px}
+#timeline{position:relative;padding:14px 0 8px;border-top:1px solid var(--line)}
+canvas{display:block;width:100%;height:92px}
+#seek{position:absolute;inset:0;margin:0;height:100%;width:100%;cursor:pointer;opacity:0}
+#timeline:focus-within{outline:2px solid var(--accent)}
+.strip{gap:8px}
+#play{width:95px}
+#play:hover:enabled{background:var(--accent)}
+#controls{margin-top:17px;flex-wrap:wrap}
+#controls label{font-size:14px;display:flex;align-items:center;gap:5px;margin-left:6px}
+.take{min-width:88px}
+section{border-top:1px solid var(--line);margin-top:28px;padding-top:22px}
+h2{font-size:18px;letter-spacing:-.035em;margin:0 0 6px}
+.votes{gap:8px;flex-wrap:wrap;margin:14px 0}
+#tip{font-size:14px}
+#result{padding-top:6px}
+textarea{display:block;resize:vertical;width:100%;border:1px solid var(--line);background:transparent;padding:12px;border-radius:5px;margin-top:8px;font-size:15px}
+#result label{font-weight:600;font-size:14px}
+#answer{margin-bottom:10px;font-size:15px}
+#message{color:var(--accent);font-weight:600}
+#reset{margin-top:12px;border:0;padding:0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ body{width:92%}header{padding:16px 0}.brand{font-size:19px}.mark{gap:2px}.mark i{width:3px}header button{font-size:12px;padding:8px}
+ main{display:flex;flex-direction:column;margin-top:0;gap:26px}aside>span,aside p,nav button small{display:none!important}
+ nav{margin:0;display:flex;border-top:0}nav button{font-size:13px;justify-content:center;text-align:center;padding:10px 4px}
+ nav button[aria-current=true]{box-shadow:inset 0 -2px currentColor}
+ #brief{min-height:0;font-size:15px}canvas{height:72px}button{padding:8px 11px}
+ .take{min-width:58px}#play{width:74px}.strip{gap:5px}#controls label{font-size:13px;margin:0}.votes button{flex:auto}
+}
+</style>
+<header>
+ <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Rez SFX</div>
+ <button id="save" disabled>Save notes (0)</button>
+</header>
+<main>
+ <aside>
+  <span class="label mono">Scenes</span>
+  <nav aria-label="Choose scene" id="scenes"></nav>
+  <p>Switch takes mid-play to compare the same moment. Both mixes are matched for loudness.</p>
+  <p>Use <b>P</b> to play or pause and <b>A</b> or <b>B</b> to switch takes.</p>
+ </aside>
+ <article>
+  <div class="row"><span class="mono label" id="mode">Blind listening test</span><span class="mono" id="number"></span></div>
+  <h1 id="title"></h1>
+  <p id="brief"></p>
+  <div id="timeline">
+   <canvas aria-hidden="true"></canvas>
+   <input aria-label="Seek through scene" id="seek" type="range" min="0" value="0" step="1">
+  </div>
+  <div class="row"><time id="now"></time><time id="duration"></time></div>
+  <div class="row" id="controls">
+   <div class="strip">
+    <button id="play">Play</button>
+    <button id="start">Restart</button>
+    <label><input type="checkbox" id="loop">Loop</label>
+   </div>
+   <div class="strip" role="group" aria-label="Switch take">
+    <button class="take" id="a">Take A</button>
+    <button class="take" id="b">Take B</button>
+   </div>
+  </div>
+  <section>
+   <h2>Which would you ship?</h2>
+   <div id="tip">Listen to both takes. Choose one to reveal the edits.</div>
+   <div class="votes">
+    <button>Take A</button><button>Take B</button><button>Either</button><button>Neither</button>
+   </div>
+   <div id="result" hidden>
+    <p id="answer" aria-live="polite"></p>
+    <label for="notes">What would you keep or change?</label>
+    <textarea id="notes" rows="2" placeholder="Optional listening notes"></textarea>
+    <button id="reset">Clear verdict and reshuffle</button>
+   </div>
+   <div id="message" role="alert"></div>
+  </section>
+ </article>
+</main>
+<script>
+const scenes = /*SCENES*/;
+const $ = id => document.getElementById(id);
+const votes = [...document.querySelectorAll('.votes button')];
+const takes = [$('a'), $('b')];
+const canvas = document.querySelector('canvas');
+const g = canvas.getContext('2d');
+const states = scenes.map(newRound);
+let index, scene, state, ctx, buffers, offset = 0, selected = 0;
+let playing = false, tracks = [], started, frame, bars = [];
+function newRound() {
+  return { swap: Math.random() < 0.5 ? 1 : 0, heard: [0,0], verdict: null, notes: '' };
+}
+function button(text) {
+  const b = document.createElement('button');
+  b.textContent = text;
+  return b;
+}
+const buttons = scenes.map((s, i) => {
+  const b = button(s.title || s.name);
+  b.prepend(document.createElement('small'));
+  b.firstChild.textContent = String(i+1).padStart(2,'0');
+  b.append(document.createElement('small'));
+  b.onclick = () => load(i);
+  $('scenes').append(b);
+  return b;
+});
+function seconds(ms) { return (ms / 1000).toFixed(2) + ' s'; }
+function load(i) {
+  stop();
+  index = i; scene = scenes[i]; state = states[i]; offset = 0; selected = 0;
+  buffers = undefined;
+  $('seek').max = scene.durationMs;
+  $('duration').textContent = seconds(scene.durationMs);
+  $('title').textContent = scene.title || scene.name;
+  $('brief').textContent = scene.brief || 'Listen to both mixes and compare.';
+  $('notes').value = state.notes;
+  $('number').textContent = (i+1) + ' / ' + scenes.length;
+  $('message').textContent = '';
+  // A single composite waveform keeps the active take anonymous.
+  const pcm = scene.audio.map(data => {
+    const bytes = Uint8Array.from(atob(data), c => c.charCodeAt(0));
+    const view = new DataView(bytes.buffer);
+    const samples = new Float32Array((bytes.length - 44) / 2);
+    for (let k = 0; k < samples.length; k++) samples[k] = view.getInt16(44+k*2,true) / 32768;
+    return samples;
+  });
+  buffers = pcm;
+  bars = Array(240).fill(0);
+  pcm.forEach(samples => samples.forEach((v,k) => {
+    const bucket = Math.floor(k * bars.length / samples.length);
+    bars[bucket] = Math.max(bars[bucket], Math.abs(v));
+  }));
+  render();
+  draw();
+}
+function render() {
+  const revealed = state.verdict !== null;
+  buttons.forEach((b,i) => {
+    b.setAttribute('aria-current', i === index);
+    b.lastChild.textContent = states[i].verdict === null ? '' : 'done';
+  });
+  const count = states.filter(s => s.verdict !== null).length;
+  $('save').textContent = 'Save notes (' + count + ')';
+  $('save').disabled = !count;
+  $('play').textContent = playing ? 'Pause' : 'Play';
+  $('mode').textContent = revealed ? 'Results' : 'Blind listening test';
+  takes.forEach((b,i) => b.setAttribute('aria-pressed',i === selected));
+  const ready = state.heard.every(x => x > 0.25);
+  votes.forEach((b,i) => {
+    b.disabled = !ready || (revealed && i !== state.verdict);
+    b.setAttribute('aria-pressed',state.verdict === i);
+  });
+  $('tip').hidden = revealed;
+  $('tip').textContent = ready ? 'Choose a verdict to reveal the edits.' : 'Play both takes to vote. Switch between A and B at any time.';
+  $('result').hidden = !revealed;
+  if (revealed) {
+    const r = scene.report;
+    const first = state.swap ? 'B' : 'A', second = state.swap ? 'A' : 'B';
+    const summary = scene.comparison
+      ? 'Take ' + first + ' is the first file. Take ' + second + ' is the second file.'
+      : 'Take ' + first + ' used one stock clip per action. Take ' + second +
+        ' used layered variations. It played ' + r.played + ' of ' + r.requested +
+        ' events' + (r.skipped ? ' and skipped ' + r.skipped + ' optional repeats.' : '.');
+    $('answer').textContent = summary + ' The first file measures ' + r.stockLufs.toFixed(1) +
+      ' LUFS and the second measures ' + r.designedLufs.toFixed(1) + ' LUFS.';
+  }
+}
+function draw() {
+  const w = canvas.clientWidth, h = canvas.clientHeight, dpr = window.devicePixelRatio || 1;
+  if (canvas.width !== Math.round(w*dpr) || canvas.height !== Math.round(h*dpr)) {
+    canvas.width = Math.round(w*dpr); canvas.height = Math.round(h*dpr);
+  }
+  g.setTransform(dpr,0,0,dpr,0,0); g.clearRect(0,0,w,h);
+  const progress = offset / scene.durationMs;
+  bars.forEach((a,i) => {
+    const height = Math.max(2,Math.sqrt(a)*h);
+    g.fillStyle = i / bars.length < progress ? '#b23c1a' : '#50564d';
+    g.fillRect(i*w/bars.length, (h-height)/2, Math.max(1,w/bars.length*.65),height);
+  });
+  g.fillStyle = '#b23c1a'; g.fillRect(Math.min(w-2,progress*w),0,2,h);
+  $('now').textContent = seconds(offset); $('seek').value = offset;
+  $('seek').setAttribute('aria-valuetext',seconds(offset));
+}
+let previous;
+function tick() {
+  if (!playing) return;
+  const now = ctx.currentTime;
+  const before = state.heard[selected];
+  state.heard[selected] += Math.max(0,now - previous);
+  previous = now;
+  if (before <= .25 && state.heard[selected] > .25) render();
+  offset = Math.max(0, Math.min(scene.durationMs, (now-started)*1000));
+  if (offset >= scene.durationMs) {
+    stop(); render();
+    if ($('loop').checked) start(0);
+  } else frame = requestAnimationFrame(tick);
+  draw();
+}
+function stop() {
+  playing = false;
+  cancelAnimationFrame(frame);
+  for (const { source, volume } of tracks) {
+    volume.gain.cancelScheduledValues(ctx.currentTime);
+    volume.gain.setTargetAtTime(0, ctx.currentTime, .002);
+    source.stop(ctx.currentTime + .016);
+  }
+  tracks = [];
+}
+function start(ms) {
+  stop();
+  try {
+    ctx ??= new AudioContext();
+    ctx.resume().catch(() => $('message').textContent = 'Playback is blocked. Allow audio for this page.');
+    offset = ms >= scene.durationMs ? 0 : ms;
+    const at = ctx.currentTime + .012;
+    for (let i = 0; i < 2; ++i) {
+      const pcm = buffers[i ^ state.swap];
+      const source = ctx.createBufferSource(), volume = ctx.createGain();
+      const data = ctx.createBuffer(1, pcm.length, 48000);
+      data.copyToChannel(pcm,0); source.buffer = data;
+      volume.gain.value = i === selected ? 1 : 0;
+      source.connect(volume).connect(ctx.destination);
+      source.start(at,offset/1000);
+      tracks.push({ source, volume });
+    }
+    started = at - offset / 1000; previous = at; playing = true;
+    frame = requestAnimationFrame(tick);
+  } catch (err) {
+    stop();
+    $('message').textContent = 'Could not start audio. Open this file in a browser with Web Audio support.';
+  }
+  render();
+}
+function choose(i) {
+  selected = i;
+  tracks.forEach(({volume},k) => volume.gain.setTargetAtTime(k===i?1:0,ctx.currentTime,.003));
+  render();
+}
+takes.forEach((b,i) => b.onclick = () => choose(i));
+$('play').onclick = () => { if (playing) {stop(); render()} else start(offset) };
+$('start').onclick = () => start(0);
+$('seek').oninput = () => { offset = Number($('seek').value); if (playing) start(offset); draw() };
+votes.forEach((b,i) => b.onclick = () => {
+  if (state.verdict !== null) return;
+  state.verdict = i; render();
+});
+$('notes').oninput = () => state.notes = $('notes').value;
+$('reset').onclick = () => { states[index] = newRound(); load(index) };
+$('save').onclick = () => {
+  const rows = scenes.flatMap((s,i) => {
+    const {swap,verdict,notes} = states[i];
+    if (verdict === null) return [];
+    const labels = s.comparison ? ['before','after'] : ['stock','designed'];
+    return [{ scene:s.name, seed:s.seed, [labels[0]+'Sha256']:s.stockSha256, [labels[1]+'Sha256']:s.designedSha256,
+      preferred:verdict < 2 ? labels[verdict ^ swap] : ['either','neither'][verdict-2], notes }];
+  });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));
+  link.download = 'listening-notes.json'; link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href),1000);
+};
+window.addEventListener('keydown',e => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.target.matches('textarea,input') || e.repeat) return;
+  if (e.key.toLowerCase() === 'p') $('play').click();
+  if (e.key.toLowerCase() === 'a') choose(0);
+  if (e.key.toLowerCase() === 'b') choose(1);
+});
+window.addEventListener('resize',draw);
+load(0);
+</script>
+</html>

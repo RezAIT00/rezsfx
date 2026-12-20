@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Rez SFX · Sound library</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fbfbf9;--ink:#212321;--muted:#636761;--line:#e3e4de;--faint:#f1f2ee;--paper:#fff;--hot:#bb401c;--accent:#ff764b;--nav:232px;--dock:98px}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+button,input,select{font:inherit;color:inherit;accent-color:var(--hot)}
+button,a{color:inherit;text-decoration:none;cursor:pointer;border:none;border-radius:6px;background:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:5px 9px;transition:color .12s,background .12s}
+button:hover:enabled,a:hover{background:var(--faint);color:var(--ink)}
+button:disabled{cursor:default;opacity:.4}
+button svg,a svg{pointer-events:none}
+svg{height:17px;width:17px;display:block;flex-shrink:0;stroke-width:1.8}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #eb673b;outline-offset:2px}
+button.active{color:var(--hot);background:#f9e7de}
+button.active [class*="heart"]{fill:currentColor}
+header,footer,.line,.top,.search,.page,.filters,.toolbar,.transport,.actions,.identity,.countline,.cell{display:flex;align-items:center}
+header{background:var(--paper);border-bottom:1px solid var(--line);gap:24px;min-height:76px;padding:14px 30px}
+.brand{display:flex;gap:9px;align-items:center;font-size:24px;font-weight:800;letter-spacing:-1.5px;white-space:nowrap;width:calc(var(--nav) - 54px);flex-shrink:0}
+.brand b{font-weight:470}.brand svg{height:32px;width:32px;color:var(--hot);stroke-width:2.5}
+.search{flex:1;gap:12px;padding:0 12px;height:43px;background:var(--faint);border:1px solid transparent;border-radius:8px;color:var(--muted);max-width:840px}
+.search:focus-within{border-color:#8c9084;background:var(--paper)}
+input[type=search]{min-width:20px;flex:1;border:0;background:transparent;font-size:15px;color:var(--ink);outline:none}
+kbd,.mono,.count,.duration,.license,.eyebrow,.time{font:12px/1.5 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+kbd{border:1px solid #cdcec7;border-radius:4px;min-width:20px;text-align:center;background:var(--paper)}
+.top{gap:16px;margin-left:auto;font-weight:560}
+.solid,.solid:hover:enabled{background:var(--ink);color:white;border:1px solid var(--ink);padding:8px 14px;white-space:nowrap}
+.solid:hover:enabled{background:#373b37}
+main{display:grid;grid-template-columns:var(--nav) minmax(0,1fr);min-height:0}
+aside{overflow:auto;border-right:1px solid var(--line);padding:20px 15px 40px;background:#f5f5f1;scrollbar-width:thin}
+aside button{width:100%;justify-content:flex-start;gap:11px;text-align:left;min-height:37px;padding:7px 12px;text-transform:capitalize}
+aside button[aria-current=true]{background:#e8e9e2;font-weight:640}
+aside button[aria-current=true] svg{color:var(--hot)}
+aside button:hover:enabled{background:#ebede6}
+.count{margin-left:auto;color:var(--muted);font-size:11px}
+.eyebrow{text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);font-size:11px;font-weight:bold}
+aside .eyebrow{margin:26px 12px 8px}
+article{min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 clamp(20px,3vw,56px) 10px;scrollbar-gutter:stable}
+.toolbar{position:sticky;z-index:3;top:0;background:var(--bg);flex-direction:column;align-items:stretch;padding-top:24px}
+.countline{justify-content:space-between;gap:8px}
+h1{font-size:clamp(26px,2.3vw,36px);font-weight:655;letter-spacing:-1.45px;line-height:1.2;margin:0}
+.summary{margin:6px 0 0;color:var(--muted);font-size:13px}
+.toolbar .page{gap:5px;color:var(--muted)}
+.filters{gap:8px;padding:20px 0 18px;flex-wrap:wrap}
+select,.border{background:white;border:1px solid #d7d9d0;border-radius:6px;font-size:13px;padding:6px 9px;max-width:190px;height:35px}
+select{cursor:pointer;padding-right:6px}
+#sort{margin-left:auto}
+#reset{color:var(--hot);font-size:13px;margin-left:auto}
+#detail .kit{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;height:auto;gap:3px;text-align:left;padding:10px 12px;margin:5px 0}
+#detail .kit .subtitle{grid-column:1/-1}
+.summary{max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#category{display:none}
+.line{display:grid;grid-template-columns:34px minmax(180px,1.35fr) minmax(80px,1fr) 68px 90px 112px;column-gap:16px;min-height:68px;border-bottom:1px solid var(--line)}
+.line.head{min-height:35px;border-bottom:1px solid #c6cac1}
+.line:not(.head){cursor:pointer}
+.line:not(.head):hover{background:#f4f5f1}
+.line.selected{background:#f9efe9}
+.line.selected .name{color:var(--hot)}
+.line .actions{justify-content:flex-end;gap:0}
+.line .actions button,.line .actions a{width:36px;height:36px;padding:0;color:var(--muted)}
+.line .actions .active{color:var(--hot);background:none}
+.line .actions :hover{color:var(--hot);background:#edece5}
+.line .play{border:1px solid #ced0c9;border-radius:50%;width:33px;min-height:33px;padding:0}
+.play svg,.mainplay svg{fill:currentColor;width:15px;height:15px}
+.line .play:hover,.line.selected .play{background:var(--ink);color:white;border-color:var(--ink)}
+.name,.subtitle{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block;min-width:0}
+.name{font-weight:585;letter-spacing:-.3px;font-size:14.5px}
+.subtitle{color:var(--muted);font-size:12px;margin-top:3px}
+.identity{min-width:0;display:block}
+.duration,.license{color:var(--muted)}
+.duration{text-align:right}
+.license{font-size:11px;letter-spacing:-.3px}
+.wave{width:100%;height:34px;display:block;min-width:0;cursor:pointer}
+#pager{justify-content:space-between;padding:18px 0}
+#empty{padding:65px 0;color:var(--muted);text-align:center}
+[hidden]{display:none!important}
+footer{min-height:var(--dock);background:#1e211f;color:#fff;padding:15px 28px;gap:24px;position:relative;z-index:5}
+footer button:hover:enabled,footer a:hover{background:#333833;color:white}
+footer .identity{width:min(29vw,345px)}
+footer .subtitle{color:#b5b8b1}
+footer .subtitle a{cursor:pointer;min-height:0;padding:0;display:inline;text-decoration:underline;text-underline-offset:2px}
+footer .mainplay{border-radius:50%;width:44px;height:44px;background:#fafaf6;color:#242722}
+footer .mainplay:hover:enabled{background:var(--accent);color:var(--ink)}
+footer .active,footer button.active:hover{color:var(--accent);background:none}
+.transport{gap:5px}
+.cell{gap:14px;flex:1;min-width:0}
+.time{color:#cdd1cb;white-space:nowrap}
+.track{position:relative;flex:1}
+.track .wave{height:46px;cursor:pointer}
+.track input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;margin:0}
+.track:focus-within{outline:1px solid var(--accent)}
+footer .actions{gap:3px}
+#message{position:fixed;bottom:calc(var(--dock) + 16px);left:50%;transform:translateX(-50%);background:#232722;color:white;padding:10px 18px;border-radius:8px;z-index:10;max-width:90vw;box-shadow:0 4px 20px #15151516}
+dialog{background:var(--bg);color:var(--ink);border:0;border-radius:13px;padding:24px;width:min(520px,92%);box-shadow:0 8px 42px #16191236}
+dialog::backdrop{background:#17191277}dialog h2{margin:0;letter-spacing:-.9px}
+dialog p{margin:13px 0;color:#555e54}
+dialog a{text-decoration:underline;display:inline;padding:0}
+pre{padding:14px;border:1px solid var(--line);background:var(--faint);border-radius:6px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+dialog .top{justify-content:space-between}
+#favTools{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+@media(max-width:1150px){
+ :root{--nav:198px}
+ header{gap:18px;padding:14px 20px}.brand{width:calc(var(--nav) - 38px)}
+ .line{grid-template-columns:34px minmax(170px,1.2fr) minmax(80px,1fr) 60px 66px 105px;column-gap:11px}
+ .line .actions button,.line .actions a{width:34px}
+ aside{padding:17px 9px}.filters{gap:6px}select{max-width:145px}
+ footer{gap:12px;padding-inline:18px}
+}
+@media(max-width:950px){
+ :root{--nav:0px}
+ main{display:block}article{height:100%}aside,#github,kbd{display:none}#category{display:block}
+ .brand{width:auto}.search{margin-left:auto}
+ .top{margin:0}.filters select{max-width:130px}.line{grid-template-columns:32px minmax(155px,1.2fr) minmax(65px,1fr) 55px 70px 103px}
+ .transport{gap:1px}.transport button:not(.mainplay){padding:5px}
+ footer .identity{width:25vw}
+}
+@media(max-width:720px){
+ header{gap:12px;flex-wrap:wrap;padding:10px 16px}
+ header .top{margin-left:auto;gap:5px}
+ .brand{font-size:21px}.brand svg{width:28px;height:28px}
+ .search{order:3;flex-basis:100%;height:39px}
+ input[type=search]{font-size:16px}
+ article{padding:0 14px 10px;scrollbar-gutter:auto}
+ .toolbar{padding-top:14px;position:static}
+ .filters{display:grid;grid-template-columns:repeat(3,1fr);padding:12px 0 7px}
+ .filters select{width:100%;min-width:0;max-width:100%;font-size:12px}
+ #sort{margin-left:0}
+ .line{grid-template-columns:32px minmax(0,1fr) 54px 76px;column-gap:8px;min-height:64px}
+ .line .actions button,.line .actions a{width:36px}
+ .line .actions button:nth-child(2),.line>:nth-child(3),.line>:nth-child(5){display:none}
+ #kits svg{display:none}.summary{max-width:73vw}.countline h1{max-width:73vw}
+ .line.head{font-size:10px;min-height:30px}
+ .line .name{font-size:14px}.line .subtitle{font-size:11px}
+ .countline .page{display:none}
+ .cell{flex-basis:100%;order:-1}.cell .wave{height:27px}
+ footer{flex-wrap:wrap;padding:10px 13px calc(12px + env(safe-area-inset-bottom));gap:8px;--dock:118px}
+ footer .identity{flex:1;width:auto}footer .transport .mainplay{width:38px;height:38px}
+ footer .actions{gap:0}footer .actions button,footer .actions a{width:32px}
+ #message{bottom:140px;width:max-content}
+ #copyid,#prev,#credit{display:none}
+}
+</style>
+<header>
+ <div class="brand"><span data-icon="audio-lines"></span><span>Rez <b>SFX</b></span></div>
+ <label class="search"><span data-icon="search"></span><input id="query" type="search" placeholder="Search sounds, materials and actions" aria-label="Search sounds" autocomplete="off" maxlength="160"><kbd>/</kbd></label>
+ <div class="top">
+  <a id="github" href="https://github.com/RezAIT00/rezsfx" target="_blank" rel="noopener">GitHub <span data-icon="arrow-up-right"></span></a>
+  <button id="kits" class="border"><span data-icon="package"></span>Kits</button>
+  <button class="solid" id="setup"><span data-icon="square-terminal"></span>Use with AI</button>
+ </div>
+</header>
+<main>
+ <aside aria-label="Sound categories"><nav id="nav"></nav><div class="eyebrow">Categories</div><nav id="cats"></nav></aside>
+ <article>
+  <div class="toolbar">
+   <div class="countline"><div><h1 id="heading">Sound library</h1><p class="summary" id="summary" aria-live="polite"></p></div>
+    <button id="reset" hidden>Clear</button>
+    <div class="page"><button class="border" id="surprise"><span data-icon="shuffle"></span>Surprise me</button></div>
+   </div>
+   <div id="favTools" hidden><button class="border" id="command">Copy export command</button><button class="border" id="creditFile">Save credits</button></div>
+   <div class="filters">
+    <select id="category" aria-label="Category"></select>
+    <select id="pack" aria-label="Sound pack"><option value="">All packs</option></select>
+    <select id="length" aria-label="Duration"><option value="">Any length</option><option value="short">Under 1 sec</option><option value="medium">1–5 sec</option><option value="long">Over 5 sec</option></select>
+    <select id="licence" aria-label="License"><option value="">All licenses</option><option value="CC0-1.0">CC0 only</option><option value="CC-BY-4.0">CC BY 4.0</option></select>
+    <button id="loops" class="border" aria-pressed="false"><span data-icon="repeat-2"></span>Loops</button>
+    <select id="sort" aria-label="Sort"><option value="">Recommended</option><option value="shortest">Shortest first</option><option value="longest">Longest first</option><option value="name">Alphabetical</option></select>
+   </div>
+   <div class="line head eyebrow"><span></span><span>Sound</span><span>Waveform</span><span style="text-align:right">Time</span><span>License</span><span></span></div>
+  </div>
+  <div id="list"></div>
+  <div id="empty" hidden></div>
+  <div class="page" id="pager"><button class="border" id="back">Previous</button><span id="range" class="mono"></span><button class="border" id="more">Next</button></div>
+ </article>
+</main>
+<footer>
+ <div class="identity"><span id="current" class="name"></span><span id="source" class="subtitle"></span></div>
+ <div class="transport">
+  <button id="prev" aria-label="Previous sound" data-icon="skip-back"></button>
+  <button id="toggle" class="mainplay" aria-label="Play" data-icon="play"></button>
+  <button id="next" aria-label="Next sound" data-icon="skip-forward"></button>
+  <button id="loop" aria-label="Repeat playback" data-icon="repeat-2" aria-pressed="false"></button>
+ </div>
+ <div class="cell"><span id="now" class="time">0:00</span><div class="track"><canvas class="wave" id="playing"></canvas><input id="seek" type="range" value="0" min="0" max="1" step="0.0001" aria-label="Seek through sound"></div><span id="duration" class="time"></span></div>
+ <div class="actions">
+  <button id="copyid" aria-label="Copy sound ID" data-icon="copy"></button>
+  <button id="near" aria-label="Find similar sounds" data-icon="audio-waveform"></button>
+  <button id="credit" aria-label="Copy credit" data-icon="badge-info"></button>
+  <button id="star" aria-label="Favorite" data-icon="heart"></button>
+  <a id="get" aria-label="Download sound" data-icon="download"></a>
+ </div>
+</footer>
+<div role="status" id="message" hidden></div>
+<dialog id="dialog">
+ <div class="top"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close" data-icon="x"></button></div>
+ <div id="detail"></div>
+</dialog>
+<script>
+/*DATA*/
+
+;(() => {
+'use strict';
+const $=id=>document.getElementById(id);
+const count=n=>n.toLocaleString('en-US');
+const cap=s=>s==='ui'?'UI':s==='musical'?'Instruments':s[0].toUpperCase()+s.slice(1);
+const packNames=new Map(stats.packs.map(p=>[p.id,p.title]));
+const byId=new Map(rows.map(row=>[row.id,row]));
+const choices=['orbit-flyby','orbit-gravel-1','orbit-trailer','orbit-airlock-open','orbit-rain','orbit-railgun','orbit-inventory','orbit-dragon','orbit-woodland','orbit-launch','orbit-level','orbit-portal','orbit-ball-1','orbit-laser-bolt','orbit-boost','orbit-landing','orbit-camp','rez-boot-wood-4','game-kenney-scifi-impact-metal-000','motion-air-whoosh','field-thunder-clap-240228','game-rpg-battle-sword-unsheathe','rez-coins-take-2','motion-ascending-space-sweep','game-kenney-scifi-thruster-fire-000','rez-chest-shut-3','rez-item-focus-2','rez-lock-release-2'];
+const preferred=new Map(choices.map((key,i)=>[key,i]));
+const featured=rows.map((s,i)=>({s,i})).sort((a,b)=>(preferred.get(a.s.id)??(50+a.i*191%rows.length))-(preferred.get(b.s.id)??(50+b.i*191%rows.length))).map(e=>e.s);
+const types={ambience:'headphones',footsteps:'footprints',impacts:'hammer',space:'rocket',weapons:'sword',vehicles:'car-front',machines:'cog',ui:'layout-grid',magic:'sparkles',creatures:'dog',voices:'mic-vocal',nature:'bird',water:'waves',fire:'flame',weather:'cloud-rain',movement:'move-right',doors:'door-open',objects:'box',explosions:'zap',sports:'trophy',musical:'drum',music:'music-2'};
+const currentOrder=['space','footsteps','impacts','weapons','ui','vehicles','explosions','ambience','creatures','magic','machines','voices','movement','nature','objects','doors','water','weather','fire','sports','musical'];
+const cats=[...new Set([...currentOrder,...Object.keys(stats.categories)])].filter(c=>stats.categories[c]);
+const iconsFor=(node,n)=>node.innerHTML=icons[n]||icons['audio-lines'];
+document.querySelectorAll('[data-icon]').forEach(node=>{iconsFor(node,node.dataset.icon);if(node.getAttribute('aria-label')) node.title=node.getAttribute('aria-label')});
+function textNode(tag,text,cls) {
+ const n=document.createElement(tag);
+ if(text!=null)n.textContent=text;
+ if(cls)n.className=cls;
+ return n;
+}
+function control(icon,name,action) {
+ const b=textNode('button');
+ b.title=name;b.setAttribute('aria-label',name);iconsFor(b,icon);
+ b.onclick=ev=>{ev.stopPropagation();action()};
+ return b;
+}
+function toast(text){clearTimeout(toast.timer);$('message').hidden=false;$('message').textContent=text;toast.timer=setTimeout(()=>$('message').hidden=true,3000)}
+function showDialog(title) {
+ $('detail').replaceChildren(); $('dialogTitle').textContent=title;
+ if(!$('dialog').open)$('dialog').showModal();
+}
+function copyButton(text) {
+ const b=textNode('button','Copy','border');
+ b.onclick=()=>copy(text);return b;
+}
+async function copy(text,msg='Copied'){
+ try{await navigator.clipboard.writeText(text);toast(msg)}
+ catch{showDialog('Copy this text');$('detail').append(textNode('pre',text))}
+}
+function saveBlob(blob,name) {
+ const link=textNode('a');link.href=URL.createObjectURL(blob);link.download=name;link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+}
+function saveCredits(sounds){
+ saveBlob(new Blob([creditsFor(sounds)],{type:'text/plain'}),'rezsfx-credits.txt');
+}
+async function download(s) {
+ const name=s.id+'.'+s.format;
+ if(s.license==='CC-BY-4.0'){
+  showDialog('Credit this sound');
+  $('detail').append(textNode('p','Include the credit below when publishing your project.'),textNode('pre',creditsFor([s])),copyButton(creditsFor([s])));
+  const save=textNode('button','Save credit','border');save.onclick=()=>saveCredits([s]);$('detail').append(' ',save);
+ }
+ try {
+  if(s.src.startsWith('file:') || (location.protocol==='file:' && !s.src.startsWith('https:'))){
+   const a=textNode('a');a.download=name;a.href=s.src;a.click();
+  } else {
+   const response=await fetch(s.src,{credentials:'omit'});
+   if(!response.ok)throw Error();
+   const payload=await response.arrayBuffer();
+   const hash=await crypto.subtle.digest('SHA-256',payload);
+   const sha=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('');
+   if(s.sha256!==sha)throw Error();
+   saveBlob(new Blob([payload],{type:'audio/'+s.format}),name);
+  }
+ } catch{toast('Could not verify the download. Use the CLI export command.')}
+}
+$('setup').onclick=()=>{
+ showDialog('Use Rez SFX with AI');
+ const url='https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.tgz';
+ const command='npx --yes '+url+' search "spaceship thruster"';
+ const mcp=JSON.stringify({mcpServers:{rezsfx:{command:'npx',args:['--yes',url,'mcp','--output-root','/absolute/path/to/project']}}},null,2);
+ $('detail').append(textNode('p','Search from a terminal with Node.js 20 or newer.'),textNode('pre',command),copyButton(command),textNode('p','For an MCP client, set your project directory and add the server below.'),textNode('pre',mcp),copyButton(mcp));
+ const docs=textNode('a','Setup guide');docs.href='https://github.com/RezAIT00/rezsfx/blob/main/docs/MCP.md';docs.target='_blank';docs.rel='noopener';$('detail').append(' ',docs);
+};
+$('close').onclick=()=>$('dialog').close();
+const audio=new Audio();
+audio.preload='none';
+let active,mode='',pages=[],page=0,frame,request=0,engine,filterTimer,similar,reference,kit;
+const perPage=32;
+let saved=new Set();
+try{saved=new Set(JSON.parse(localStorage.getItem('rezsfx-saved-v1')||'[]').filter(id=>byId.has(id)))}catch{}
+const modes=[['','All sounds','library-big'],['saved','Favorites','heart'],...cats.map(c=>[c,cap(c),types[c]||'audio-lines'])];
+for (const [key,label,icon] of modes) {
+ const b=control(icon,label,()=>setMode(key)); b.dataset.mode=key;
+ b.append(label,textNode('span','', 'count')); $(key && key!=='saved'?'cats':'nav').append(b);
+ $('category').add(new Option(label,key));
+}
+for(const p of [...stats.packs].sort((a,b)=>a.title.localeCompare(b.title)))$('pack').add(new Option(p.title+' ('+p.count+')',p.id));
+function highlight(){
+ document.querySelectorAll('aside button').forEach(b=>{
+  const k=b.dataset.mode;b.setAttribute('aria-current',mode===k);
+  b.lastChild.textContent=count(k?(k==='saved'?saved.size:stats.categories[k]):stats.total);
+ });
+ $('category').value=mode;
+}
+function setMode(key){
+ kit=null;reference=null;
+ mode=key;
+ $('query').value='';
+ clearFilters();update();
+}
+function clearFilters(){
+ for(const k of ['pack','sort','length','licence'])$(k).value='';
+ $('loops').setAttribute('aria-pressed','false');$('loops').classList.remove('active');
+}
+function save(s){
+ if(saved.has(s.id))saved.delete(s.id);else saved.add(s.id);
+ try{localStorage.setItem('rezsfx-saved-v1',JSON.stringify([...saved]))}catch{}
+ if(mode==='saved')update();else{highlight();emphasize()}
+}
+function update(){
+ highlight();
+ page=0;
+ const query=$('query').value.trim(),time=$('length').value;
+ const opts={ query,limit:rows.length,pack:$('pack').value||undefined,
+  license:$('licence').value||undefined,category:mode==='saved'?undefined:mode||undefined,
+  loop:$('loops').classList.contains('active')?true:undefined,
+  minMs:time==='long'?5001:time==='medium'?1000:undefined,
+  maxMs:time==='short'?999:time==='medium'?5000:undefined };
+ const filter=!!(query||opts.pack||opts.license||time||opts.loop||reference||kit);
+ if(reference){
+  similar??=createSimilarity(rows);
+  pages=similar({...opts,id:reference.id,limit:80}).results.map(s=>byId.get(s.id));
+ }else if(!query)pages=(kit?kit.ids.map(id=>byId.get(id)):featured).filter(s=>passes(s,opts));
+ else{engine??=createSearch(rows);pages=engine(opts).results.map(s=>byId.get(s.id));if(kit)pages=pages.filter(s=>kit.ids.includes(s.id))}
+ if(mode==='saved')pages=pages.filter(s=>saved.has(s.id));
+ const sort=$('sort').value;
+ if(sort==='shortest')pages.sort((a,b)=>a.durationMs-b.durationMs);
+ if(sort==='longest')pages.sort((a,b)=>b.durationMs-a.durationMs);
+ if(sort==='name')pages.sort((a,b)=>a.title.localeCompare(b.title));
+ $('heading').textContent=reference?'Similar sounds':kit?cap(kit.id)+' kit':mode==='saved'?'Favorites':mode?cap(mode):query?'Search results':'Sound library';
+ const countPacks=new Set(pages.map(s=>s.pack)).size;
+ $('summary').textContent=reference?'Based on '+reference.title:kit?kit.title+'  ·  '+kit.events.length+' events':count(pages.length)+(pages.length===1?' sound':' sounds')+'  ·  '+count(countPacks)+(countPacks===1?' pack':' packs')+(online?'  ·  On demand':'  ·  Offline');
+ $('favTools').hidden=(mode!=='saved'&&!kit)||!pages.length;
+ $('command').textContent=kit?'Copy full kit command':'Copy export command';
+ $('surprise').disabled=!pages.length;
+ $('reset').hidden=!filter&&!sort;
+ render();
+}
+function draw(canvas,s,progress=0,big=false){
+ if(!canvas||!canvas.clientWidth)return;
+ const w=canvas.clientWidth,h=canvas.clientHeight,pixel=devicePixelRatio||1;
+ if(canvas.width!==Math.round(w*pixel)||canvas.height!==Math.round(h*pixel)){canvas.width=Math.round(w*pixel);canvas.height=Math.round(h*pixel)}
+ const g=canvas.getContext('2d');g.setTransform(pixel,0,0,pixel,0,0);g.clearRect(0,0,w,h);
+ const levels=s.shape?atob(s.shape):'';
+ const n=Math.max(1,Math.min(levels.length,Math.floor(w/2.5)));
+ for(let i=0;i<n;i++){
+  let a=0;
+  for(let j=Math.floor(i*levels.length/n);j<Math.floor((i+1)*levels.length/n);j++)a=Math.max(a,levels.charCodeAt(j)/255);
+  const scale=Math.max(2,a*h);
+  g.fillStyle=i/n<progress?(big?'#ff865b':'#c44720'):(big?'#737f76':'#7b847d');
+  g.fillRect(i*w/n,(h-scale)/2,Math.max(1,w/n-1.2),scale);
+ }
+}
+function format(t) {return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+'.'+Math.floor((t*10)%10)}
+function render(){
+ const start=page*perPage;const available=pages.slice(start,start+perPage);
+ $('list').replaceChildren();
+ for(const s of available) {
+  const row=textNode('div',null,'line');row.dataset.id=s.id;
+  const b=control('play','Play '+s.title,()=>play(s));b.className='play';
+  const meta=textNode('div',null,'identity');meta.title=s.id;
+  const short=cap(s.category)+'  ·  '+packNames.get(s.pack)+(s.loop?'  ·  loop':'');
+  meta.append(textNode('span',s.title,'name'),textNode('span',short,'subtitle'));
+  const canvas=textNode('canvas',null,'wave');
+  canvas.onclick=ev=>{ev.stopPropagation();play(s,ev.offsetX/canvas.clientWidth)};
+  const duration=textNode('span',(s.durationMs/1000).toFixed(2)+'s','duration');
+  const license=textNode('span',s.license==='CC0-1.0'?'CC0':s.license==='CC-BY-4.0'?'CC BY 4.0':'PD','license');
+  const controls=textNode('div',null,'actions');
+  controls.append(control('heart','Add to favorites',()=>save(s)),control('copy','Copy ID',()=>copy(s.id,'Sound ID copied')));
+  const down=control('download','Download '+s.format.toUpperCase(),()=>download(s));
+  controls.append(down);
+  row.append(b,meta,canvas,duration,license,controls);
+  row.onclick=()=>play(s);
+  $('list').append(row);
+ }
+ $('empty').hidden=!!pages.length;
+ $('empty').textContent=mode==='saved'&&!saved.size?'Tap a heart to keep a sound here.':'No hits. Try fewer words or remove a filter.';
+ $('pager').hidden=pages.length<=perPage;
+ $('range').textContent=count(start+1)+'–'+count(start+available.length)+' of '+count(pages.length);
+ $('back').disabled=page===0;$('more').disabled=start+available.length>=pages.length;
+ document.querySelector('article').scrollTop=0;
+ emphasize();
+}
+
+function setFavorite(b,s){
+ const active=saved.has(s.id);
+ b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
+ b.title=active?'Remove from favorites':'Add to favorites';b.setAttribute('aria-label',b.title);
+}
+function setPlayButton(b,value){
+ iconsFor(b,value?'pause':'play');
+ b.title=value?'Pause':'Play';
+ b.setAttribute('aria-label',b.title);
+}
+function emphasize(){
+ document.querySelectorAll('#list .line').forEach(line=>{
+  const s=byId.get(line.dataset.id),selected=s===active;
+  line.classList.toggle('selected',selected);
+  const b=line.querySelector('.play');
+  setPlayButton(b,selected&&!audio.paused);b.setAttribute('aria-label',b.title+' '+s.title);
+  setFavorite(line.querySelector('.actions button'),s);
+  draw(line.querySelector('.wave'),s,selected?progress():0);
+ });
+ if(active){
+  setFavorite($('star'),active);
+  setPlayButton($('toggle'),!audio.paused);
+  draw($('playing'),active,progress(),true);
+ }
+}
+function progress(){return audio.duration&&isFinite(audio.duration)?audio.currentTime/audio.duration:0}
+function tick(){
+ cancelAnimationFrame(frame);
+ const p=progress();$('seek').value=p;$('now').textContent=format(audio.currentTime||0);
+ draw($('playing'),active,p,true);draw(document.querySelector('#list .selected canvas'),active,p);
+ if(!audio.paused) frame=requestAnimationFrame(tick);
+}
+function load(s) {
+ active=byId.get(s.id);audio.src=active.src;
+ $('current').textContent=active.title;$('current').title=active.id;
+ const a=textNode('a',active.creator+' ↗');a.target='_blank';a.rel='noopener';a.href=active.url;
+ $('source').replaceChildren(a,'  ·  '+active.license);
+ $('duration').textContent=format(active.durationMs/1000);
+ emphasize();tick();
+}
+async function play(s,seek) {
+ const id=++request;
+ if(active?.id!==s.id)load(s);
+ else if(!audio.paused && seek===undefined){audio.pause();return}
+ if(seek!=null)audio.currentTime=seek*s.durationMs/1000;
+ try{await audio.play();if(id===request)tick()}
+ catch(err){if(id===request&&err.name!=='AbortError')toast('Playback failed. Check the audio path or export as WAV.')}
+}
+function navigate(step){
+ if(!pages.length)return;
+ const start=pages.findIndex(s=>s.id===active.id);
+ const i=start<0?0:(start+step+pages.length)%pages.length;
+ if(Math.floor(i/perPage)!==page){page=Math.floor(i/perPage);render()}
+ play(pages[i],0);
+}
+function toggle(b){b.setAttribute('aria-pressed',b.classList.toggle('active'));return b.classList.contains('active')}
+audio.onplay=()=>{emphasize();tick()};
+audio.onpause=()=>{emphasize();tick()};
+audio.onended=()=>{audio.currentTime=0;tick();emphasize()};
+audio.onseeked=tick;
+$('seek').oninput=()=>{audio.currentTime=$('seek').value*(audio.duration||active.durationMs/1000);tick()};
+$('next').onclick=()=>navigate(1);$('prev').onclick=()=>navigate(-1);
+$('loop').onclick=()=>audio.loop=toggle($('loop'));
+$('toggle').onclick=()=>play(active);
+$('near').onclick=()=>{
+ mode='';kit=null;reference=active;$('query').value='';clearFilters();update();
+};
+$('kits').onclick=()=>{
+ showDialog('Sound kits');
+ $('detail').append(textNode('p','Choose a set to audition. The kit command exports the sounds, event map and credits.'));
+ for(const k of kitList){
+  const b=textNode('button',null,'kit border');
+  b.append(textNode('strong',cap(k.id)),textNode('span',k.sounds+' sounds'),textNode('span',k.title,'subtitle'));
+  b.onclick=()=>{mode='';kit=k;reference=null;$('query').value='';clearFilters();$('dialog').close();update()};
+  $('detail').append(b);
+ }
+};
+$('copyid').onclick=()=>copy(active.id,'Sound ID copied');
+$('credit').onclick=()=>copy(creditsFor([active]),'Credit copied');
+$('star').onclick=()=>save(active);
+$('get').tabIndex=0;$('get').role='button';$('get').onclick=()=>download(active);
+$('get').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();download(active)}};
+$('back').onclick=()=>{page--;render()};$('more').onclick=()=>{page++;render()};
+$('category').onchange=()=>setMode($('category').value);
+$('loops').onclick=()=>{toggle($('loops'));update()};
+$('reset').onclick=()=>setMode(mode);
+for(const el of ['sort','pack','length','licence'])$(el).onchange=update;
+$('query').oninput=()=>{reference=null;clearTimeout(filterTimer);filterTimer=setTimeout(update,110)};
+$('surprise').onclick=()=>{const i=Math.floor(Math.random()*pages.length);page=Math.floor(i/perPage);render();play(pages[i],0)};
+$('command').onclick=()=>{
+ if(kit)return copy('rezsfx kit '+kit.id,'Kit command copied');
+ const commands=[];
+ for(let i=0;i<pages.length;i+=50)commands.push('rezsfx export '+pages.slice(i,i+50).map(s=>s.id).join(' ')+' --format wav');
+ copy(commands.join('\n'),'Export command copied');
+};
+$('creditFile').onclick=()=>saveCredits(pages);
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input,select')||$('dialog').open)return;
+ if(e.key==='/'){e.preventDefault();$('query').focus()}
+ if(e.code==='Space'&&!e.target.closest('button,a')){e.preventDefault();play(active)}
+});
+addEventListener('resize',()=>{clearTimeout(window.resizeTimer);window.resizeTimer=setTimeout(emphasize,120)});
+load(featured[0]);update();
+})();
+</script>
+</html>

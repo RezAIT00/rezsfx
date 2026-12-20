@@ -1,0 +1,84 @@
+# Rez SFX
+
+**15,378 sounds for games, apps and film.** Give a coding agent a library it can search, hear and export through MCP. Pick a kit and trigger events like `step`, `shieldHit` or `reload`. Each export includes the audio, a machine-readable manifest and credits.
+
+[Hear a spacecraft launch](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-departure.wav) · [Download the sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) · [Connect an AI agent](docs/MCP.md) · [Get the entire offline library](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip)
+
+## Try it in a project
+
+With Node.js 20 or newer, run this in your project directory.
+
+```sh
+npx --yes https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.tgz kit spaceship
+```
+
+You get 26 WAV files, credits and `sounds/spaceship/rezsfx-spaceship.json`. The event map covers 20 actions including engine loops, an airlock, five deck footsteps, lasers, shields and a jump. The command protects existing files. Use a different `--folder` to export another copy.
+
+To keep the CLI installed, use npm with the GitHub release URL.
+
+```sh
+npm install -g https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.tgz
+
+rezsfx search "footsteps on gravel" --max-ms 650 --license CC0-1.0
+rezsfx similar orbit-deck-1 --limit 4
+rezsfx kit impacts
+rezsfx browse
+```
+
+Open the HTML path printed by `browse`. Play a clip, inspect its waveform, find similar takes, save favorites and copy an export command. No API key or AI subscription is needed. On Windows, `npm.cmd`, `npx.cmd` and `rezsfx.cmd` work if PowerShell blocks script shims.
+
+![Rez SFX library showing the waveform player, search, filters and source licenses](docs/browser.png)
+
+## Choose a download
+
+| What you want | How to start |
+| --- | --- |
+| Audition clips without installing anything | Download [rezsfx.html](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) and open it in a modern browser. Playback uses the network. |
+| An MCP extension | Open [rezsfx.mcpb](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.mcpb) in a compatible desktop host and choose a project folder. [Manual setup](docs/MCP.md) works with stdio clients. |
+| Every audio file and a browser, offline | Extract [rezsfx-library.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip) and open `index.html`. Keep `packs/` beside the page. |
+| The CLI, Node API and MCP server with all audio installed | Run `npm install -g https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-offline.tgz`. Install dependencies once, then work offline. |
+| The editable repository | Clone this repo, run `npm ci --ignore-scripts` and use `node bin/rezsfx.mjs kits`. The audio is in Git. No LFS setup is needed. |
+
+The standard npm download and desktop extension include the full search index and 32 local Lockbox takes. Audio requests fetch other files from the release tag on GitHub. The CLI and MCP server verify file sizes and SHA-256 before using them. Search and similarity run locally. [Release downloads and checksums](https://github.com/RezAIT00/rezsfx/releases/latest).
+
+## Give your agent this brief
+
+> Use Rez SFX to add footsteps that follow the character's surface and pace. Start with the footsteps, trail and indoors kits. Trigger one contact per animation marker, rotate recordings, and keep jumps separate from landings. Test walking, running and a sudden stop. Return a short audition, the files you changed and the credits.
+
+Start with [MCP setup](docs/MCP.md) and the [agent guide](AGENT_GUIDE.md). The nine tools support discovery, text and acoustic search, inspection, audio previews, batch export, kit installation and layered mixing.
+
+## 36 kits and 406 events
+
+All kits use CC0 sounds. Run `rezsfx kits` for sizes or `rezsfx kits trail` for the exact takes behind each event.
+
+| Scene | Kit IDs |
+| --- | --- |
+| Movement and contact | `footsteps` · `trail` · `indoors` · `impacts` · `workshop` · `doors` |
+| Flight and combat | `spaceship` · `station` · `power` · `shooter` · `archer` · `sports` |
+| Worlds and characters | `fantasy` · `dungeon` · `magic` · `horror` · `wildlife` · `reactions` |
+| Environments and vehicles | `ambience` · `weather` · `water` · `transport` · `driving` · `cycling` |
+| Apps and games | `ui` · `notifications` · `inventory` · `arcade` · `cards` · `announcer` |
+| Everyday scenes and editing | `office` · `kitchen` · `cartoon` · `trailer` · `percussion` · `soundtrack` |
+
+There are 90 source packs and 22 categories. They include 3,091 footstep clips, 1,054 impacts, 1,147 UI sounds, 590 weapon effects, 438 vehicle recordings and effects, 173 space sounds and 24 music beds. Some clips are full passages, some are individual contacts, and some are authored mixes. `rezsfx stats` shows the complete breakdown.
+
+## What makes the difference
+
+A convincing footstep can still sound mechanical when the same file plays on every frame. The [Web Audio player](docs/USAGE.md) preloads a kit, shuffles its takes, avoids immediate repeats where alternatives exist, limits simultaneous voices and manages loop stops. Other engines can use the WAVs and event maps directly.
+
+A ship departure needs several actions in sequence. The [17-second example](examples/departure.json) combines 16 layers with position, gain and fades. From a checkout, run the following.
+
+```sh
+node bin/rezsfx.mjs mix examples/departure.json
+node bin/rezsfx.mjs export orbit-airlock-open cut-puddle-1 --format wav --folder assets/sfx
+```
+
+Hear how repetition and timing change a scene in the [blind listening test](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-listening-test.html). Open the downloaded file, press **P**, then switch between **A** and **B**. You can reject both. The [listening lab](docs/STUDIO.md) includes editable recipes and event traces.
+
+## Rights and quality
+
+Code uses [MIT](LICENSE). The catalog contains **6,605 CC0** clips and **8,773 CC BY 4.0** excerpts. Include the exported credits when publishing material with attribution requirements. Review [sources and compilation credits](SOURCES.md), especially when redistributing a collection. Counts use distinct file hashes. Multiple clips can share a recording.
+
+`npm test` checks real exports, playback rules, search on 121 sample prompts, attribution, audio data and MCP behavior. `npm run verify` checks the installed audio. These checks cannot settle creative fit or guarantee coverage of every sound. Audition the final mix in context.
+
+[Search guide](docs/SEARCH.md) · [JS, playback and mixing](docs/USAGE.md) · [Design](DESIGN.md) · [Contribute sounds](CONTRIBUTING.md) · [Rebuild a release](docs/RELEASE.md)

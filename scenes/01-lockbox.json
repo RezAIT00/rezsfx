@@ -1,0 +1,18 @@
+{
+  "name": "lockbox",
+  "title": "The lockbox",
+  "brief": "Cross the floorboards, release the catch, lift the lid, take two handfuls of coins and close the box.",
+  "seed": 398,
+  "durationMs": 6800,
+  "events": [
+    {"ms": 140, "cue": "boot.wood", "gainDb": -5},
+    {"ms": 578, "cue": "boot.wood", "gainDb": -3},
+    {"ms": 1000, "cue": "boot.wood", "gainDb": -2},
+    {"ms": 1430, "cue": "boot.wood"},
+    {"ms": 2100, "cue": "lock.release"},
+    {"ms": 2640, "cue": "chest.open"},
+    {"ms": 4240, "cue": "coins.take"},
+    {"ms": 4830, "cue": "coins.take", "gainDb": -1},
+    {"ms": 5710, "cue": "chest.shut"}
+  ]
+}

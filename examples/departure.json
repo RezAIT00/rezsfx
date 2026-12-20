@@ -1,0 +1,102 @@
+{
+  "name": "departure",
+  "layers": [
+    {
+      "id": "orbit-reactor",
+      "gainDb": -9,
+      "lengthMs": 4380,
+      "fadeInMs": 150,
+      "fadeOutMs": 900
+    },
+    {
+      "id": "orbit-deck-2",
+      "atMs": 180,
+      "pan": -0.49,
+      "gainDb": -6
+    },
+    {
+      "id": "orbit-deck-4",
+      "atMs": 612,
+      "pan": -0.22,
+      "gainDb": -4
+    },
+    {
+      "id": "orbit-deck-1",
+      "atMs": 1090,
+      "pan": 0.04,
+      "gainDb": -5
+    },
+    {
+      "id": "orbit-airlock-open",
+      "atMs": 1450,
+      "gainDb": -4
+    },
+    {
+      "id": "orbit-cockpit",
+      "atMs": 2205,
+      "fadeInMs": 780,
+      "lengthMs": 5100,
+      "gainDb": -5,
+      "fadeOutMs": 1270
+    },
+    {
+      "id": "orbit-select",
+      "atMs": 3070,
+      "pan": 0.5,
+      "gainDb": 0
+    },
+    {
+      "id": "orbit-ok",
+      "atMs": 3310,
+      "pan": 0.38,
+      "gainDb": 0
+    },
+    {
+      "id": "orbit-launch",
+      "atMs": 3850,
+      "gainDb": -2,
+      "fadeOutMs": 1620
+    },
+    {
+      "id": "orbit-flyby",
+      "atMs": 7060,
+      "gainDb": -1
+    },
+    {
+      "id": "orbit-laser-pulse",
+      "atMs": 9660,
+      "gainDb": -5,
+      "pan": 0.62
+    },
+    {
+      "id": "orbit-laser-bolt",
+      "atMs": 9810,
+      "gainDb": -5,
+      "pan": 0.25
+    },
+    {
+      "id": "orbit-laser-spark",
+      "atMs": 10004,
+      "gainDb": -5,
+      "pan": -0.19
+    },
+    {
+      "id": "orbit-shield-hit",
+      "atMs": 10155,
+      "gainDb": -5,
+      "pan": -0.46
+    },
+    {
+      "id": "orbit-asteroid",
+      "atMs": 10532,
+      "gainDb": -4,
+      "fadeOutMs": 1430
+    },
+    {
+      "id": "orbit-jump",
+      "atMs": 12250,
+      "gainDb": 0,
+      "fadeOutMs": 1070
+    }
+  ]
+}

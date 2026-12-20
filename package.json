@@ -1,0 +1,66 @@
+{
+  "name": "rezsfx",
+  "version": "1.0.0",
+  "description": "Search, audition and export sound effects and game audio kits with a CLI, Node.js API and MCP server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RezAIT00/rezsfx.git"
+  },
+  "keywords": [
+    "audio",
+    "sound-effects",
+    "foley",
+    "game-audio",
+    "mcp"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "src/library.mjs",
+  "exports": {
+    ".": "./src/library.mjs",
+    "./player": "./src/player.mjs",
+    "./picker": "./src/picker.mjs",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "rezsfx": "bin/rezsfx.mjs"
+  },
+  "files": [
+    "bin/**",
+    "src/**",
+    "samples/**",
+    "recipes.json",
+    "scenes/**",
+    "packs/**",
+    "foley.mjs",
+    "AGENT_GUIDE.md",
+    "SOURCES.md",
+    "DESIGN.md",
+    "CONTRIBUTING.md",
+    "tools/field/sources.tsv",
+    "tools/game/sources.json",
+    "tools/sport-sources.json",
+    "examples/**",
+    "docs/**",
+    "!**/{build,tmp,temp,test,tests,node_modules}/**",
+    "!**/{.env*,.npmrc,*.key,*.pem,credentials*,*.tmp,*.log}"
+  ],
+  "scripts": {
+    "build": "node foley.mjs build",
+    "check": "node foley.mjs check",
+    "test": "node --test",
+    "verify": "node bin/rezsfx.mjs verify",
+    "pack:light": "node tools/package.mjs --light",
+    "pack:desktop": "node tools/package.mjs --desktop",
+    "pack:release": "node tools/package.mjs",
+    "release:assets": "node tools/release.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@wasm-audio-decoders/ogg-vorbis": "^0.1.20",
+    "zod": "^4.6.7"
+  }
+}

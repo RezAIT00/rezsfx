@@ -1,0 +1,14 @@
+/build/
+/node_modules/
+/rezsfx-library/
+/sounds/
+/dist/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.env*
+.npmrc
+*.tgz
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.wav binary
+*.ogg binary
+*.png binary
+*.mp3 binary
+*.webp binary
+packs/field/CC0-1.0.txt -text -whitespace
+packs/foleyset/CC-BY-4.0.txt -text -whitespace
+packs/motion/LICENSE-AUDIO -text -whitespace
+packs/game/impact-license.txt -text -whitespace
+src/LUCIDE-LICENSE.txt -text -whitespace
+tools/bundle-licenses/*.txt -text -whitespace
+# Preserve the authors' original Windows text files byte for byte.
+samples/notices/*.txt -text -whitespace

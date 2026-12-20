@@ -1,0 +1,1746 @@
+[
+  {
+    "id": "game-kenney-rpg",
+    "title": "50 RPG sound effects",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/50-rpg-sound-effects",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "rpg",
+      "fantasy",
+      "adventure"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+        "sha256": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-ui",
+    "title": "51 UI sound effects (buttons, switches and clicks)",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "interface",
+      "menu",
+      "control"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/UI_SFX_Set.zip",
+        "sha256": "66026b9e39859b85964dbb3ee7a2d1fc46a6a406bb3e97c8b0defee0e25fb369"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-digital",
+    "title": "63 Digital sound effects (lasers, phasers, space etc.)",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "digital",
+      "synthesizer",
+      "sci-fi",
+      "electronic"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip",
+        "sha256": "022f0f4b73da55989567fe2b373c8af89d74f5d015257e293cab497ca606d063"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-voice",
+    "title": "Voiceover Pack (40+ lines)",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/voiceover-pack-40-lines",
+    "license": "CC0-1.0",
+    "category": "voices",
+    "tags": [
+      "english",
+      "announcer",
+      "voiceover"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Voiceover%20Pack.zip",
+        "sha256": "2ff0c8c51a959a754df698c4ee1e7c2db007c4abde4d600fd19545a1aea9d835"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-casino",
+    "title": "54 Casino sound effects (cards, dice, chips)",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "casino",
+      "tabletop",
+      "gambling"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/kenney_casino-audio.zip",
+        "sha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-interface",
+    "title": "Interface Sounds",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/interface-sounds",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "interface",
+      "menu",
+      "feedback"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-fighter",
+    "title": "Voiceover Pack: Fighter (40+ taunts)",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/voiceover-pack-fighter-40-taunts",
+    "license": "CC0-1.0",
+    "category": "voices",
+    "tags": [
+      "english",
+      "announcer",
+      "arcade",
+      "fighting"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/kenney_voiceoverFighter.zip",
+        "sha256": "368ac0711e59521aff965a833e22e2b5218c397cf8b059ce3cb72e8d13219ee2"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-scifi",
+    "title": "Sci-Fi Sounds",
+    "creator": "Kenney",
+    "url": "https://opengameart.org/content/sci-fi-sounds",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "sci-fi",
+      "futuristic",
+      "spaceship"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+        "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+      }
+    ]
+  },
+  {
+    "id": "game-kenney-impact",
+    "title": "Impact Sounds",
+    "creator": "Kenney",
+    "url": "https://kenney.nl/assets/impact-sounds",
+    "license": "CC0-1.0",
+    "category": "impacts",
+    "tags": [
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://raw.githubusercontent.com/mge372585-png/kenney-audio-packs/72299517d40a4b0f04e2bb9cfc425ad4f9203813/kenney_impact-sounds.zip",
+        "sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+      }
+    ]
+  },
+  {
+    "id": "game-rpg",
+    "title": "RPG Sound Pack",
+    "creator": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "fantasy",
+      "rpg",
+      "adventure"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+        "sha256": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421"
+      }
+    ]
+  },
+  {
+    "id": "game-arcade",
+    "title": "512 Sound Effects (8-bit style)",
+    "creator": "Juhani Junkala (SubspaceAudio)",
+    "url": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "retro",
+      "8-bit",
+      "arcade",
+      "chiptune"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/The%20Essential%20Retro%20Video%20Game%20Sound%20Effects%20Collection%20%5B512%20sounds%5D.zip",
+        "sha256": "6d4519229c6e2c9e09502cd4967940052f68664140549a467615b56bdfd1d031"
+      }
+    ]
+  },
+  {
+    "id": "game-gui",
+    "title": "GUI Sound Effects",
+    "creator": "Lokif",
+    "url": "https://opengameart.org/content/gui-sound-effects",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "menu",
+      "interface",
+      "feedback"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/GUI_Sound_Effects_by_Lokif.7z",
+        "sha256": "883e817fefa2271d77e29db35b6959174f56de073655693dad1e6962619c529d"
+      }
+    ]
+  },
+  {
+    "id": "game-reward",
+    "title": "Level up, power up, Coin get (13 Sounds)",
+    "creator": "wobbleboxx",
+    "url": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "arcade",
+      "reward"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/SoundPack01.zip",
+        "sha256": "b3405c1c98f5223c101fdbfd445903c0b558ebb325b85306964d64a34ef82db3"
+      }
+    ]
+  },
+  {
+    "id": "game-bamboo",
+    "title": "Swish - bamboo stick weapon swhoshes",
+    "creator": "qubodup",
+    "url": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "license": "CC0-1.0",
+    "category": "movement",
+    "tags": [
+      "bamboo",
+      "stick",
+      "swing",
+      "whoosh",
+      "swish",
+      "melee",
+      "weapon"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/swoshes.7z",
+        "sha256": "2d55b26f918a4d8042e2c97a4db81392757195f5aaac9039f5ec2c557b6f11f2"
+      }
+    ]
+  },
+  {
+    "id": "game-steps",
+    "title": "Different steps on wood, stone, leaves, gravel and mud",
+    "creator": "TinyWorlds",
+    "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "step",
+      "terrain"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip",
+        "sha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b"
+      }
+    ]
+  },
+  {
+    "id": "game-zombies",
+    "title": "Zombies Sound Pack",
+    "creator": "artisticdude",
+    "url": "https://opengameart.org/content/zombies-sound-pack",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "monster",
+      "zombie",
+      "undead",
+      "horror"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/zombies.zip",
+        "sha256": "8096ceeb4dac35d9eef9bfe0cc6649778d1eebf141b208d394ac338b9e5be314"
+      }
+    ]
+  },
+  {
+    "id": "game-fantasy",
+    "title": "80 CC0 RPG SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "rpg",
+      "fantasy"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+        "sha256": "1c2f06ff4e8563b5b8b745b23cf213c1474142a69bb82bd8f5e10d9b3f7a7bbd"
+      }
+    ]
+  },
+  {
+    "id": "game-swishes",
+    "title": "Swishes Sound Pack",
+    "creator": "artisticdude",
+    "url": "https://opengameart.org/content/swishes-sound-pack",
+    "license": "CC0-1.0",
+    "category": "movement",
+    "tags": [
+      "swish",
+      "swing",
+      "whoosh",
+      "melee",
+      "attack"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/swishes.zip",
+        "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+      }
+    ]
+  },
+  {
+    "id": "game-dungeon",
+    "title": "Loopable Dungeon Ambience",
+    "creator": "JaggedStone",
+    "url": "https://opengameart.org/content/loopable-dungeon-ambience",
+    "license": "CC0-1.0",
+    "category": "ambience",
+    "tags": [
+      "dungeon",
+      "cave",
+      "wind",
+      "drips",
+      "water",
+      "loop",
+      "underground"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/dungeon_ambient_1_0.ogg",
+        "sha256": "df491823e4877371c34dbda4e9321cd83a4a14fa7573cee0ebca1ae423b70e6e"
+      }
+    ]
+  },
+  {
+    "id": "game-doors",
+    "title": "Door Open, Door Close Set",
+    "creator": "qubodup",
+    "url": "https://opengameart.org/content/door-open-door-close-set",
+    "license": "CC0-1.0",
+    "category": "doors",
+    "tags": [
+      "foley",
+      "door"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/qubodup-DoorSet.7z",
+        "sha256": "88502c82451a646fa4bc1b9021a26bbd3441b2850a613784a05336067b11a25d"
+      }
+    ]
+  },
+  {
+    "id": "game-effects",
+    "title": "100 CC0 SFX #2",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-sfx-2",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+        "sha256": "0fc61b4494e2e893c0c015ced4877b3f689c7d84a48cb61daecd7ddb52db797b"
+      }
+    ]
+  },
+  {
+    "id": "game-swamp",
+    "title": "Swamp Environment Audio",
+    "creator": "LokiF",
+    "url": "https://opengameart.org/content/swamp-environment-audio",
+    "license": "CC0-1.0",
+    "category": "ambience",
+    "tags": [
+      "wetland",
+      "marsh",
+      "swamp",
+      "insects",
+      "bubbles"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/swamp.ogg",
+        "sha256": "243eecd2437d57b6d5ea4ea3e0c74986d5ba88e3c9f4d0946d895ae8f6eeffdd"
+      }
+    ]
+  },
+  {
+    "id": "game-monster-two",
+    "title": "Monster Sound Effects 2",
+    "creator": "Ogrebane",
+    "url": "https://opengameart.org/content/monster-sound-effects-2",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "monster",
+      "fantasy"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/monster_sfx_pack_2.zip",
+        "sha256": "8d9831e5596446ebafb8e6a958e757f07cbd385f9e417b4d9704d63a05a2cd63"
+      }
+    ]
+  },
+  {
+    "id": "game-synth",
+    "title": "50 CC0 retro / synth SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/50-cc0-retro-synth-sfx",
+    "license": "CC0-1.0",
+    "category": "ui",
+    "tags": [
+      "retro",
+      "synth",
+      "arcade",
+      "electronic"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/50-CC0-retro-synth-SFX.zip",
+        "sha256": "db9370bfbe228d1fc3912ec455ad358129eeec593169fc02701ff48d888db9cb"
+      }
+    ]
+  },
+  {
+    "id": "game-slime",
+    "title": "40 CC0 water / splash / slime SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "license": "CC0-1.0",
+    "category": "water",
+    "tags": [
+      "liquid"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+        "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba"
+      }
+    ]
+  },
+  {
+    "id": "game-terrain",
+    "title": "Fantozzi's Footsteps (Grass/Sand & Stone)",
+    "creator": "Fantozzi and qubodup",
+    "url": "https://opengameart.org/content/fantozzis-footsteps-grasssand-stone",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "terrain",
+      "step"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Fantozzi-footsteps.7z",
+        "sha256": "415d360e0911c1c1c5355ee94023b772e6f4044f59b9b580610e7dbffd1840fd"
+      }
+    ]
+  },
+  {
+    "id": "game-creature",
+    "title": "80 CC0 creature SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "fantasy",
+      "monster"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/80-CC0-creature-SFX_0.zip",
+        "sha256": "5d4002eea42f278e76543bb36e8ddd2cb978588a13271984191d8228f5d26768"
+      }
+    ]
+  },
+  {
+    "id": "game-household",
+    "title": "202 More Sound Effects",
+    "creator": "OwlishMedia",
+    "url": "https://opengameart.org/content/202-more-sound-effects",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "house",
+      "household",
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+        "sha256": "9428c1437137d9ea06ba94e13da12488d4c57990a1c32d83db9e7707e69fb3af"
+      }
+    ]
+  },
+  {
+    "id": "game-monster",
+    "title": "Monster Sound Effects Pack",
+    "creator": "Ogrebane",
+    "url": "https://opengameart.org/content/monster-sound-effects-pack",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "monster",
+      "fantasy"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/monster_sfx_pack.zip",
+        "sha256": "f39c5ae356b1fc01284057ee48e35ec1a52fcc84bfa959b77d0a696adc8459e4"
+      }
+    ]
+  },
+  {
+    "id": "game-spells",
+    "title": "Magic Spell SFX",
+    "creator": "JaggedStone",
+    "url": "https://opengameart.org/content/magic-spell-sfx",
+    "license": "CC0-1.0",
+    "category": "magic",
+    "tags": [
+      "spell",
+      "casting",
+      "fantasy",
+      "dungeon"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_1_0.ogg",
+        "sha256": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_2.ogg",
+        "sha256": "84a70f63f3f21e5ba4a48285b760a663d422ad3feddba2f3cbadd94b76cdc52e"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_3.ogg",
+        "sha256": "9fac648a1de869cf9ca2f4b3f1cd47f1766a3ee9d2fdec45831234401d7b2392"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_4.ogg",
+        "sha256": "b7862d109b4013dfb2a389a10f8917203beb0efc458444bc5a1b8ada605cc118"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_5.ogg",
+        "sha256": "69aaaaed729cacb518005a5d24074196db3c5fffc0ed2cd01ad864fbed4a62be"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_6_0.ogg",
+        "sha256": "0a18ee3460cf3fd79c3771bbf94c20c26d34b65ab60d0b0e15694ffcad815955"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_7_0.ogg",
+        "sha256": "2817da4f5df69ff993baffd6594a2f2a069f85ee2a02019f97db2246e350a76b"
+      }
+    ]
+  },
+  {
+    "id": "game-equipment",
+    "title": "Fantasy Sound Effects (Tinysized SFX)",
+    "creator": "Vehicle",
+    "url": "https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "fantasy",
+      "rpg",
+      "inventory"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/tinysized.zip",
+        "sha256": "7f00e2b1dae15e68db0e1d6096767f03755e9e7c247128afc3e935e63774d7db"
+      }
+    ]
+  },
+  {
+    "id": "game-break",
+    "title": "75 CC0 breaking / falling / hit sfx",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "license": "CC0-1.0",
+    "category": "impacts",
+    "tags": [
+      "destruction",
+      "physics"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip",
+        "sha256": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451"
+      }
+    ]
+  },
+  {
+    "id": "game-props",
+    "title": "100 CC0 SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-sfx",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+        "sha256": "a5c135878c132f1c59cca54e60061c296cd0ac27ad031ca2c41b8cd5cab3c706"
+      }
+    ]
+  },
+  {
+    "id": "game-shield",
+    "title": "Space Ship Shield Sounds",
+    "creator": "bart",
+    "url": "https://opengameart.org/content/space-ship-shield-sounds",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "spaceship",
+      "energy",
+      "shield",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/space%20shield%20sounds.zip",
+        "sha256": "3d59c0dafd6934486b9d4ce1c9c6d39b96222609adc559a9409376f2d31c1385"
+      }
+    ]
+  },
+  {
+    "id": "game-armor",
+    "title": "Footsteps Leather, Cloth, Armor",
+    "creator": "HaelDB",
+    "url": "https://opengameart.org/content/footsteps-leather-cloth-armor",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "equipment",
+      "armor"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/footsteps.zip",
+        "sha256": "94b5155d119d9378315c2b4457c00098d78a36f2a2c436d5145687d1d3bad257"
+      }
+    ]
+  },
+  {
+    "id": "game-winter",
+    "title": "42 Snow and Gravel Footsteps",
+    "creator": "Corsica_S and Iwan Gabovitch",
+    "url": "https://opengameart.org/content/42-snow-and-gravel-footsteps",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "winter",
+      "snow",
+      "gravel"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/corsica_s-walking_in_snow.7z",
+        "sha256": "206306b51f8eeedf82043d6628174ec8ff9b16230dffb5192a5c74688e62abd4"
+      }
+    ]
+  },
+  {
+    "id": "game-future",
+    "title": "50 CC0 Sci-Fi SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "sci-fi",
+      "electronic"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sci-fi-sfx.zip",
+        "sha256": "7824c08e54b5b68d6c70ced9d8fe9e47f86ce19c1d8d47d093e1dc1b579f78ec"
+      }
+    ]
+  },
+  {
+    "id": "game-exertion",
+    "title": "15 vocal male strain/hurt/pain/jump sounds",
+    "creator": "qubodup",
+    "url": "https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds",
+    "license": "CC0-1.0",
+    "category": "voices",
+    "tags": [
+      "male",
+      "exertion",
+      "pain",
+      "hurt"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/slightscreams.7z",
+        "sha256": "3220b234efed17305bef05fe82c5d2e2b38302ae02b0d188021af9b045499a1e"
+      }
+    ]
+  },
+  {
+    "id": "game-sorceress",
+    "title": "Female RPG Voice Starter Pack",
+    "creator": "cicifyre",
+    "url": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+    "license": "CC0-1.0",
+    "category": "voices",
+    "tags": [
+      "female",
+      "english",
+      "spellcaster",
+      "rpg",
+      "fantasy"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+        "sha256": "6ad46457e66c25e1318f2d45251afc549df22c3cab05b553dd6717ca2a1c7d04"
+      }
+    ]
+  },
+  {
+    "id": "game-fireworks",
+    "title": "25 CC0 bang / firework SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "license": "CC0-1.0",
+    "category": "explosions",
+    "tags": [
+      "fireworks",
+      "firecracker",
+      "blast"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/25-CC0-bang-sfx.zip",
+        "sha256": "c0c9ecc11e2dc0d190f0cced755569858234b8528286bc83becb6314c663407f"
+      }
+    ]
+  },
+  {
+    "id": "game-loops",
+    "title": "30 CC0 SFX loops",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/30-cc0-sfx-loops",
+    "license": "CC0-1.0",
+    "category": "machines",
+    "tags": [
+      "loop"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sfx_loops.zip",
+        "sha256": "9c013474c7e56192a0d1b2840535a1e1d8b93166948d4a9f7136bb6c3d5421cd"
+      }
+    ]
+  },
+  {
+    "id": "game-material",
+    "title": "Wood and Metal Sound Effects: Volume 2",
+    "creator": "Ogrebane",
+    "url": "https://opengameart.org/content/wood-and-metal-sound-effects-volume-2",
+    "license": "CC0-1.0",
+    "category": "impacts",
+    "tags": [
+      "impact",
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/wood_and_metal_vol.2_0.zip",
+        "sha256": "91fd8fdac3d4f900223b96595e48610a6f3934c05cfa2bf5a4c9030f43a6f985"
+      }
+    ]
+  },
+  {
+    "id": "game-goblins",
+    "title": "Goblins Sound Pack",
+    "creator": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "monster",
+      "goblin",
+      "fantasy"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/goblins_0.zip",
+        "sha256": "480e0ff1df5eda83a32f2781b4b5bd65606e8f43e0ca52175c1a9e08e2bc7d40"
+      }
+    ]
+  },
+  {
+    "id": "game-swords",
+    "title": "20 Sword Sound Effects (Attacks and Clashes)",
+    "creator": "StarNinjas",
+    "url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+    "license": "CC0-1.0",
+    "category": "weapons",
+    "tags": [
+      "sword",
+      "blade",
+      "melee",
+      "metal"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+        "sha256": "87a1fe1cfeee5f282fe06a7a9c25ab9ebf24b7674fe19171b7f2762dffb628c1"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip",
+        "sha256": "f363c80ea1627548d336370750651b0d2d092978148ecfb3642717c2efb54b6b"
+      }
+    ]
+  },
+  {
+    "id": "game-creature-two",
+    "title": "80 CC0 creture SFX #2",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creture-sfx-2",
+    "license": "CC0-1.0",
+    "category": "creatures",
+    "tags": [
+      "fantasy",
+      "monster"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/80-CC0-creature-sfx-2.zip",
+        "sha256": "6d251aeaaaa9c2fffed8fc2f64bab3104725ceabf9259a8441994e7a20cfe22f"
+      }
+    ]
+  },
+  {
+    "id": "game-metal",
+    "title": "Metal Interactions",
+    "creator": "qubodup",
+    "url": "https://opengameart.org/content/metal-interactions",
+    "license": "CC0-1.0",
+    "category": "impacts",
+    "tags": [
+      "heavy",
+      "metal"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/metal_interactions.7z",
+        "sha256": "f9443ead6d1346d89c899e7916494ebc88f050073e1604f1e2f27851dba35a34"
+      }
+    ]
+  },
+  {
+    "id": "game-workshop",
+    "title": "68 Workshop Sounds",
+    "creator": "bart",
+    "url": "https://opengameart.org/content/68-workshop-sounds",
+    "license": "CC0-1.0",
+    "category": "machines",
+    "tags": [
+      "workshop",
+      "tool",
+      "garage"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/workshop.7z",
+        "sha256": "79d7801041b5fbc8e181d9aaaa8dafb94b68bb51f325017e82fb37448e2fb1d3"
+      }
+    ]
+  },
+  {
+    "id": "game-hardware",
+    "title": "100 CC0 metal and wood SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "foley"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/100-CC0-wood-metal-SFX.zip",
+        "sha256": "be6eba63b03409ac0c77787a956b1503a7c186403d04aef9725c52644a4b7878"
+      }
+    ]
+  },
+  {
+    "id": "game-warp",
+    "title": "Warp Engine Engage Sound",
+    "creator": "bart",
+    "url": "https://opengameart.org/content/warp-engine-engage-sound",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "warp",
+      "engine",
+      "engage",
+      "spaceship",
+      "hyperspace",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/warp%20engine%20engage_0.wav",
+        "sha256": "d70e6bc4b8f07981b41f07bc734e5a5d589629f0808e1ec34b0ee0d2fc7c634f"
+      }
+    ]
+  },
+  {
+    "id": "game-mud",
+    "title": "25 CC0 mud sfx",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-mud-sfx",
+    "license": "CC0-1.0",
+    "category": "movement",
+    "tags": [
+      "mud",
+      "wet",
+      "squish"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/25-CC0-mud-sfx.zip",
+        "sha256": "3f3dccc202c0a010053e1775ec257d0038b69291fc10fc49e8488a9355d4cfdf"
+      }
+    ]
+  },
+  {
+    "id": "game-scifi",
+    "title": "60 CC0 Sci-Fi SFX",
+    "creator": "rubberduck",
+    "url": "https://opengameart.org/content/60-cc0-sci-fi-sfx",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "sci-fi",
+      "futuristic"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/60-sci-fi-sfx_0.zip",
+        "sha256": "11ebf7d8c4ece445128eeb95c969e0ed36ff34fc2c8ef0e04a154d62e2f938f8"
+      }
+    ]
+  },
+  {
+    "id": "game-arsenal",
+    "title": "Fantasy Weapons and Apparel SFX Library",
+    "creator": "Vehicle",
+    "url": "https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "rpg",
+      "fantasy",
+      "inventory"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/weapons-apparel.zip",
+        "sha256": "81cc6317f21b68f8e7f2b23a5a0f5f33c301c39ee41347307eec02201be989e5"
+      }
+    ]
+  },
+  {
+    "id": "game-float",
+    "title": "Space ship floating sounds(2)",
+    "creator": "pauliuw",
+    "url": "https://opengameart.org/content/space-ship-floating-sounds2",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "spaceship",
+      "floating",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/space_ship_floating_sound_1.mp3",
+        "sha256": "a718b7743499cf22f3347e3ae0ec28c623f9fb37f2184dccbd7191fed1699e0a"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/space_ship_floating_sound.mp3",
+        "sha256": "394bf2152435aef924453662649e8107419d858e95f2e1a5cff02de13b7242d9"
+      }
+    ]
+  },
+  {
+    "id": "game-shooter",
+    "title": "Retro Shooter Sound Effects",
+    "creator": "Muncheybobo",
+    "url": "https://opengameart.org/content/retro-shooter-sound-effects",
+    "license": "CC0-1.0",
+    "category": "weapons",
+    "tags": [
+      "arcade",
+      "retro",
+      "shooter"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Misc%20Lasers.zip",
+        "sha256": "a7eca2af59e7f23a53a612a60c07de7dd1e01bb94b2edb5004d43aa6e90a987c"
+      }
+    ]
+  },
+  {
+    "id": "game-clang",
+    "title": "33 metal clang sounds from cast iron pans",
+    "creator": "bart",
+    "url": "https://opengameart.org/content/33-metal-clang-sounds-cast-iron-pans",
+    "license": "CC0-1.0",
+    "category": "impacts",
+    "tags": [
+      "metal",
+      "cast",
+      "iron",
+      "pan",
+      "clang"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/cast_iron_clangs.7z",
+        "sha256": "dcbf7d0873b580ba6fda03e9ab96188f4ceb8d8f40ce7abe30ce150932b979aa"
+      }
+    ]
+  },
+  {
+    "id": "game-accessory",
+    "title": "Fantasy Accessory SFX Library",
+    "creator": "Vehicle",
+    "url": "https://opengameart.org/content/fantasy-accessory-sfx-library",
+    "license": "CC0-1.0",
+    "category": "objects",
+    "tags": [
+      "fantasy",
+      "inventory",
+      "rpg"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/accessory.zip",
+        "sha256": "1d1166b2469be771d8894cd77ffcd6d500bcb676e2b6cb1c9cecacf97e957217"
+      }
+    ]
+  },
+  {
+    "id": "game-engine",
+    "title": "Engine sounds(2)",
+    "creator": "pauliuw",
+    "url": "https://opengameart.org/content/engine-sounds2",
+    "license": "CC0-1.0",
+    "category": "machines",
+    "tags": [
+      "engine",
+      "motor"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/engine_sound.mp3",
+        "sha256": "6ac9e73a6e4d0ec2a7d70f1f2c833622f60c60f517488600b070708b2b4c2396"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/engine_sound_1.mp3",
+        "sha256": "44d3023e98918de97436712c42383a7c8430fd49b54c50eb80a53a05ad054044"
+      }
+    ]
+  },
+  {
+    "id": "game-portal",
+    "title": "4 Space / Portal Sounds",
+    "creator": "Écrivain",
+    "url": "https://opengameart.org/content/4-space-portal-sounds",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "portal",
+      "sci-fi",
+      "travel",
+      "teleport"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/tts.zip",
+        "sha256": "caaaa64b4b2f5f5249bb69332b5a1e7883191373ac04941fe208ac1490c76db9"
+      }
+    ]
+  },
+  {
+    "id": "game-bfxr",
+    "title": "Space Sound Effects",
+    "creator": "messersm",
+    "url": "https://opengameart.org/content/space-sound-effects",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "spaceship",
+      "arcade",
+      "retro",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/SpaceSFX1.zip",
+        "sha256": "9fd82e4cd2f511fa6e0a83d89d4e35c744708b81c7b3d73a105f7f0cf8a0858b"
+      }
+    ]
+  },
+  {
+    "id": "game-snowshoes",
+    "title": "41 snow shoe steps",
+    "creator": "Corsica_S and Iwan Gabovitch",
+    "url": "https://opengameart.org/content/41-snow-shoe-steps",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "winter",
+      "snowshoe",
+      "snow"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/corsica_s-snow_shoes.7z",
+        "sha256": "ca3ae64f425524b8dbf0557734f57dd0b987997781450ddec9b4e8831fc7515d"
+      }
+    ]
+  },
+  {
+    "id": "game-hover",
+    "title": "Sci-Fi Vehicle Sound",
+    "creator": "Ogrebane",
+    "url": "https://opengameart.org/content/sci-fi-vehicle-sound",
+    "license": "CC0-1.0",
+    "category": "vehicles",
+    "tags": [
+      "sci-fi",
+      "vehicle",
+      "takeoff",
+      "landing",
+      "spaceship"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sci-fi%201_2.wav",
+        "sha256": "46ab090fae668cd83d613019ebc42f8f24b4c511572f4eac024ad5006680e350"
+      }
+    ]
+  },
+  {
+    "id": "game-ships",
+    "title": "SpaceShipSounds",
+    "creator": "Nia Mi",
+    "url": "https://opengameart.org/content/spaceshipsounds",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "spaceship",
+      "sci-fi",
+      "spacecraft"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/SpaceShipsSounds.7z",
+        "sha256": "09851ba55b5f0d42d76eab2670b2a167280ba4b368e25d8ef58c2271e43bf774"
+      }
+    ]
+  },
+  {
+    "id": "game-rocket",
+    "title": "Rocket Engine",
+    "creator": "theMinesAreShakin",
+    "url": "https://opengameart.org/content/rocket-engine",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "rocket",
+      "engine",
+      "spaceship",
+      "thruster",
+      "rumble"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/rocket_engine.001.wav",
+        "sha256": "dc82ef86d6af2278d6592d20372737c32620f1c1957290c79f6643af5381f277"
+      }
+    ]
+  },
+  {
+    "id": "game-aliens",
+    "title": "Space Shoot Sounds",
+    "creator": "Robin Lamb",
+    "url": "https://opengameart.org/content/space-shoot-sounds",
+    "license": "CC0-1.0",
+    "category": "weapons",
+    "tags": [
+      "sci-fi",
+      "space",
+      "alien",
+      "shot",
+      "laser"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/alienshoot1.ogg",
+        "sha256": "4a2d6d74cce533f0e7a045f653fba1ac23c7f970b8273020324d69191dc25af0"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/alienshoot2.ogg",
+        "sha256": "5531f911c31b8db3d785eff12fc3d132dc6fdb574b2c13007a907f263701c158"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/alienshoot3.ogg",
+        "sha256": "f659399ee307e22f10690ee671573286ef51c8d61c1f6a5026ab607a172494dd"
+      }
+    ]
+  },
+  {
+    "id": "game-rumble",
+    "title": "underwater or space engine rumble",
+    "creator": "gmason",
+    "url": "https://opengameart.org/content/underwater-or-space-engine-rumble",
+    "license": "CC0-1.0",
+    "category": "space",
+    "tags": [
+      "underwater",
+      "engine",
+      "rumble",
+      "spaceship",
+      "ambience",
+      "low",
+      "drone"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/underwater_or_space_engine_0.ogg",
+        "sha256": "cfb74a2ae95a9c8119c06e32ddae0ae1e111d4d8ad5e776bf668df14e55909ea"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/deep_rumble.ogg",
+        "sha256": "fd107cd69bb2204e07325a2505ef2be74d7ba2432b0f3a8763f46c0c1cee4e12"
+      }
+    ]
+  },
+  {
+    "id": "game-cybercity",
+    "title": "Scifi City - Ambient Loop",
+    "creator": "TinyWorlds",
+    "url": "https://opengameart.org/content/scifi-city-ambient-loop",
+    "license": "CC0-1.0",
+    "category": "ambience",
+    "tags": [
+      "city",
+      "futuristic",
+      "cyberpunk",
+      "sci-fi",
+      "loop",
+      "urban"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/busy_cyberworld.ogg",
+        "sha256": "db06a538d562b031771f791fe1f5798037030f97dc13d94664b1d7087018ac51"
+      }
+    ]
+  },
+  {
+    "id": "game-computer",
+    "title": "Sci-fi ambience SFX",
+    "creator": "Fun Gi Development",
+    "url": "https://opengameart.org/content/sci-fi-ambience-sfx",
+    "license": "CC0-1.0",
+    "category": "ambience",
+    "tags": [
+      "sci-fi",
+      "electronic",
+      "spaceship",
+      "interior"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/SFX%20SCI%20FI%20Computer%20room%20ambience_0.mp3",
+        "sha256": "1cc2a3c84f9301634c1eace9c59dfa857c9389de9b70f96d55648f3694fb8c0a"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/SFX%20SCI%20FI%20Hum_0.mp3",
+        "sha256": "877e4c219efb5ddc0594951f4a264394c3369beca5d0efdeafb3d71f588a1204"
+      }
+    ]
+  },
+  {
+    "id": "game-solar",
+    "title": "Space Winds",
+    "creator": "aquinn",
+    "url": "https://opengameart.org/content/space-winds",
+    "license": "CC0-1.0",
+    "category": "ambience",
+    "tags": [
+      "space",
+      "wind",
+      "lonely",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/space-wind_0.mp3",
+        "sha256": "3bdabe35e510365c38bef3c47f140c05efb2ba677350e67390298dda001058dd"
+      }
+    ]
+  },
+  {
+    "id": "game-ignition",
+    "title": "Car engine start 01",
+    "creator": "looneybits",
+    "url": "https://opengameart.org/content/car-engine-start-01",
+    "license": "CC0-1.0",
+    "category": "vehicles",
+    "tags": [
+      "car",
+      "engine",
+      "ignition",
+      "start"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/generic_car_startengine.wav",
+        "sha256": "fa9c199daf6b06a53267f32d764fb19522fc364304ad009bf8b6e392adbe5654"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/generic_car_startengine_1.wav",
+        "sha256": "1f50e855d5924221017093117407274ec1c929e83ec0f1940b1d6cdd941fc8ff"
+      }
+    ]
+  },
+  {
+    "id": "game-ignition-two",
+    "title": "Car engine Start Up 02",
+    "creator": "looneybits",
+    "url": "https://opengameart.org/content/car-engine-start-up-02",
+    "license": "CC0-1.0",
+    "category": "vehicles",
+    "tags": [
+      "car",
+      "engine",
+      "ignition",
+      "start"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/engine_start_up_01.wav",
+        "sha256": "026311134479a4bb21f7f9a4a64c2b47791373c6e3613d36045387eee0fa0b23"
+      }
+    ]
+  },
+  {
+    "id": "game-moving-car",
+    "title": "Car 1",
+    "creator": "Yaroslav_Novikov",
+    "url": "https://opengameart.org/content/car-1-1",
+    "license": "CC0-1.0",
+    "category": "vehicles",
+    "tags": [
+      "moving",
+      "car",
+      "driving",
+      "motor"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/car1.wav",
+        "sha256": "85d1ca20f95244c558b57e2be465c8efcf2f7425bb54049e9eddcbec7f1739af"
+      }
+    ]
+  },
+  {
+    "id": "game-hoofbeats",
+    "title": "Horse Trotting",
+    "creator": "EZduzziteh",
+    "url": "https://opengameart.org/content/horse-trotting",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "horse",
+      "hoof",
+      "trot",
+      "gallop"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Trot.ogg",
+        "sha256": "0fd1a787f3ebb2c0213de8a807566a4879b659bdf2643c8720d6e1720bb436b9"
+      }
+    ]
+  },
+  {
+    "id": "game-metal-steps",
+    "title": "Metal footsteps on concrete",
+    "creator": "Thimras",
+    "url": "https://opengameart.org/content/metal-footsteps-on-concrete",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "metal",
+      "robot",
+      "concrete"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/metal_steps_48k24b.7z",
+        "sha256": "3df6f81f669dd2f5bf83b8dab46cd0942bd86e7d33cc4409f1ba8470a9df488d"
+      }
+    ]
+  },
+  {
+    "id": "game-subway",
+    "title": "Footsteps",
+    "creator": "GboxMikeFozzy",
+    "url": "https://opengameart.org/content/footsteps-0",
+    "license": "CC0-1.0",
+    "category": "footsteps",
+    "tags": [
+      "walking",
+      "subway",
+      "tunnel"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/01-footstep_0.ogg",
+        "sha256": "33c9bef5e8aeb1069455699a34a0c5e1ef1787fd3f61594b0859d7e6bb9f9dec"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/02-footstep.ogg",
+        "sha256": "f05396c807eb8eaecffb2a1ead611ec971c5a7914d1d081c91d7796e852692a2"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/03-footstep.ogg",
+        "sha256": "9817cc93897ed1de5da87675b26be4196bfda3daa6f1de9dc4398a68d250cdb9"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/04-footstep.ogg",
+        "sha256": "b373ff981e44d6f7ba2291225a4803078771029615ed81606136fdb9599906d5"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/05-footstep.ogg",
+        "sha256": "f1b4893dd3cebe23438567a0dcaf047848a52b594e7eb03e5c212d99e83d2298"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/06-footstep.ogg",
+        "sha256": "39147cc1b98abb4b5378ad07b15d50d18f2aa0f0fd2f5514f078c1e574d14773"
+      }
+    ]
+  },
+  {
+    "id": "game-shore",
+    "title": "Water Splash and sand footsteps",
+    "creator": "Peludo",
+    "url": "https://opengameart.org/content/water-splash-and-sand-footsteps",
+    "license": "CC0-1.0",
+    "category": "water",
+    "tags": [
+      "beach",
+      "shore"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/splash1_0.wav",
+        "sha256": "e45d466f7e63e5d566f8a822a7a1a3f7d5131319d17ca0436dcc615b251e9277"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/splash2_0.wav",
+        "sha256": "ad9472b711666de2d43c3b102d155a5d1118b1fcd0ecd29cb63177256ab63f31"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/drowning_0.wav",
+        "sha256": "8abfc4a03cd993ecc70a8ce7de59abdaa827f8475a4266c44d9b23c8f97bdf24"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/sand_footsteps_0.mp3",
+        "sha256": "f61ed2653df85f23485a4a4ecc57dfdd6f4bf77301fa7cc67fdd1c993a9979d6"
+      }
+    ]
+  },
+  {
+    "id": "game-voltage",
+    "title": "Electricity Game Sound Pack",
+    "creator": "faxcorp",
+    "url": "https://opengameart.org/content/electricity-game-sound-pack",
+    "license": "CC0-1.0",
+    "category": "machines",
+    "tags": [
+      "electric",
+      "electricity",
+      "energy",
+      "sci-fi"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/charge.wav",
+        "sha256": "397e4a4da793558cc541d9fce3da5791cb21dddadf31c02442e67f3a58cbe1c8"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/chargestart.wav",
+        "sha256": "af02239346e70f3a7d75113e19d0bf5c6605c1b3bc3cc3f38fffab2b1f731210"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/crackleelectricityloop.wav",
+        "sha256": "c872ff9719f9bdf503e5d87fe9b1b128255fe2f9506e3a380ff022b83e0b7be8"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/death_1.wav",
+        "sha256": "2314f32261ccd8d8aae0c96239107b91e5e0e93b2664f598a9495aa8cb02524d"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/deathboom.wav",
+        "sha256": "fa7943c117f367b205bf808486d249c22e894f19e5641608a1a25c25d6d7ad39"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/groundhit.wav",
+        "sha256": "34b04cf82aa1323dbb241567b0b4a1b64669984670f42f155b552860a9554174"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/hit.wav",
+        "sha256": "03d05a1249c45d795382f840c35563c0f151423afd47c04a4af7a81bad2f32fc"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/killconfirmed.wav",
+        "sha256": "d445a13e03d500b52c49be508955be2c0c97633d7b3ce8cdad53dff24513164f"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/powerdown.wav",
+        "sha256": "3db6a8a58a9b71460dda4208c14b347a02086c1567d0e870d1e5370f75611bb5"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/powerup.wav",
+        "sha256": "83995e33a847656ec6120e111de27293be962437ff79b7d85ca061ba374bfb4c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/recharge.wav",
+        "sha256": "d79959002eae63aa86b506b3e1a3ef87f802d88a34227ae3ed19cf1211556f73"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/shieldhit.wav",
+        "sha256": "6213e372a3aaafa0a4b33cc04e2f62ca97d20f3d91cf3506464d8cc9dc899625"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/shieldloop.wav",
+        "sha256": "bb5fdba1fdbbd44a00143af7da8b86bf9581c3f2a8e22445c8601f51539dc801"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/snaploop.wav",
+        "sha256": "350f26e58c47d2f061b0aa6681c245357258cb3084bcb0c48d34ddc8fca28cde"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/teleport_1.wav",
+        "sha256": "93d6e931e26b93827a8980a21f203d8ca9d03ccc6dc19129e3241b900c11de49"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/turbo.wav",
+        "sha256": "427067b54b65d2f4c34850e94834cc4e96eb25d44443ee48087110253bfba802"
+      }
+    ]
+  },
+  {
+    "id": "game-car-door",
+    "title": "Car_door_SFX",
+    "creator": "looneybits",
+    "url": "https://opengameart.org/content/cardoorsfx",
+    "license": "CC0-1.0",
+    "category": "doors",
+    "tags": [
+      "car",
+      "vehicle"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/door_closing.wav",
+        "sha256": "0f5a47631d8705c583999998f75f4384d555fef3089a4ad61e0484800089576c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/door_opening.wav",
+        "sha256": "3f8f458e388ca1e3f8ebc2e3b144655e4d53b377951556e12c9796dd2b6f029d"
+      }
+    ]
+  },
+  {
+    "id": "game-steamboat",
+    "title": "Steamboat Engine Sound",
+    "creator": "Spring Spring",
+    "url": "https://opengameart.org/content/steamboat-engine-sound",
+    "license": "CC0-1.0",
+    "category": "vehicles",
+    "tags": [
+      "steam",
+      "boat",
+      "engine",
+      "motor"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/steamboat_engine.wav",
+        "sha256": "6f96a92170ec7bccffde3236b7ce020b9e692bd607c398441dcbdbaf2db90677"
+      }
+    ]
+  },
+  {
+    "id": "game-rain",
+    "title": "Rain (loopable)",
+    "creator": "Ylmir",
+    "url": "https://opengameart.org/content/rain-loopable",
+    "license": "CC0-1.0",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "loop",
+      "ambience",
+      "rainfall"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Rain%20OGG.zip",
+        "sha256": "e68f3e1c77493cf43bec84cebff5043bff6be9ce16d59b24caa988cd460aa75b"
+      }
+    ]
+  },
+  {
+    "id": "game-hearth",
+    "title": "Fireplace Sound loop",
+    "creator": "PagDev",
+    "url": "https://opengameart.org/content/fireplace-sound-loop",
+    "license": "CC0-1.0",
+    "category": "fire",
+    "tags": [
+      "wood",
+      "burning",
+      "fireplace",
+      "crackle",
+      "loop"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/fire.wav",
+        "sha256": "85ca0cc60d0c037fff8b185e31ad1fcdbda6ce45eee17c3ee1318d1b8f59e330"
+      }
+    ]
+  },
+  {
+    "id": "game-night",
+    "title": "Crickets Ambient Noise - loopable",
+    "creator": "Wolfgang_",
+    "url": "https://opengameart.org/content/crickets-ambient-noise-loopable",
+    "license": "CC0-1.0",
+    "category": "nature",
+    "tags": [
+      "crickets",
+      "night",
+      "insects",
+      "ambience",
+      "loop"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/crickets_1.mp3",
+        "sha256": "5b5bd1f744087888c5623543c3ff80be9c2ce106093993e7c8a8492b0280b2c0"
+      }
+    ]
+  },
+  {
+    "id": "game-siren",
+    "title": "Storm & Siren",
+    "creator": "TinyWorlds",
+    "url": "https://opengameart.org/content/storm-siren",
+    "license": "CC0-1.0",
+    "category": "weather",
+    "tags": [
+      "storm",
+      "alarm",
+      "siren",
+      "flood",
+      "warning"
+    ],
+    "downloads": [
+      {
+        "url": "https://opengameart.org/sites/default/files/storm_3_siren.ogg",
+        "sha256": "3658a27bde10028531371ffbc2d57810fad0cecbff4b2d496714cd4aa7176d99"
+      }
+    ]
+  }
+]

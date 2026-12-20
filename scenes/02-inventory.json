@@ -1,0 +1,31 @@
+{
+  "name": "inventory",
+  "title": "Inventory rush",
+  "brief": "Open the satchel, skim through its contents and equip a blade. Listen for the moment the cursor stops.",
+  "seed": 731,
+  "durationMs": 4400,
+  "events": [
+    {"ms": 120, "cue": "bag.open"},
+    {"ms": 860, "cue": "item.focus", "optional": true},
+    {"ms": 1032, "cue": "item.focus", "optional": true},
+    {"ms": 1201, "cue": "item.focus", "optional": true},
+    {"ms": 1386, "cue": "item.focus", "optional": true},
+    {"ms": 1518, "cue": "item.focus", "optional": true},
+    {"ms": 1583, "cue": "item.focus", "optional": true},
+    {"ms": 1615, "cue": "item.focus", "optional": true},
+    {"ms": 1659, "cue": "item.focus", "optional": true},
+    {"ms": 1687, "cue": "item.focus", "optional": true},
+    {"ms": 1743, "cue": "item.focus", "optional": true},
+    {"ms": 1782, "cue": "item.focus", "optional": true},
+    {"ms": 1810, "cue": "item.focus", "optional": true},
+    {"ms": 1879, "cue": "item.focus", "optional": true},
+    {"ms": 1915, "cue": "item.focus", "optional": true},
+    {"ms": 1943, "cue": "item.focus", "optional": true},
+    {"ms": 1970, "cue": "item.focus", "optional": true},
+    {"ms": 2055, "cue": "item.focus", "optional": true},
+    {"ms": 2176, "cue": "item.focus", "optional": true},
+    {"ms": 2410, "cue": "item.focus", "optional": true},
+    {"ms": 2730, "cue": "item.equip"},
+    {"ms": 3580, "cue": "bag.shut"}
+  ]
+}

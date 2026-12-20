@@ -1,0 +1,7 @@
+Rez SFX desktop package
+
+The program uses the dependencies installed from the release's package-lock.json in the source repository. The original modules are included in node_modules. Each package's metadata identifies its authors and version. Refer to the licenses inside those modules and to the files in bundle-licenses for the WASM Audio Decoders project and Xiph.org libraries.
+
+This package uses codec-parser, licensed under the GNU Lesser General Public License v3 or later. The unmodified, replaceable library and its JavaScript sources are included at node_modules/codec-parser. See its LICENSE and bundle-licenses/GPL-3.0.txt. The library may be modified or replaced, and the combined work may be reverse engineered for debugging those modifications. Repack the directory to use a compatible replacement.
+
+Audio has separate terms. See SOURCES.md and the notices inside packs/. The credit file created by each export supplies the relevant source, creator and license details.
