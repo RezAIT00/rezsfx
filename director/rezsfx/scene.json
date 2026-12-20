@@ -30,6 +30,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -52,6 +53,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -74,6 +76,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -96,9 +99,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "openDoor": {
       "minGapMs": 265,
@@ -139,6 +145,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -172,6 +179,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -205,6 +213,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -238,9 +247,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "step": {
       "minGapMs": 95,
@@ -270,6 +282,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -292,6 +305,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -314,6 +328,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -336,9 +351,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "pullChair": {
       "minGapMs": 80,
@@ -379,6 +397,7 @@
             }
           ],
           "trimDb": -0.728,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -412,6 +431,7 @@
             }
           ],
           "trimDb": -0.728,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -445,6 +465,7 @@
             }
           ],
           "trimDb": -0.728,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -478,9 +499,12 @@
             }
           ],
           "trimDb": -0.728,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "payCoin": {
       "minGapMs": 80,
@@ -510,9 +534,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "laugh": {
       "minGapMs": 300,
@@ -542,6 +569,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -564,9 +592,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "pourAle": {
       "minGapMs": 80,
@@ -596,9 +627,12 @@
             }
           ],
           "trimDb": -3.853,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "setTankard": {
       "minGapMs": 70,
@@ -639,6 +673,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -672,6 +707,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -705,6 +741,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -738,9 +775,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "closeDoor": {
       "minGapMs": 170,
@@ -781,6 +821,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -814,6 +855,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -847,6 +889,7 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         },
         {
@@ -880,9 +923,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "effect",
+      "onlyOn": false
     },
     "roomTone": {
       "minGapMs": 700,
@@ -912,9 +958,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 16800
         }
-      ]
+      ],
+      "role": "bed",
+      "onlyOn": false
     },
     "hearth": {
       "minGapMs": 0,
@@ -944,9 +993,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "bed",
+      "onlyOn": false
     },
     "rain": {
       "minGapMs": 0,
@@ -976,9 +1028,12 @@
             }
           ],
           "trimDb": 0,
+          "balanceDb": 0,
           "crossfadeFrames": 0
         }
-      ]
+      ],
+      "role": "bed",
+      "onlyOn": false
     }
   },
   "plan": {
@@ -991,6 +1046,7 @@
         "name": "door:knock",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -2,
         "voices": 3,
         "minGapMs": 75,
@@ -1043,6 +1099,7 @@
         "name": "openDoor",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -2,
         "voices": 3,
         "minGapMs": 265,
@@ -1130,6 +1187,7 @@
         "name": "step",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -4,
         "voices": 4,
         "minGapMs": 95,
@@ -1182,6 +1240,7 @@
         "name": "pullChair",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -3,
         "voices": 3,
         "minGapMs": 80,
@@ -1249,6 +1308,7 @@
         "name": "payCoin",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -4,
         "voices": 2,
         "minGapMs": 80,
@@ -1274,6 +1334,7 @@
         "name": "laugh",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -2,
         "voices": 1,
         "minGapMs": 300,
@@ -1308,6 +1369,7 @@
         "name": "pourAle",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -3,
         "voices": 3,
         "minGapMs": 80,
@@ -1333,6 +1395,7 @@
         "name": "setTankard",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -2,
         "voices": 3,
         "minGapMs": 70,
@@ -1430,6 +1493,7 @@
         "name": "closeDoor",
         "origin": "action",
         "loop": false,
+        "role": "effect",
         "gainDb": -2,
         "voices": 3,
         "minGapMs": 170,
@@ -1500,6 +1564,7 @@
         "name": "roomTone",
         "origin": "ambience",
         "loop": true,
+        "role": "bed",
         "gainDb": -15,
         "voices": 1,
         "minGapMs": 700,
@@ -1526,6 +1591,7 @@
         "name": "hearth",
         "origin": "ambience",
         "loop": true,
+        "role": "bed",
         "gainDb": -8,
         "voices": 1,
         "minGapMs": 0,
@@ -1552,6 +1618,7 @@
         "name": "rain",
         "origin": "ambience",
         "loop": true,
+        "role": "bed",
         "gainDb": -12,
         "voices": 1,
         "minGapMs": 0,
@@ -1575,6 +1642,7 @@
         ]
       }
     ],
+    "bankOnly": false,
     "hooks": [
       {
         "name": "door:knock",
