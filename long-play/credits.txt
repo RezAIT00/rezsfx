@@ -1,0 +1,294 @@
+REZ SFX    /    TRANSPORT     +     LONG PLAY
+https://github.com/RezAIT00/rezsfx/tree/v1.1.0
+
+193 catalog clips, 312 placements. Individual clips are CC0 1.0.
+Original sample edits, timing, gain, speed and pan are listed in the scores and catalog.
+The audition files are individual edited takes. Each uses its longest placement with neutral level and balance.
+FSD50K compilation by Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra (CC BY 4.0).
+https://doi.org/10.5281/zenodo.4060432
+https://creativecommons.org/publicdomain/zero/1.0/
+
+field-computer-tower-fan-front-329546 | Computer Tower Fan Front | ivolipa | CC0-1.0 | https://freesound.org/s/329546/
+orbit-rain | Rain on a window · interior | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-light-rain-with-distant-thunder-402547 | Light rain with distant thunder | DrMaysta | CC0-1.0 | https://freesound.org/s/402547/
+field-camera-button-depress-near-406618 | Camera Button Depress Near | _stubb | CC0-1.0 | https://freesound.org/s/406618/
+field-wood-knock-369710 | Wood Knock | Mrguff | CC0-1.0 | https://freesound.org/s/369710/
+field-typewriter-button-sliding-433597 | Typewriter button sliding | mincedbeats | CC0-1.0 | https://freesound.org/s/433597/
+field-fan-on-235609 | Fan on | vmgraw | CC0-1.0 | https://freesound.org/s/235609/
+orbit-reactor | Reactor room idle drone | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-clock-430625 | Clock | Juandamb | CC0-1.0 | https://freesound.org/s/430625/
+orbit-deck-5 | Boot on a metal deck · step 5 | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-deck-3 | Boot on a metal deck · step 3 | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-deck-2 | Boot on a metal deck · step 2 | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-deck-1 | Boot on a metal deck · step 1 | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-thunder-crack-347854 | Thunder crack | cognito perceptu | CC0-1.0 | https://freesound.org/s/347854/
+orbit-deck-4 | Boot on a metal deck · step 4 | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-thunder-echo-35386 | Thunder echo | UncleSigmund | CC0-1.0 | https://freesound.org/s/35386/
+orbit-airlock-open | Airlock door opening | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-cockpit | Spaceship cockpit ambience | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-fan-3-352805 | Fan 3 | bigmanjoe | CC0-1.0 | https://freesound.org/s/352805/
+orbit-select | Tactile UI click | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-siren-short-117121 | Siren short | UncleSigmund | CC0-1.0 | https://freesound.org/s/117121/
+orbit-ok | UI confirm · accepted | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-2x-clock-tick-372883 | 2X Clock Tick | morganpurkis | CC0-1.0 | https://freesound.org/s/372883/
+field-ship-horn-very-close-420716 | Ship horn very close | tierrafilm@gmail.com | CC0-1.0 | https://freesound.org/s/420716/
+field-rain-on-window-236292 | Rain on window | mffm | CC0-1.0 | https://freesound.org/s/236292/
+orbit-launch | Spaceship launch and ascent | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-freighter | Heavy freighter flyby | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-flyby | Spaceship flyby · interceptor | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-thunder-inside-the-house-434155 | Thunder inside the house | FoxZine | CC0-1.0 | https://freesound.org/s/434155/
+game-accessory-keys-rattle-03 | Keys Rattle 03 | Vehicle | CC0-1.0 | https://opengameart.org/content/fantasy-accessory-sfx-library
+orbit-trailer | Cinematic boom · steel and thunder | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+game-accessory-vials-glass-rattle-04 | Vials Glass Rattle 04 | Vehicle | CC0-1.0 | https://opengameart.org/content/fantasy-accessory-sfx-library
+orbit-thruster | Spaceship engine · thruster loop | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+game-accessory-keys-rattle-01 | Keys Rattle 01 | Vehicle | CC0-1.0 | https://opengameart.org/content/fantasy-accessory-sfx-library
+game-accessory-vials-glass-rattle-05 | Vials Glass Rattle 05 | Vehicle | CC0-1.0 | https://opengameart.org/content/fantasy-accessory-sfx-library
+game-kenney-rpg-metal-click | Metal Click | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+field-waves-medium-strength-st-ives-cornwall-england-321737 | Waves Medium Strength St Ives Cornwall England | Skjor1 | CC0-1.0 | https://freesound.org/s/321737/
+field-ocean-and-fog-horn-128093 | Ocean and Fog Horn | shepardr | CC0-1.0 | https://freesound.org/s/128093/
+field-sea-gulls-166703 | Sea gulls | Snapper4298 | CC0-1.0 | https://freesound.org/s/166703/
+field-furious-sea-waves-hit-coast-s-rocks-222468 | Furious sea waves hit coast's rocks | theodoros_mix | CC0-1.0 | https://freesound.org/s/222468/
+field-foghorn-371290 | Foghorn | mlppeace | CC0-1.0 | https://freesound.org/s/371290/
+field-wings-240476 | Wings | Godowan | CC0-1.0 | https://freesound.org/s/240476/
+field-seagull-trill-and-whine-75195 | Seagull trill and whine | nigelcoop | CC0-1.0 | https://freesound.org/s/75195/
+field-wings2-240469 | Wings2 | Godowan | CC0-1.0 | https://freesound.org/s/240469/
+field-waves-001-363118 | Waves 001 | FractalStudios | CC0-1.0 | https://freesound.org/s/363118/
+field-water-splashing-near-406237 | Water splashing near | _stubb | CC0-1.0 | https://freesound.org/s/406237/
+game-kenney-rpg-creak-1 | Creak 1 | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+game-equipment-quiver-leather-squeeze-01 | Quiver Leather Squeeze 01 | Vehicle | CC0-1.0 | https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx
+field-wind-arctic-storm-breeze-021-407029 | Wind Arctic Storm Breeze 021 | erothebest | CC0-1.0 | https://freesound.org/s/407029/
+field-water-splash-small-390005 | Water splash small | morganveilleux | CC0-1.0 | https://freesound.org/s/390005/
+cut-chain-2 | Chain dropping · 2 | satanicupsman | CC0-1.0 | https://freesound.org/s/147589/
+cut-knock-1 | Knock on wood · 1 | Sejebel | CC0-1.0 | https://freesound.org/s/395282/
+cut-chain-6 | Chain dropping · 6 | satanicupsman | CC0-1.0 | https://freesound.org/s/147589/
+game-kenney-rpg-creak-3 | Creak 3 | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+game-kenney-rpg-cloth-3 | Cloth 3 | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+field-ship-bell-single-ring-353233 | Ship Bell Single Ring | Sojan | CC0-1.0 | https://freesound.org/s/353233/
+field-lobster-boat-starting-and-stopping-398416 | Lobster Boat Starting and Stopping | bone666138 | CC0-1.0 | https://freesound.org/s/398416/
+field-wind-1-386574 | Wind 1 | ShaneF91 | CC0-1.0 | https://freesound.org/s/386574/
+field-seagulls-370191 | Seagulls | EmilySherlock | CC0-1.0 | https://freesound.org/s/370191/
+field-ocean-waves-123816 | Ocean waves | LyricMuse | CC0-1.0 | https://freesound.org/s/123816/
+field-ship-hooter-twice-394221 | Ship hooter twice | mikewest | CC0-1.0 | https://freesound.org/s/394221/
+field-hilarie-sound-of-waves-splashing-against-the-boat-as-it-moves-through-224011 | Hilarie sound of waves splashing against the boat as it moves through | soundatADM | CC0-1.0 | https://freesound.org/s/224011/
+field-diesel-engine-1-328615 | Diesel engine 1 | Sandermotions | CC0-1.0 | https://freesound.org/s/328615/
+field-waves-and-rocks-391974 | Waves and rocks | brentsimpson | CC0-1.0 | https://freesound.org/s/391974/
+field-water-splash-emptying-a-bucket-415668 | Water splash emptying a bucket | wormer2 | CC0-1.0 | https://freesound.org/s/415668/
+cut-leather-3 | Leather boot on wood · 3 | monte32 | CC0-1.0 | https://freesound.org/s/405112/
+cut-splash-3 | Water splash · 3 | alegemaate | CC0-1.0 | https://freesound.org/s/364701/
+field-gull-73497 | Gull | nigelcoop | CC0-1.0 | https://freesound.org/s/73497/
+field-beating-wings-of-a-pigeon-153277 | Beating wings of a pigeon | gerardcatala | CC0-1.0 | https://freesound.org/s/153277/
+field-wind-low-short-104078 | Wind Low Short | RutgerMuller | CC0-1.0 | https://freesound.org/s/104078/
+game-kenney-rpg-cloth-2 | Cloth 2 | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+field-generator-406110 | Generator | Yin_Yang_Jake007 | CC0-1.0 | https://freesound.org/s/406110/
+field-ocean-crete-404684 | Ocean crete | johnderekbishop | CC0-1.0 | https://freesound.org/s/404684/
+field-bike-gear-shift-267910 | Bike gear shift | ChemiCatz | CC0-1.0 | https://freesound.org/s/267910/
+field-plane-prop-spin-182786 | Plane Prop Spin | wellalbee1 | CC0-1.0 | https://freesound.org/s/182786/
+field-fog-horn-316977 | Fog horn | 1UpArcade | CC0-1.0 | https://freesound.org/s/316977/
+field-sea-2-416226 | Sea 2 | dennislynch | CC0-1.0 | https://freesound.org/s/416226/
+cut-splash-1 | Water splash · 1 | alegemaate | CC0-1.0 | https://freesound.org/s/364701/
+field-office-air-con-unit-wind-136251 | Office Air Con unit Wind | JaimeLopes | CC0-1.0 | https://freesound.org/s/136251/
+field-coin-spinning-on-ceramic-plate-362760 | Coin spinning on ceramic plate | tec studios | CC0-1.0 | https://freesound.org/s/362760/
+field-coin-drop-346168 | Coin drop | VSokorelos | CC0-1.0 | https://freesound.org/s/346168/
+field-coffee-machine-returning-coins-186356 | Coffee machine returning coins | estupe | CC0-1.0 | https://freesound.org/s/186356/
+game-kenney-rpg-metal-latch | Metal Latch | Kenney | CC0-1.0 | https://opengameart.org/content/50-rpg-sound-effects
+field-noisy-ventilation-fan-118767 | Noisy ventilation fan | thedapperdan | CC0-1.0 | https://freesound.org/s/118767/
+field-typewriter-scrolling-424902 | Typewriter scrolling | keus92 | CC0-1.0 | https://freesound.org/s/424902/
+game-kenney-ui-switch-28 | Switch 28 | Kenney | CC0-1.0 | https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+field-typewriter-bell-318687 | Typewriter bell | ramsamba | CC0-1.0 | https://freesound.org/s/318687/
+game-kenney-impact-impact-metal-heavy-002 | Impact Metal Heavy 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-casino-dice-throw-2 | Dice Throw 2 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+game-kenney-impact-impact-glass-medium-001 | Impact Glass Medium 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-workshop-workshop-ratchet-1 | Workshop Ratchet 1 | bart | CC0-1.0 | https://opengameart.org/content/68-workshop-sounds
+game-hardware-metal-spring-01 | Metal Spring 01 | rubberduck | CC0-1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+game-kenney-ui-switch-26 | Switch 26 | Kenney | CC0-1.0 | https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+field-air-conditioner-idling-119067 | Air conditioner idling | domrodrig | CC0-1.0 | https://freesound.org/s/119067/
+game-hardware-metal-spring-02 | Metal Spring 02 | rubberduck | CC0-1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+game-props-spring-02 | Spring 02 | rubberduck | CC0-1.0 | https://opengameart.org/content/100-cc0-sfx
+game-kenney-impact-impact-wood-heavy-001 | Impact Wood Heavy 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-medium-001 | Impact Metal Medium 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-loops-rolling | Rolling | rubberduck | CC0-1.0 | https://opengameart.org/content/30-cc0-sfx-loops
+field-toy-car-rolling-in-420402 | Toy car rolling in | domestophonics | CC0-1.0 | https://freesound.org/s/420402/
+game-kenney-impact-impact-metal-medium-000 | Impact Metal Medium 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-casino-chips-collide-3 | Chips Collide 3 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+game-kenney-casino-chip-lay-1 | Chip Lay 1 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+field-typewriter-ding-near-406243 | Typewriter ding near | _stubb | CC0-1.0 | https://freesound.org/s/406243/
+game-kenney-impact-impact-glass-light-000 | Impact Glass Light 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-casino-chips-collide-1 | Chips Collide 1 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+game-kenney-impact-impact-glass-light-002 | Impact Glass Light 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+cut-rubber-1 | Wet rubber footstep · 1 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+game-kenney-impact-impact-glass-heavy-000 | Impact Glass Heavy 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-glass-light-003 | Impact Glass Light 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-medium-000 | Impact Wood Medium 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-light-000 | Impact Metal Light 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-casino-chip-lay-2 | Chip Lay 2 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+cut-rubber-2 | Wet rubber footstep · 2 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+cut-rubber-3 | Wet rubber footstep · 3 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+game-kenney-impact-impact-metal-heavy-001 | Impact Metal Heavy 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-ui-switch-7 | Switch 7 | Kenney | CC0-1.0 | https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+game-kenney-impact-impact-wood-medium-001 | Impact Wood Medium 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-light-001 | Impact Metal Light 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+cut-rubber-4 | Wet rubber footstep · 4 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+cut-rubber-5 | Wet rubber footstep · 5 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+game-kenney-impact-impact-glass-heavy-001 | Impact Glass Heavy 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-glass-heavy-002 | Impact Glass Heavy 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-medium-002 | Impact Wood Medium 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-light-002 | Impact Metal Light 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-heavy-004 | Impact Wood Heavy 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-glass-heavy-003 | Impact Glass Heavy 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-glass-heavy-004 | Impact Glass Heavy 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-medium-003 | Impact Wood Medium 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-light-003 | Impact Metal Light 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-heavy-002 | Impact Wood Heavy 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+cut-rubber-6 | Wet rubber footstep · 6 | j1987 | CC0-1.0 | https://freesound.org/s/335760/
+game-kenney-impact-impact-metal-medium-002 | Impact Metal Medium 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-heavy-000 | Impact Wood Heavy 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-wood-medium-004 | Impact Wood Medium 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-light-004 | Impact Metal Light 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-medium-003 | Impact Metal Medium 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-impact-impact-metal-medium-004 | Impact Metal Medium 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+field-restaurant-bell-394625 | Restaurant bell | Diego25 | CC0-1.0 | https://freesound.org/s/394625/
+game-kenney-ui-switch-1 | Switch 1 | Kenney | CC0-1.0 | https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+field-microwave-bell-210308 | Microwave bell | Soundscape_Leuphana | CC0-1.0 | https://freesound.org/s/210308/
+field-vintage-coin-sorting-machine-201895 | Vintage Coin Sorting Machine | Gutek | CC0-1.0 | https://freesound.org/s/201895/
+game-kenney-casino-dice-throw-1 | Dice Throw 1 | Kenney | CC0-1.0 | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+game-kenney-impact-impact-tin-medium-000 | Impact Tin Medium 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-ui-switch-21 | Switch 21 | Kenney | CC0-1.0 | https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+field-typewriter-bell-433596 | Typewriter BELL | mincedbeats | CC0-1.0 | https://freesound.org/s/433596/
+game-kenney-scifi-space-engine-large-003 | Space Engine Large 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-hail-on-roof-232288 | Hail on roof | zaem | CC0-1.0 | https://freesound.org/s/232288/
+motion-glassy-reverse-sweep | Glassy Reverse Sweep | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/glassy-reverse-sweep
+game-kenney-scifi-thruster-fire-004 | Thruster Fire 004 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-jet-overhead-352134 | Jet overhead | rachaelbuchanan | CC0-1.0 | https://freesound.org/s/352134/
+field-thunder-at-close-range-354023 | Thunder at close range | stondi | CC0-1.0 | https://freesound.org/s/354023/
+motion-metal-skimmer-whoosh | Metal Skimmer Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/metal-skimmer-whoosh
+motion-fast-metal-whoosh | Fast Metal Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/fast-metal-whoosh
+game-kenney-scifi-space-engine-small-002 | Space Engine Small 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-space-swoosh | Space Swoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/space-swoosh
+field-jet-takeoff-219466 | Jet takeoff | bigpickle51 | CC0-1.0 | https://freesound.org/s/219466/
+motion-sci-fi-glitch-blip | Sci-Fi Glitch Blip | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/sci-fi-glitch-blip
+game-kenney-scifi-thruster-fire-000 | Thruster Fire 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-compressed-air-whoosh | Compressed Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/compressed-air-whoosh
+orbit-laser-pulse | Laser shot · pulse | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-whizz | Bullet whizz past the ear | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-laser-bolt | Laser shot · bolt | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-welding-electric-sparks-396240 | Welding Electric Sparks | weaveofkev | CC0-1.0 | https://freesound.org/s/396240/
+orbit-parry | Sword parry · steel blades | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-shield-up | Shield recharge | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-laser-spark | Laser shot · spark | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+orbit-shield-hit | Deflector shield hit | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-train-air-brake-388565 | Train Air Brake | totalcult | CC0-1.0 | https://freesound.org/s/388565/
+orbit-boost | Maneuvering thruster burst | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-jet-fly-by-401255 | Jet Fly By | DRFX | CC0-1.0 | https://freesound.org/s/401255/
+motion-air-whoosh | Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/air-whoosh
+game-kenney-scifi-space-engine-small-001 | Space Engine Small 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-thunderstorms-in-japan-399870 | Thunderstorms in japan | NineGates | CC0-1.0 | https://freesound.org/s/399870/
+game-kenney-scifi-space-engine-large-001 | Space Engine Large 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+orbit-plasma | Plasma cannon | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+motion-quick-air-whoosh | Quick Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/quick-air-whoosh
+orbit-railgun | Railgun · charged projectile | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+game-kenney-scifi-explosion-crunch-002 | Explosion Crunch 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+orbit-asteroid | Asteroid collision · hull damage | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+motion-digital-zap | Digital Zap | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/digital-zap
+field-wind-phonelines2-135780 | Wind phonelines2 | echobones | CC0-1.0 | https://freesound.org/s/135780/
+orbit-breach | Spaceship explosion · hull breach | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-explosion-with-debris-367622 | Explosion with Debris | FxKid2 | CC0-1.0 | https://freesound.org/s/367622/
+game-kenney-scifi-explosion-crunch-001 | Explosion Crunch 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-explosive-impact-whoosh | Explosive Impact Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/explosive-impact-whoosh
+field-thunder-clap-240228 | Thunder clap | the_yura | CC0-1.0 | https://freesound.org/s/240228/
+game-kenney-scifi-space-engine-000 | Space Engine 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-reverse-impact-riser | High Reverse Impact Riser | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/high-reverse-impact-riser
+orbit-jump | Hyperspace jump | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-thunder-roll-96080 | Thunder roll | higginsdj | CC0-1.0 | https://freesound.org/s/96080/
+orbit-drop | Deep bass drop | Rez SFX | CC0-1.0 | https://github.com/RezAIT00/rezsfx/tree/main/packs/orbit
+field-typewriter-button-slide-2a-433598 | Typewriter Button SLIDE 2A | mincedbeats | CC0-1.0 | https://freesound.org/s/433598/
+
+Source layers within Orbit effects
+field-rain-on-window-236292 | Rain on window | mffm | CC0-1.0 | https://freesound.org/s/236292/
+field-gentle-rain-on-concrete-119500 | Gentle rain on concrete | ingudios | CC0-1.0 | https://freesound.org/s/119500/
+field-rain-indoor-cabin-232731 | Rain Indoor Cabin | PhilllChabbb | CC0-1.0 | https://freesound.org/s/232731/
+field-air-conditioner-idling-119067 | Air conditioner idling | domrodrig | CC0-1.0 | https://freesound.org/s/119067/
+game-kenney-scifi-space-engine-low-003 | Space Engine Low 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-space-engine-large-002 | Space Engine Large 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-force-field-002 | Force Field 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-footsteps-metallic-muffled-louder-50724 | Footsteps Metallic Muffled Louder | RutgerMuller | CC0-1.0 | https://freesound.org/s/50724/
+game-metal-steps-concrete-metal-steps-05 | Concrete Metal Steps 05 | Thimras | CC0-1.0 | https://opengameart.org/content/metal-footsteps-on-concrete
+game-kenney-impact-footstep-concrete-004 | Footstep Concrete 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-rpg-inventory-chainmail-1 | Inventory Chainmail 1 | artisticdude | CC0-1.0 | https://opengameart.org/content/rpg-sound-pack
+game-metal-steps-concrete-metal-steps-03 | Concrete Metal Steps 03 | Thimras | CC0-1.0 | https://opengameart.org/content/metal-footsteps-on-concrete
+game-kenney-impact-footstep-concrete-002 | Footstep Concrete 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-metal-steps-concrete-metal-steps-02 | Concrete Metal Steps 02 | Thimras | CC0-1.0 | https://opengameart.org/content/metal-footsteps-on-concrete
+game-kenney-impact-footstep-concrete-001 | Footstep Concrete 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-metal-steps-concrete-metal-steps-01 | Concrete Metal Steps 01 | Thimras | CC0-1.0 | https://opengameart.org/content/metal-footsteps-on-concrete
+game-kenney-impact-footstep-concrete-000 | Footstep Concrete 000 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-metal-steps-concrete-metal-steps-04 | Concrete Metal Steps 04 | Thimras | CC0-1.0 | https://opengameart.org/content/metal-footsteps-on-concrete
+game-kenney-impact-footstep-concrete-003 | Footstep Concrete 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+field-truck-door-open-and-close-361823 | Truck Door Open and Close | josepharaoh99 | CC0-1.0 | https://freesound.org/s/361823/
+field-depressurization-of-the-brakes-of-a-train-140036 | Depressurization of the brakes of a train | Oscar de Ávila | CC0-1.0 | https://freesound.org/s/140036/
+field-elevator-door-opening-257906 | Elevator door opening | Yoyodaman234 | CC0-1.0 | https://freesound.org/s/257906/
+game-kenney-scifi-door-open-000 | Door Open 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-car-door-slam-424031 | Car Door Slam | mandymatz | CC0-1.0 | https://freesound.org/s/424031/
+field-typewriter-button-sliding-433597 | Typewriter button sliding | mincedbeats | CC0-1.0 | https://freesound.org/s/433597/
+field-office-air-con-unit-wind-136251 | Office Air Con unit Wind | JaimeLopes | CC0-1.0 | https://freesound.org/s/136251/
+field-inside-a-cessna-414-airplane-325845 | Inside a Cessna 414 airplane | Daveshu88 | CC0-1.0 | https://freesound.org/s/325845/
+game-kenney-scifi-computer-noise-002 | Computer Noise 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-space-engine-low-001 | Space Engine Low 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-sci-fi-glitch-blip | Sci-Fi Glitch Blip | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/sci-fi-glitch-blip
+field-mouse-click-333575 | Mouse click | Sillyslimeball | CC0-1.0 | https://freesound.org/s/333575/
+motion-menu-selection-click | Menu Selection Click | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/menu-selection-click
+motion-confirmation-1 | Confirmation 1 | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/confirmation-1
+field-train-air-brake-388565 | Train Air Brake | totalcult | CC0-1.0 | https://freesound.org/s/388565/
+game-kenney-scifi-space-engine-low-002 | Space Engine Low 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-close-fireball-explosion-with-rolling-echo-251759 | Close fireball explosion with rolling echo | misosound | CC0-1.0 | https://freesound.org/s/251759/
+field-jet-takeoff-219466 | Jet takeoff | bigpickle51 | CC0-1.0 | https://freesound.org/s/219466/
+game-kenney-scifi-thruster-fire-002 | Thruster Fire 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-ascending-space-sweep | Ascending Space Sweep | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/ascending-space-sweep
+game-kenney-scifi-space-engine-large-001 | Space Engine Large 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-thunder-rumble-234736 | Thunder rumble | FenrirFangs | CC0-1.0 | https://freesound.org/s/234736/
+motion-sliding-trailer-whoosh | Sliding Trailer Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/sliding-trailer-whoosh
+field-jet-overhead-352134 | Jet overhead | rachaelbuchanan | CC0-1.0 | https://freesound.org/s/352134/
+game-kenney-scifi-space-engine-small-002 | Space Engine Small 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-air-whoosh | Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/air-whoosh
+motion-muffled-sub-drop | Muffled Sub Drop | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/muffled-sub-drop
+motion-distant-bass-boom | Distant Bass Boom | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/distant-bass-boom
+field-sharp-explosion-weird-natural-reverb-336009 | Sharp Explosion Weird Natural reverb | Rudmer_Rotteveel | CC0-1.0 | https://freesound.org/s/336009/
+field-train-door-146209 | Train door | Ferdinger | CC0-1.0 | https://freesound.org/s/146209/
+game-kenney-scifi-thruster-fire-001 | Thruster Fire 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-space-engine-large-000 | Space Engine Large 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-laser-small-000 | Laser Small 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-impact-impact-metal-medium-003 | Impact Metal Medium 003 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-scifi-impact-metal-001 | Impact Metal 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-quick-air-whoosh | Quick Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/quick-air-whoosh
+field-swosh-sword-swing-59992 | Swosh Sword Swing | qubodup | CC0-1.0 | https://freesound.org/s/59992/
+motion-high-cello-bow-swoosh | High Cello Bow Swoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/high-cello-bow-swoosh
+field-indoor-handgun-blank-344142 | Indoor handgun blank | Brokenphono | CC0-1.0 | https://freesound.org/s/344142/
+game-kenney-scifi-laser-small-002 | Laser Small 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-impact-impact-metal-medium-001 | Impact Metal Medium 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-scifi-impact-metal-003 | Impact Metal 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-sword-clash-326800 | Sword clash | JohnBuhr | CC0-1.0 | https://freesound.org/s/326800/
+game-kenney-impact-impact-metal-heavy-001 | Impact Metal Heavy 001 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+field-drawing-a-sword-394338 | Drawing a sword | Denys | CC0-1.0 | https://freesound.org/s/394338/
+game-kenney-impact-impact-punch-heavy-002 | Impact Punch Heavy 002 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+motion-glassy-reverse-sweep | Glassy Reverse Sweep | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/glassy-reverse-sweep
+game-shield-space-shield-sounds-4 | Space Shield Sounds 4 | bart | CC0-1.0 | https://opengameart.org/content/space-ship-shield-sounds
+game-kenney-scifi-force-field-003 | Force Field 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-laser-small-004 | Laser Small 004 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-impact-impact-metal-medium-004 | Impact Metal Medium 004 | Kenney | CC0-1.0 | https://kenney.nl/assets/impact-sounds
+game-kenney-scifi-impact-metal-002 | Impact Metal 002 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-shield-space-shield-sounds-8 | Space Shield Sounds 8 | bart | CC0-1.0 | https://opengameart.org/content/space-ship-shield-sounds
+motion-deep-bass-thump | Deep Bass Thump | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/deep-bass-thump
+game-kenney-scifi-thruster-fire-003 | Thruster Fire 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-compressed-air-whoosh | Compressed Air Whoosh | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/compressed-air-whoosh
+game-kenney-scifi-laser-large-001 | Laser Large 001 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-force-field-000 | Force Field 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-reverse-impact-riser | High Reverse Impact Riser | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/high-reverse-impact-riser
+field-rifle-fired-at-an-indoor-range-231245 | Rifle fired at an indoor range | AugustSandberg | CC0-1.0 | https://freesound.org/s/231245/
+game-kenney-scifi-laser-large-003 | Laser Large 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+motion-metallic-riser-hit | Metallic Riser Hit | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/metallic-riser-hit
+game-kenney-scifi-impact-metal-000 | Impact Metal 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-explosion-crunch-003 | Explosion Crunch 003 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-concrete-and-glass-breaking-in-dumpster-321143 | Concrete and glass breaking in dumpster | rodincoil | CC0-1.0 | https://freesound.org/s/321143/
+game-kenney-scifi-explosion-crunch-004 | Explosion Crunch 004 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+game-kenney-scifi-low-frequency-explosion-000 | Low Frequency Explosion 000 | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds
+field-breaking-a-glass-bottle-212698 | Breaking a glass bottle | dasebr | CC0-1.0 | https://freesound.org/s/212698/
+game-warp-warp-engine-engage-0 | Warp Engine Engage 0 | bart | CC0-1.0 | https://opengameart.org/content/warp-engine-engage-sound
+motion-cinematic-braam | Fast Cinematic Braam Hit | Soundza / SoundKit contributors | CC0-1.0 | https://soundza.com/sound/fast-cinematic-braam-hit
