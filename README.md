@@ -6,7 +6,9 @@
 
 ## Try it in a project
 
-With Node.js 20 or newer, run this in your project directory.
+Drag a [spaceship](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-spaceship.zip), [footsteps](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-footsteps.zip) or [impacts](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-kit-impacts.zip) kit into your project after extracting the ZIP. [All 36 WAV kits](docs/KITS.md) are available individually.
+
+To do the same thing from a terminal with Node.js 20 or newer, run this in your project directory.
 
 ```sh
 npx --yes https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.tgz kit spaceship
@@ -34,8 +36,9 @@ Open the HTML path printed by `browse`. Play a clip, inspect its waveform, find 
 | What you want | How to start |
 | --- | --- |
 | Audition clips without installing anything | Download [rezsfx.html](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html) and open it in a modern browser. Playback uses the network. |
+| A reusable agent skill | Extract [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-skill.zip) into a compatible skills directory. The [skill](skills/rezsfx/SKILL.md) supports both MCP and the CLI. |
 | An MCP extension | Open [rezsfx.mcpb](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.mcpb) in a compatible desktop host and choose a project folder. [Manual setup](docs/MCP.md) works with stdio clients. |
-| Every audio file and a browser, offline | Extract [rezsfx-library.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip) and open `index.html`. Keep `packs/` beside the page. |
+| Every audio file and a browser, offline | Extract [rezsfx-library.zip](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-library.zip) and open `index.html`. Keep `packs/` and `kits/` beside the page. All WAV kits are included. |
 | The CLI, Node API and MCP server with all audio installed | Run `npm install -g https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx-offline.tgz`. Install dependencies once, then work offline. |
 | The editable repository | Clone this repo, run `npm ci --ignore-scripts` and use `node bin/rezsfx.mjs kits`. The audio is in Git. No LFS setup is needed. |
 
@@ -49,7 +52,7 @@ Start with [MCP setup](docs/MCP.md) and the [agent guide](AGENT_GUIDE.md). The n
 
 ## 36 kits and 406 events
 
-All kits use CC0 sounds. Run `rezsfx kits` for sizes or `rezsfx kits trail` for the exact takes behind each event.
+[Download any kit and see its events](docs/KITS.md). All kits use CC0 sounds. Run `rezsfx kits` for sizes or `rezsfx kits trail` for the exact takes behind each event.
 
 | Scene | Kit IDs |
 | --- | --- |

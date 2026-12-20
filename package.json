@@ -1,6 +1,6 @@
 {
   "name": "rezsfx",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search, audition and export sound effects and game audio kits with a CLI, Node.js API and MCP server",
   "repository": {
     "type": "git",
@@ -44,6 +44,7 @@
     "tools/game/sources.json",
     "tools/sport-sources.json",
     "examples/**",
+    "skills/rezsfx/**",
     "docs/**",
     "!**/{build,tmp,temp,test,tests,node_modules}/**",
     "!**/{.env*,.npmrc,*.key,*.pem,credentials*,*.tmp,*.log}"
@@ -52,6 +53,7 @@
     "build": "node foley.mjs build",
     "check": "node foley.mjs check",
     "test": "node --test",
+    "test:browser": "node tools/browser-smoke.mjs",
     "verify": "node bin/rezsfx.mjs verify",
     "pack:light": "node tools/package.mjs --light",
     "pack:desktop": "node tools/package.mjs --desktop",
@@ -62,5 +64,8 @@
     "@modelcontextprotocol/sdk": "^1.32.3",
     "@wasm-audio-decoders/ogg-vorbis": "^0.1.20",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
   }
 }

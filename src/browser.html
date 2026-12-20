@@ -98,6 +98,9 @@ dialog{background:var(--bg);color:var(--ink);border:0;border-radius:13px;padding
 dialog::backdrop{background:#17191277}dialog h2{margin:0;letter-spacing:-.9px}
 dialog p{margin:13px 0;color:#555e54}
 dialog a{text-decoration:underline;display:inline;padding:0}
+dialog a.action{display:inline-flex;text-decoration:none;padding:5px 10px}
+dialog .actions{gap:8px;flex-wrap:wrap}
+dialog .file{user-select:all}
 pre{padding:14px;border:1px solid var(--line);background:var(--faint);border-radius:6px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
 dialog .top{justify-content:space-between}
 #favTools{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
@@ -160,7 +163,7 @@ dialog .top{justify-content:space-between}
     <button id="reset" hidden>Clear</button>
     <div class="page"><button class="border" id="surprise"><span data-icon="shuffle"></span>Surprise me</button></div>
    </div>
-   <div id="favTools" hidden><button class="border" id="command">Copy export command</button><button class="border" id="creditFile">Save credits</button></div>
+   <div id="favTools" hidden><a class="solid" id="kitZip" target="_blank" rel="noopener" hidden>Download WAV kit</a><button id="kitFolder" class="solid" hidden>Show WAV folder</button><button class="border" id="command">Copy export command</button><button class="border" id="creditFile">Save credits</button></div>
    <div class="filters">
     <select id="category" aria-label="Category"></select>
     <select id="pack" aria-label="Sound pack"><option value="">All packs</option></select>
@@ -190,7 +193,7 @@ dialog .top{justify-content:space-between}
   <button id="near" aria-label="Find similar sounds" data-icon="audio-waveform"></button>
   <button id="credit" aria-label="Copy credit" data-icon="badge-info"></button>
   <button id="star" aria-label="Favorite" data-icon="heart"></button>
-  <a id="get" aria-label="Download sound" data-icon="download"></a>
+  <button id="get" aria-label="Download sound" data-icon="download"></button>
  </div>
 </footer>
 <div role="status" id="message" hidden></div>
@@ -248,17 +251,43 @@ function saveBlob(blob,name) {
 function saveCredits(sounds){
  saveBlob(new Blob([creditsFor(sounds)],{type:'text/plain'}),'rezsfx-credits.txt');
 }
+const isLocal=s=>new URL(s.src,document.baseURI).protocol==='file:';
+function pathLabel(url) {
+ const path=decodeURIComponent(url.pathname);
+ if(url.hostname)return '//'+url.hostname+path;
+ return path.replace(/^\/(?=[a-z]:\/)/i,'');
+}
+function showLocal(src,isFolder=false){
+ const url=new URL(src,document.baseURI);
+ const path=pathLabel(url);
+ showDialog(isFolder?'Kit folder':'Sound file');
+ const label=textNode('pre',path,'file');
+ const actions=textNode('div',null,'actions');
+ const copyPath=copyButton(path);copyPath.textContent='Copy path';
+ actions.append(copyPath);
+ const open=textNode('a',isFolder?'Open folder in new tab':'Open audio in new tab','action border');
+ open.href=url.href;open.target='_blank';open.rel='noopener';
+ actions.append(open);
+ const prompt=isFolder?'Drag this folder into your project. It contains the WAV files, event map and credits.':
+  'This sound is already on your device. Copy its path or open it in a new tab to save a separate copy.';
+ $('detail').append(textNode('p',prompt),label,actions);
+}
+function showCredit(s){
+ const credit=creditsFor([s]);
+ const copyCredit=copyButton(credit);copyCredit.textContent='Copy credit';
+ const save=textNode('button','Save credit','border');save.onclick=()=>saveCredits([s]);
+ $('detail').append(textNode('p',s.license==='CC-BY-4.0'?'Include the credit below when publishing your project.':'Source and license'),textNode('pre',credit),copyCredit,' ',save);
+}
 async function download(s) {
  const name=s.id+'.'+s.format;
+ // Chromium treats separate file:// documents as different origins. A
+ // download link may navigate away, losing the selection and credit notice.
+ if(isLocal(s)){showLocal(s.src);showCredit(s);return}
  if(s.license==='CC-BY-4.0'){
   showDialog('Credit this sound');
-  $('detail').append(textNode('p','Include the credit below when publishing your project.'),textNode('pre',creditsFor([s])),copyButton(creditsFor([s])));
-  const save=textNode('button','Save credit','border');save.onclick=()=>saveCredits([s]);$('detail').append(' ',save);
+  showCredit(s);
  }
  try {
-  if(s.src.startsWith('file:') || (location.protocol==='file:' && !s.src.startsWith('https:'))){
-   const a=textNode('a');a.download=name;a.href=s.src;a.click();
-  } else {
    const response=await fetch(s.src,{credentials:'omit'});
    if(!response.ok)throw Error();
    const payload=await response.arrayBuffer();
@@ -266,12 +295,14 @@ async function download(s) {
    const sha=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('');
    if(s.sha256!==sha)throw Error();
    saveBlob(new Blob([payload],{type:'audio/'+s.format}),name);
-  }
- } catch{toast('Could not verify the download. Use the CLI export command.')}
+ } catch{
+  const msg='Could not verify the download. Try again or use the CLI export command.';
+  if($('dialog').open)$('detail').append(textNode('p',msg));else toast(msg);
+ }
 }
 $('setup').onclick=()=>{
  showDialog('Use Rez SFX with AI');
- const url='https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.tgz';
+ const url=releaseBase+'rezsfx.tgz';
  const command='npx --yes '+url+' search "spaceship thruster"';
  const mcp=JSON.stringify({mcpServers:{rezsfx:{command:'npx',args:['--yes',url,'mcp','--output-root','/absolute/path/to/project']}}},null,2);
  $('detail').append(textNode('p','Search from a terminal with Node.js 20 or newer.'),textNode('pre',command),copyButton(command),textNode('p','For an MCP client, set your project directory and add the server below.'),textNode('pre',mcp),copyButton(mcp));
@@ -338,6 +369,11 @@ function update(){
  $('summary').textContent=reference?'Based on '+reference.title:kit?kit.title+'  ·  '+kit.events.length+' events':count(pages.length)+(pages.length===1?' sound':' sounds')+'  ·  '+count(countPacks)+(countPacks===1?' pack':' packs')+(online?'  ·  On demand':'  ·  Offline');
  $('favTools').hidden=(mode!=='saved'&&!kit)||!pages.length;
  $('command').textContent=kit?'Copy full kit command':'Copy export command';
+ const localKit=portable && location.protocol==='file:';
+ $('kitZip').hidden=!kit||localKit;
+ $('kitFolder').hidden=!kit||!localKit;
+ if(kit)$('kitZip').href=releaseBase+'rezsfx-kit-'+kit.id+'.zip';
+ $('creditFile').textContent=kit?'Save kit credits':'Save credits';
  $('surprise').disabled=!pages.length;
  $('reset').hidden=!filter&&!sort;
  render();
@@ -373,7 +409,8 @@ function render(){
   const license=textNode('span',s.license==='CC0-1.0'?'CC0':s.license==='CC-BY-4.0'?'CC BY 4.0':'PD','license');
   const controls=textNode('div',null,'actions');
   controls.append(control('heart','Add to favorites',()=>save(s)),control('copy','Copy ID',()=>copy(s.id,'Sound ID copied')));
-  const down=control('download','Download '+s.format.toUpperCase(),()=>download(s));
+  const local=isLocal(s);
+  const down=control(local?'files':'download',local?'Show file and credits':'Download '+s.format.toUpperCase(),()=>download(s));
   controls.append(down);
   row.append(b,meta,canvas,duration,license,controls);
   row.onclick=()=>play(s);
@@ -422,6 +459,10 @@ function tick(){
 }
 function load(s) {
  active=byId.get(s.id);audio.src=active.src;
+ const local=isLocal(active);
+ iconsFor($('get'),local?'files':'download');
+ $('get').title=local?'Show file and credits':'Download sound';
+ $('get').setAttribute('aria-label',$('get').title);
  $('current').textContent=active.title;$('current').title=active.id;
  const a=textNode('a',active.creator+' ↗');a.target='_blank';a.rel='noopener';a.href=active.url;
  $('source').replaceChildren(a,'  ·  '+active.license);
@@ -457,7 +498,7 @@ $('near').onclick=()=>{
 };
 $('kits').onclick=()=>{
  showDialog('Sound kits');
- $('detail').append(textNode('p','Choose a set to audition. The kit command exports the sounds, event map and credits.'));
+ $('detail').append(textNode('p','Choose a set to audition. Each kit includes WAV files, an event map and credits.'));
  for(const k of kitList){
   const b=textNode('button',null,'kit border');
   b.append(textNode('strong',cap(k.id)),textNode('span',k.sounds+' sounds'),textNode('span',k.title,'subtitle'));
@@ -468,8 +509,8 @@ $('kits').onclick=()=>{
 $('copyid').onclick=()=>copy(active.id,'Sound ID copied');
 $('credit').onclick=()=>copy(creditsFor([active]),'Credit copied');
 $('star').onclick=()=>save(active);
-$('get').tabIndex=0;$('get').role='button';$('get').onclick=()=>download(active);
-$('get').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();download(active)}};
+$('get').onclick=()=>download(active);
+$('kitFolder').onclick=()=>{if(kit)showLocal('kits/'+kit.id+'/',true)};
 $('back').onclick=()=>{page--;render()};$('more').onclick=()=>{page++;render()};
 $('category').onchange=()=>setMode($('category').value);
 $('loops').onclick=()=>{toggle($('loops'));update()};
@@ -483,7 +524,7 @@ $('command').onclick=()=>{
  for(let i=0;i<pages.length;i+=50)commands.push('rezsfx export '+pages.slice(i,i+50).map(s=>s.id).join(' ')+' --format wav');
  copy(commands.join('\n'),'Export command copied');
 };
-$('creditFile').onclick=()=>saveCredits(pages);
+$('creditFile').onclick=()=>saveCredits(kit?kit.ids.map(id=>byId.get(id)):pages);
 document.addEventListener('keydown',e=>{
  if(e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input,select')||$('dialog').open)return;
  if(e.key==='/'){e.preventDefault();$('query').focus()}

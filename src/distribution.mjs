@@ -6,6 +6,7 @@ const { version } = JSON.parse(readFileSync(new URL('../package.json', import.me
 if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error('Invalid release version');
 export const remote = config.kind === 'on-demand';
 export const publicBase = 'https://raw.githubusercontent.com/RezAIT00/rezsfx/v' + version + '/packs/';
+export const releaseBase = 'https://github.com/RezAIT00/rezsfx/releases/download/v' + version + '/';
 export const isBundled = item => !remote || item.relative.startsWith('studio/');
 
 // The lightweight release resolves paths exclusively from its signed-off local

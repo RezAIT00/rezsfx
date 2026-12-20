@@ -14,7 +14,7 @@ if (remote) throw new Error('Make release downloads from the full source checkou
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dist=join(root,'dist');
 const dir=await mkdtemp(join(tmpdir(),'rezsfx-assets-'));
-const products=['rezsfx.tgz','rezsfx-offline.tgz','rezsfx.mcpb','rezsfx.html','rezsfx-library.zip',
+const products=['rezsfx.tgz','rezsfx-offline.tgz','rezsfx.mcpb','rezsfx-skill.zip','rezsfx.html','rezsfx-library.zip',
   'rezsfx-departure.wav','rezsfx-departure.json','rezsfx-departure-credits.txt','rezsfx-listening-test.html'];
 function run(command,args) {
   const result = spawnSync(command,args,{cwd:root,stdio:'inherit'});
@@ -30,6 +30,12 @@ try {
   console.log('Verified',checked,'sound files.');
   await writeFile(join(dist,'rezsfx.html'),(await renderBrowser({base:publicBase})).html);
   await writeFile(join(dir,'index.html'),(await renderBrowser({base:'packs/'})).html);
+  const {kits}=await lib.kits();
+  for(const kit of kits){
+    await lib.exportKit({id:kit.id,folder:'kits/'+kit.id});
+    products.push('rezsfx-kit-'+kit.id+'.zip');
+  }
+  console.log('Exported',kits.length,'WAV kits.');
   const mix=await lib.exportMix(JSON.parse(await readFile(join(root,'examples/departure.json'))));
   await copyFile(mix.files[0].path,join(dist,'rezsfx-departure.wav'));
   await copyFile(mix.manifest,join(dist,'rezsfx-departure.json'));

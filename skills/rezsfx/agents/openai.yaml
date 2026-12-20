@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rez SFX"
+  short_description: "Find real game sounds and integrate playback"
+  default_prompt: "Use $rezsfx to select and integrate sounds for this scene."

@@ -14,7 +14,7 @@ const stage = await mkdtemp(join(tmpdir(),'rezsfx-pack-'));
 const catalog = await loadCatalog();
 const light = process.argv.includes('--light');
 const desktop = process.argv.includes('--desktop');
-const allowed = ['bin','src','packs','samples','scenes','docs','examples',
+const allowed = ['bin','src','packs','samples','scenes','docs','examples','skills/rezsfx',
   'package.json','recipes.json','foley.mjs','README.md','LICENSE','AGENT_GUIDE.md','SOURCES.md',
   'CONTRIBUTING.md','DESIGN.md','tools/field/sources.tsv','tools/game/sources.json','tools/sport-sources.json'];
 const pathKey = name => name.replaceAll('\\','/');
@@ -30,7 +30,7 @@ async function pack(cwd,label,complete) {
   const paths = new Set(report.files.map(f=>pathKey(f.path)));
   for(const file of ['package.json','bin/rezsfx.mjs','src/distribution.json','src/measurements.json',
                      'src/player.mjs','src/picker.mjs','src/browser.html','src/kits.mjs','examples/departure.json',
-                     'SOURCES.md','tools/game/sources.json','tools/field/sources.tsv','tools/sport-sources.json']) {
+                     'skills/rezsfx/SKILL.md','SOURCES.md','tools/game/sources.json','tools/field/sources.tsv','tools/sport-sources.json']) {
     if (!paths.has(file)) throw new Error('Package is missing ' + file);
   }
   const audio = new Set([...paths].filter(p=>p.startsWith('packs/') && /\.(ogg|wav)$/.test(p)));
@@ -40,7 +40,7 @@ async function pack(cwd,label,complete) {
   }
   if (audio.size) throw new Error('Unindexed audio: '+[...audio].slice(0,5));
   for (const path of paths) {
-    if (!(allowed.includes(path.split('/')[0]) || allowed.includes(path)) || /(?:^|\/)(?:\.env|\.npmrc|node_modules|.*\.tmp|.*\.pem)(?:$|\/)/.test(path)) {
+    if (!allowed.some(name=>path===name||path.startsWith(name+'/')) || /(?:^|\/)(?:\.env|\.npmrc|node_modules|.*\.tmp|.*\.pem)(?:$|\/)/.test(path)) {
       throw new Error('Unexpected path in package: ' + path);
     }
   }

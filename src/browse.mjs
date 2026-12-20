@@ -3,7 +3,7 @@ import { pathToFileURL } from 'node:url';
 import { loadCatalog } from './catalog.mjs';
 import { createKits } from './kits.mjs';
 import { directoryFor,newFiles } from './storage.mjs';
-import { publicBase, isBundled, remote } from './distribution.mjs';
+import { publicBase, releaseBase, isBundled, remote } from './distribution.mjs';
 import { createHash } from 'node:crypto';
 
 const read = file => readFile(new URL(file,import.meta.url),'utf8');
@@ -32,7 +32,8 @@ export async function renderBrowser({base} = {}) {
     .replace(/^import .*;$/gm,'').replace(/^export /gm,'');
   const code = '/*\n' + license.replaceAll('*/','* /') + '\n*/\n' + helpers +
     '\nconst kitList=' + json(kitList) + ';\nconst icons=' + json(JSON.parse(icons)) + ';\nconst rows=' + json(data) +
-    ';\nconst stats=' + json(stats) + ';\nconst online=' + json(remote || !!base?.startsWith('https:')) + ';';
+    ';\nconst stats=' + json(stats) + ';\nconst online=' + json(remote || !!base?.startsWith('https:')) +
+    ';\nconst releaseBase=' + json(releaseBase) + ';\nconst portable=' + json(base==='packs/') + ';';
   return {html:template.replace('/*DATA*/',() => code), total:stats.total};
 }
 

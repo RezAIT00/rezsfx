@@ -2,6 +2,10 @@
 
 Rez SFX uses the Model Context Protocol over stdio. Any client that can start a local stdio server can use it. An audio-capable client can play previews. Text-only clients can export files for review in the [sound browser](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.html).
 
+## Optional agent instructions
+
+Download [rezsfx-skill.zip](https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx-skill.zip) and extract its `rezsfx` folder into a skills directory supported by your agent. For example, a project using `.agents/skills/` should now contain `.agents/skills/rezsfx/SKILL.md`. The [instructions](../skills/rezsfx/SKILL.md) help the agent identify events, select takes, handle repetition and check its work. They can also use the CLI without MCP.
+
 ## Desktop extension
 
 Download [rezsfx.mcpb](https://github.com/RezAIT00/rezsfx/releases/latest/download/rezsfx.mcpb) and open it in a host that accepts local Node-based MCP bundles. Choose an existing project directory for exports. The bundle includes its Node dependencies. It is distributed directly by the project, unsigned. If your host requires a signed extension or uses a different format, use its normal stdio configuration below.
@@ -17,7 +21,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
       "command": "npx",
       "args": [
         "--yes",
-        "https://github.com/RezAIT00/rezsfx/releases/download/v1.0.0/rezsfx.tgz",
+        "https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz",
         "mcp",
         "--output-root",
         "/absolute/path/to/game"
@@ -30,7 +34,7 @@ Install Node.js 20 or newer. Merge this entry into the client's MCP configuratio
 If the host has separate command and argument fields, copy them individually. Some Windows clients need a real executable in place of a command shim. Install in the project, then configure `node` as below. Use forward slashes or escaped backslashes in Windows JSON.
 
 ```sh
-npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.0.0/rezsfx.tgz
+npm install https://github.com/RezAIT00/rezsfx/releases/download/v1.1.0/rezsfx.tgz
 ```
 
 ```json
